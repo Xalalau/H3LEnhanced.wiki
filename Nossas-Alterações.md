@@ -1,19 +1,19 @@
 # ![Hu3-Life Teaser Trailer 3](http://i.imgur.com/rzWQeHm.png) Modificações do Hu3-Life
 
-
 Este documento visa manter o projeto o mais transparente possível para garantir a sua interpretação.
 
-Organizamos as modificações dessa forma:
-- classificações como grande, média ou pequena de acordo com quitério pessoal de cada desenvolvedor;
-- blocos de commits estão ordenados a partir dos mais antigos em cima para as mais novos embaixo;
-- cada bloco de modificações poderá conter subblocos explicativos dependendo da necessidade.
+Organizamos dessa forma:
+- classificações "grande", "média" ou "pequena" para cada modificação no código;
+- blocos de commits estão ordenados pelos antigos no topo até os mais novos embaixo;
+- cada bloco de modificações poderá conter várias seções explicativas diferentes.
 
 Boa leitura:
 
 ## Grandes
 
-<details style="background:#fafafa; padding: 5px 5px 5px 5px;">
+<details>
 <summary>Sistema de câmeras e miras da terceira pessoa</summary><p>
+
 <i>Torna a terceira pessoa utilizável e divertida</i>
 
 Arquivos:
@@ -41,8 +41,9 @@ Commits:
 
 ## Médias
 
-<details style="background:#fafafa; padding: 5px 5px 5px 5px;">
+<details>
 <summary>Wall jumping</summary><p>
+
 <i>Ao pular em paredes o player pode apertar os botões movimentação para direções diferente e tornar a pular para mais alto ainda. É possível escalar becos e pontos altos assim.</i>
 
 Arquivos:
@@ -52,8 +53,9 @@ Commits:
 - [Implementação](https://github.com/xalalau/H3LEnhanced/commit/75e087e3d290b917a54ee1415f0db318bd9ed3a8)
 </p></details>
 
-<details style="background:#fafafa; padding: 5px 5px 5px 5px;">
+<details>
 <summary>Função para printar mensagens</summary><p>
+
 <i>*Pequena função que facilita a impressão de mensagens de console, chat ou tela.*</i>
 
 Arquivos:
@@ -65,8 +67,9 @@ Commits:
 - [Consertos](https://github.com/xalalau/H3LEnhanced/commit/39277bbf41107cbc29d56cd87167e489f54b36ed).
 </p></details>
 
-<details style="background:#fafafa; padding: 5px 5px 5px 5px;">
+<details>
 <summary>Conserto de um bug na movimentação do jogador</summary><p>
+
 <i>Esse é um problema que perturba modders da goldsource desde sempre... Os jogadores ficam com a visão (controlada pelo mouse) limitada a um tipo de cone de 45º fixo para frente.</i>
 
 Arquivos:
@@ -77,7 +80,7 @@ Commits:
 </p></details>
 
 <!--
-<details style="background:#fafafa; padding: 5px 5px 5px 5px;">
+<details>
 <summary></summary><p>
 <i></i>
 
