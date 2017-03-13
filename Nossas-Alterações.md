@@ -81,11 +81,21 @@ Commits:
 <!--
 <details>
 <summary></summary><p>
-<i></i>
+<br/><i></i>
 
 </p></details>
 -->
 
 ## Pequenas
 
-- ["sv_maxspeed 0" agora também impede o jogador de pular](https://github.com/xalalau/H3LEnhanced/commit/5f3876eded8f20b791a6cec2dd86538b52f5a7a7);
+<details>
+<summary>"sv_maxspeed 0" agora também impede o jogador de pular</summary><p>
+<br/><i>Fizemos essa mudança para garantir que uma parte do mod não teria o gameplay interrompido. Com esse comando nós somos capazes de congelar o jogador no lugar.</i>
+
+Arquivos:
+- game/client/input/input.cpp.
+
+Commits:
+- [Implementação](https://github.com/xalalau/H3LEnhanced/commit/5f3876eded8f20b791a6cec2dd86538b52f5a7a7).
+</p></details>
+
