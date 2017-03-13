@@ -49,7 +49,7 @@ Commits:
 <!-- ################# -->
 <details>
 <summary>Wall jumping</summary><p>
-<br/><i>Ao pular em paredes e começar a escorregar por elas, o player pode, antes de tocar no chão, apertar os botões movimentação para direções diferentes e tornar a pular. Isso possibilita escalar becos e pontos altos do mapa.</i>
+<br/><i>Ao pular contra paredes e começar a escorregar por elas, o player pode, antes de tocar no chão, apertar os botões movimentação para direções diferentes e tornar a pular. Isso possibilita escalar becos e pontos altos do mapa.</i>
 
 Arquivos:
 - pm_shared/pm_shared.cpp.
