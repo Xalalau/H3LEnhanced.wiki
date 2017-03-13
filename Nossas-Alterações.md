@@ -13,7 +13,7 @@ Boa leitura:
 
 <details>
 <summary>Sistema de câmeras e miras da terceira pessoa</summary><p>
-<br/><i>Torna a terceira pessoa utilizável e divertida</i>
+<br/><i>Torna a terceira pessoa utilizável e divertida.</i>
 
 Arquivos:
 - game/client/input/input.cpp;
