@@ -1,6 +1,8 @@
 H3LEnhanced
 ======================
 
+![Banana](http://www.minhagranola.com.br/blog/wp-content/uploads/2016/01/banana-08.jpg)
+
 Olá! Sejam bem-vindos à zona!
 
 O nosso objetivo é criar a ultimate experiência 100% cagada 3D vulgarmente conhecida como [Hu3-Life](http://www.moddb.com/mods/hu3-life).
