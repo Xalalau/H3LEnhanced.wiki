@@ -11,8 +11,10 @@ Logo abaixo, clique nos itens de seu interesse para que os seus detalhes apareç
 
 Boa leitura:
 
+<!-- ############################################################ -->
 ## Grandes
 
+<!-- ################# -->
 <details>
 <summary>Sistema de câmeras e miras da terceira pessoa</summary><p>
 <br/><i>Torna a terceira pessoa utilizável e divertida.</i>
@@ -41,8 +43,10 @@ Commits:
 
 </p></details>
 
+<!-- ############################################################ -->
 ## Médias
 
+<!-- ################# -->
 <details>
 <summary>Wall jumping</summary><p>
 <br/><i>Ao pular em paredes e começar a escorregar por elas, o player pode, antes de tocar no chão, apertar os botões movimentação para direções diferentes e tornar a pular. Isso possibilita escalar becos e pontos altos do mapa.</i>
@@ -54,6 +58,22 @@ Commits:
 - [Implementação](https://github.com/xalalau/H3LEnhanced/commit/75e087e3d290b917a54ee1415f0db318bd9ed3a8)
 </p></details>
 
+<!-- ################# -->
+<details>
+<summary>Conserto de um bug na movimentação do jogador</summary><p>
+<br/><i>Esse é um problema que perturba modders da goldsource desde sempre... Os jogadores ficam com a visão (controlada pelo mouse) limitada a um tipo de cone de 45º fixo para frente.</i>
+
+Arquivos:
+- game/client/input/inputw32.cpp.
+
+Commits:
+- [Implementação](https://github.com/xalalau/H3LEnhanced/commit/6216c84d4603a03bfb4ad02114a701414fa8710f)
+</p></details>
+
+<!-- ############################################################ -->
+## Pequenas
+
+<!-- ################# -->
 <details>
 <summary>Função para printar mensagens</summary><p>
 <br/><i>*Pequena função que facilita a impressão de mensagens de console, chat ou tela.*</i>
@@ -67,27 +87,7 @@ Commits:
 - [Consertos](https://github.com/xalalau/H3LEnhanced/commit/39277bbf41107cbc29d56cd87167e489f54b36ed).
 </p></details>
 
-<details>
-<summary>Conserto de um bug na movimentação do jogador</summary><p>
-<br/><i>Esse é um problema que perturba modders da goldsource desde sempre... Os jogadores ficam com a visão (controlada pelo mouse) limitada a um tipo de cone de 45º fixo para frente.</i>
-
-Arquivos:
-- game/client/input/inputw32.cpp.
-
-Commits:
-- [Implementação](https://github.com/xalalau/H3LEnhanced/commit/6216c84d4603a03bfb4ad02114a701414fa8710f)
-</p></details>
-
-<!--
-<details>
-<summary></summary><p>
-<br/><i></i>
-
-</p></details>
--->
-
-## Pequenas
-
+<!-- ################# -->
 <details>
 <summary>"sv_maxspeed 0" agora também impede o jogador de pular</summary><p>
 <br/><i>Fizemos essa mudança para garantir que uma parte do mod não teria o gameplay interrompido. Com esse comando nós somos capazes de congelar o jogador no lugar.</i>
@@ -99,3 +99,18 @@ Commits:
 - [Implementação](https://github.com/xalalau/H3LEnhanced/commit/5f3876eded8f20b791a6cec2dd86538b52f5a7a7).
 </p></details>
 
+
+
+
+
+
+
+
+<!-- ################# -->
+<!--
+<details>
+<summary></summary><p>
+<br/><i></i>
+
+</p></details>
+-->
