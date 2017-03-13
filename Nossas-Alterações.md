@@ -13,9 +13,8 @@ Boa leitura:
 
 <details>
 <summary>Sistema de câmeras e miras da terceira pessoa</summary><p>
-
 <i>Torna a terceira pessoa utilizável e divertida</i>
-
+<blockquote>
 Arquivos:
 - game/client/input/input.cpp;
 - game/client/renderer/in_camera.cpp;
@@ -37,6 +36,7 @@ Commits:
 - [Implementação](https://github.com/xalalau/H3LEnhanced/commit/168d1d0dbbf454d16d7087a9f7dbe2e5452338f0);
 - [Mira de terceira pessoa da AR47](https://github.com/xalalau/H3LEnhanced/commit/934c0d5db7e896370350a842182c7c87a0f2171b);
 - [Fortes atualizações](https://github.com/xalalau/H3LEnhanced/commit/91b01842539cc49a90fce80bac420df22313c0a0).
+</blockquote>
 </p></details>
 
 ## Médias
