@@ -7,6 +7,8 @@ Organizamos dessa forma:
 - blocos de commits estão ordenados pelos antigos no topo até os mais novos embaixo;
 - cada bloco de modificações poderá conter várias seções explicativas diferentes.
 
+Logo abaixo, clique nos itens de seu interesse para que os seus detalhes apareçam.
+
 Boa leitura:
 
 ## Grandes
