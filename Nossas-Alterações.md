@@ -12,10 +12,8 @@ Boa leitura:
 ## Grandes
 
 <details>
-<summary>Sistema de câmeras e miras da terceira pessoa</summary>
-
-<p>
-<i>Torna a terceira pessoa utilizável e divertida</i>
+<summary>Sistema de câmeras e miras da terceira pessoa</summary><p>
+<br/><i>Torna a terceira pessoa utilizável e divertida</i>
 
 Arquivos:
 - game/client/input/input.cpp;
@@ -38,14 +36,14 @@ Commits:
 - [Implementação](https://github.com/xalalau/H3LEnhanced/commit/168d1d0dbbf454d16d7087a9f7dbe2e5452338f0);
 - [Mira de terceira pessoa da AR47](https://github.com/xalalau/H3LEnhanced/commit/934c0d5db7e896370350a842182c7c87a0f2171b);
 - [Fortes atualizações](https://github.com/xalalau/H3LEnhanced/commit/91b01842539cc49a90fce80bac420df22313c0a0).
+
 </p></details>
 
 ## Médias
 
 <details>
 <summary>Wall jumping</summary><p>
-
-<i>Ao pular em paredes o player pode apertar os botões movimentação para direções diferente e tornar a pular para mais alto ainda. É possível escalar becos e pontos altos assim.</i>
+<br/><i>Ao pular em paredes o player pode apertar os botões movimentação para direções diferente e tornar a pular para mais alto ainda. É possível escalar becos e pontos altos assim.</i>
 
 Arquivos:
 - pm_shared/pm_shared.cpp.
@@ -56,8 +54,7 @@ Commits:
 
 <details>
 <summary>Função para printar mensagens</summary><p>
-
-<i>*Pequena função que facilita a impressão de mensagens de console, chat ou tela.*</i>
+<br/><i>*Pequena função que facilita a impressão de mensagens de console, chat ou tela.*</i>
 
 Arquivos:
 - game/client/ui/hud/CHudTextMessage.cpp;
@@ -70,8 +67,7 @@ Commits:
 
 <details>
 <summary>Conserto de um bug na movimentação do jogador</summary><p>
-
-<i>Esse é um problema que perturba modders da goldsource desde sempre... Os jogadores ficam com a visão (controlada pelo mouse) limitada a um tipo de cone de 45º fixo para frente.</i>
+<br/><i>Esse é um problema que perturba modders da goldsource desde sempre... Os jogadores ficam com a visão (controlada pelo mouse) limitada a um tipo de cone de 45º fixo para frente.</i>
 
 Arquivos:
 - game/client/input/inputw32.cpp.
