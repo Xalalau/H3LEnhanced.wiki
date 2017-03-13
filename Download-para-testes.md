@@ -16,4 +16,6 @@ Essas são as nossas modificações:
 
 Para instalar, descompactem o zip dentro da pasta ".../steamapps/common/Half-Life" e reiniciem o Steam.
 
-Obs: o download está hospedado no Dropbox e sem avisos nós mexemos nele adicionando ou removendo coisas. Não há controle de versão pois essa coletânea não passa de um conjunto de testes. Além disso, entendam que, infelizmente, vocês pouco vão encontrar do Hu3-Life por aqui. Esse repositório possui o motor do mod, ele não é o mod em si.
+Obs: O download está hospedado no Dropbox e sem avisos nós mexemos nele adicionando ou removendo coisas. Não há controle de versão pois essa coletânea não passa de um conjunto de testes.
+
+Obs2: Se você estiver procurando o Hu3-Life inteiro, pare! Infelizmente nesse repositório só há o motor do mod, e não ele em si. 
