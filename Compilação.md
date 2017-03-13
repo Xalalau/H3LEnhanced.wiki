@@ -10,9 +10,9 @@ No Linux Mint 18.1 usamos o gcc e o g++ (com os pacotes gcc-multilib e g++-multi
 
 ![CMake Linux](http://i.imgur.com/k6Hynn3.png)
 
-Observações:
+Notem que:
 - as bibliotecas sempre devem ser compiladas em 32 bits;
-- As pastas ".../projects_linux" e "...\projects_windows" caso vocês queiram usar o Git. Elas são ignoradas por padrão;
+- As pastas ".../projects_linux" e "...\projects_windows" são ignoradas pelo Git por padrão;
 - Os pontos e sublinhados vermelhos nas imagens são os itens importantes a se avaliar;
 - Os riscos pretos na imagem do Linux são para esconder o nome de um dos devs.
 
