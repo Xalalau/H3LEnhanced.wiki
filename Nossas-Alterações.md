@@ -31,7 +31,7 @@ Comandos necessários:
 - cam_idealpitch 13
 
 Comandos adicionados:
-- cam_hu3 = altern entre primeira pessoa (0) e modos de terceira pessoa (1, 2 e 3);
+- cam_hu3 = alterna entre primeira pessoa (0) e modos de terceira pessoa (1, 2 e 3);
 - cam_hu3_alternar = incrementa o valor do comando cam_hu3. Ao passar de 3, volta para 0.
 
 Commits:
