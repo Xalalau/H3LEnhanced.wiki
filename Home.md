@@ -3,9 +3,9 @@ H3LEnhanced
 
 ![Acre](http://i.imgur.com/raUZDdv.png)
 
-Olá! Bem-vindos à zona!
+Olá! Sejam bem-vindos à zona!
 
-Nosso objetivo é criar a ultimate experiência 100% cagada 3D vulgarmente conhecida como [Hu3-Life](http://www.moddb.com/mods/hu3-life)!
+Nosso objetivo é criar a ultimate experiência 100% cagada 3D conhecida como [Hu3-Life](http://www.moddb.com/mods/hu3-life)!
 
 Saibam que cientistas forenses provaram por A + B que se utilizarmos esse mod em cima do [HLEnchanced](https://github.com/SamVanheer/HLEnhanced) ao invés do [antigo HL1 SDK](https://github.com/ValveSoftware/halflife) nós teremos modo coop, scripts, entidades de clima, entidades do Opposing Force (armas++), lag 0, loading de mapas gigantescos, atualizações e muito mais! É por isso que estamos dando um passo adiante e portando todos as nossas alterações de uma base para outra, tudo publicamente e bem documentado aqui no GitHub.
 
