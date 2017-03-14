@@ -1,7 +1,7 @@
 H3LEnhanced
 ======================
 
-![Banana](http://www.minhagranola.com.br/blog/wp-content/uploads/2016/01/banana-08.jpg)
+![Acre](http://i.imgur.com/raUZDdv.png)
 
 Olá! Bem-vindos à zona!
 
