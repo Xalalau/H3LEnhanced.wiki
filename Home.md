@@ -15,7 +15,7 @@ Sintam-se à vontade para destruir e obliterar!
 
 Contudo, caso vocês achem bugs do HL1 ou HLEnchanced, [os reportem aqui](https://github.com/SamVanheer/HLEnhanced/issues), , por favor. No repositório original os consertos de vocês serão redistribuídos por todos os forks, inclusive o nosso!
 
-É isso...
+É isso aí...
 
 Façam bom uso!
 
