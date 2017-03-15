@@ -33,4 +33,9 @@ Contém:
 
 ## Atualização
 
-Os arquivos client.dll e hl.dll no link do Dropbox são atualizados sempre que terminarmos de enviar commits, portanto mantenha-se alerta às nossas atividades e renove-os quando puder.
+Os arquivos client.dll e hl.dll no link do Dropbox são atualizados sempre que terminarmos de enviar commits, portanto mantenha-se alerta às nossas atividades e renove-os no seu PC quando puder.
+
+## Colabore
+
+Lembre-se de que estamos disponibilizando todo esse material para que as pessoas possam testar e nos ajudar a melhorar o código fonte, a festa ainda não é aqui! Sinta-se à vontade para clonar o repositório, fazer edições, compilar e nos enviar mudanças.
+
