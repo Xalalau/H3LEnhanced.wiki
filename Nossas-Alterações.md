@@ -70,6 +70,36 @@ Commits:
 </p></details>
 
 <!-- ############################################################ -->
+## Comandos
+
+<!-- ################# -->
+<details>
+<summary>"sv_maxspeed 0" agora também impede o jogador de pular</summary><p>
+<br/><i>Fizemos essa mudança para garantir que uma parte do mod não teria o gameplay interrompido. Com esse comando nós somos capazes de congelar o jogador no lugar.</i>
+
+Arquivos:
+- game/client/input/input.cpp.
+
+Commits:
+- [Implementação](https://github.com/xalalau/H3LEnhanced/commit/5f3876eded8f20b791a6cec2dd86538b52f5a7a7).
+</p></details>
+
+<!-- ############################################################ -->
+## Consertos
+
+<!-- ################# -->
+<details>
+<summary>Conserto de um bug na movimentação do jogador</summary><p>
+<br/><i>Esse é um problema que perturba modders da goldsource desde sempre... Os jogadores ficam com a visão (controlada pelo mouse) limitada a um tipo de cone de 45º fixo para frente.</i>
+
+Arquivos:
+- game/client/input/inputw32.cpp.
+
+Commits:
+- [Implementação](https://github.com/xalalau/H3LEnhanced/commit/6216c84d4603a03bfb4ad02114a701414fa8710f)
+</p></details>
+
+<!-- ############################################################ -->
 ## Física
 
 <!-- ################# -->
@@ -102,37 +132,20 @@ Commits:
 </p></details>
 
 <!-- ############################################################ -->
-## Comandos
+## NPCs
 
 <!-- ################# -->
 <details>
-<summary>"sv_maxspeed 0" agora também impede o jogador de pular</summary><p>
-<br/><i>Fizemos essa mudança para garantir que uma parte do mod não teria o gameplay interrompido. Com esse comando nós somos capazes de congelar o jogador no lugar.</i>
+<summary>Barnacle (Samambaia Carnívora)</summary><p>
+<br/><i>Samambaia do Acre muito conhecida por ingerir carne humana.</i>
 
 Arquivos:
-- game/client/input/input.cpp.
+- game/server/entities/NPCs/CBarnacle.cpp.
 
 Commits:
-- [Implementação](https://github.com/xalalau/H3LEnhanced/commit/5f3876eded8f20b791a6cec2dd86538b52f5a7a7).
+- [Velocidade de puxada da samambaia aumentada](https://github.com/xalalau/H3LEnhanced/commit/fb62eecd5141e3fcd433abe0dafe96a591dd30c6);
+- [Sangue da samambaia diminuído de 25 para 1](https://github.com/xalalau/H3LEnhanced/commit/62c52cefa2a2c48d4c345a2818259cf572ecb4b5).
 </p></details>
-
-<!-- ############################################################ -->
-## Consertos
-
-<!-- ################# -->
-<details>
-<summary>Conserto de um bug na movimentação do jogador</summary><p>
-<br/><i>Esse é um problema que perturba modders da goldsource desde sempre... Os jogadores ficam com a visão (controlada pelo mouse) limitada a um tipo de cone de 45º fixo para frente.</i>
-
-Arquivos:
-- game/client/input/inputw32.cpp.
-
-Commits:
-- [Implementação](https://github.com/xalalau/H3LEnhanced/commit/6216c84d4603a03bfb4ad02114a701414fa8710f)
-</p></details>
-
-
-
 
 
 
