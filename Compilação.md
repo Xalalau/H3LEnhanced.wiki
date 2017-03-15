@@ -1,28 +1,92 @@
-client.* e hl.*
-----------------
+# Guia de compilação do client.* e do hl.*
+
+Aprenda a compilar as bibliotecas e fazer suas próprias modificações.
+
+## Instruções originais
+
 Nós seguimos e recomendamos as instruções do repositório original: [https://github.com/SamVanheer/HLEnhanced/wiki/Compiling](https://github.com/SamVanheer/HLEnhanced/wiki/Compiling)
 
-No Windows 7 usamos o [Visual Studio 2015 Community Edition](https://www.visualstudio.com/downloads/) para compilar os arquivos client.dll e hl.dll. O projeto foi gerado por [CMake](https://cmake.org/), vejam nossas marcações: 
+## Requerimentos e disposições
 
-![CMake windows](http://i.imgur.com/AXYmi8m.png)
+- [Half-Life 1](http://store.steampowered.com/app/70/) comprado e instalado no Steam;
+- [CMake](https://cmake.org/) 3.16 ou superior instalado;
+- [Nosso repositório](https://github.com/xalalau/H3LEnhanced) em uma pasta clonado ou extraído do zip.
 
-Obs: após apertar o primeiro "Configure" marque "Visual Studio 14 2015" em "specify the generator for this project:" caso você esteja seguindo nossas recomendações.
+1) Acerta do último item logo acima, criamos uma pasta "H3Lenchanced" para armazenar o código fonte e as subpastas ".../H3Lenchanced/projects_linux" e "...\H3Lenchanced\projects_windows" para guardar os projetos. Estas últimas são importantes porque o Git está configurado para ignorá-las por padrão. Sugerimos que vocês se utilizem dessa mesma estrutura.
 
-No Linux Mint 18.1 usamos o gcc e o g++ (com os pacotes gcc-multilib e g++-multilib) para compilar os arquivos client.so e hl.so. O projeto também foi gerado por [CMake](https://cmake.org/) (baixe o zip e execute a interface ("gui") que está na pasta bin), vejam nossas marcações: 
+2) Se você deseja compilar os arquivos no Mac ou utilizar uma engine diferente da GoldSource, terá que esperar. No momento essas ações ainda não são completamente possíveis (15/03/17). Leia mais informações [aqui](https://github.com/SamVanheer/HLEnhanced/wiki/Compiling).
 
-![CMake Linux](http://i.imgur.com/uk7H2An.png)
+3) Notem que como atualmente estamos compilando para Linux e Windows, os ".*" no título deste artigo são, na verdade, as extensões ".so" e ".dll".
 
-Obs: após apertar o primeiro "Configure" marque "Unix Makefiles" em "specify the generator for this project:".
+## Compilando no Windows
 
-Notem que:
-- os pontos e sublinhados vermelhos nas imagens são os itens importantes a se avaliar;
-- os riscos pretos na imagem do Linux são para esconder o nome de um dos devs;
-- vocês devem apertar "Configure" até estar tudo no lugar. "Generate" irá criar o projeto.
-- o projeto será compilado pelo arquivo "Makefile" no Linux e pelo projeto ".sln" no Windows~;
-- as bibliotecas sempre devem ser compiladas em 32 bits;
-- as pastas ".../projects_linux" e "...\projects_windows" serão ignoradas pelo Git nesse projeto.
+1) Baixe e instale [Visual Studio 2015 Community Edition](https://www.visualstudio.com/downloads/) (ou superior) no modo avançado marcando a opção de C++;
 
-Para mais informações, realmente recomendamos que vocês leiam a wiki original linkada no topo desta página.
+![VC++](http://i.imgur.com/0ClYwb0.jpg)
 
-Divirtam-se.
+2) Abra o CMake. Vamos deixá-lo parecido com isso:
+
+![CMake windows](http://i.imgur.com/UJjFrwF.png)
+
+- digite o diretório do mod e indique a pasta do projeto. Aperte "Configure". Vai aparecer uma mensagem. Caso você esteja usando o VS 2015, Selecione "Visual Studio 14 2015" em "specify the generator for this project:", se não, marque a opção adequada para você;
+
+![Compilers](http://i.imgur.com/zZeIUmV.png)
+
+- insira em "*STEAM_COMMON*" a sua pasta "common" do Steam onde está localizada a instalação do HL1. Aperte "Configure";
+- Marque "*USE_OPFOR*", "*USE_ANGELSCRIPT*" e "*USE_AS_SQL"* e aperte "*Configure*"; 
+- Aperte "Generate".
+
+3) Acesse a pasta do projeto e abra o arquivo de extensão ".sln".
+
+![Pasta](http://i.imgur.com/pCbFKbz.png)
+
+4) Agora a programação e o domínio da IDE são com você.
+
+![Projeto aberto](http://i.imgur.com/hdtJw7y.png)
+
+## Compilando no Linux
+
+Nesses passos nós estamos usando o Linux Mint 18.1 64 bits, que é um derivado do Ubuntu. Vamos de terminal.
+
+1) Primeiramente, você poderá baixar o projeto de forma rápida com esse comando:
+```sh
+$ git clone https://github.com/xalalau/H3LEnhanced.git
+````
+
+2) Agora certifique-se que as versões do gcc e do g++  são 5 ou superior:
+```sh
+$ gcc --version
+$ g++ --version
+````
+Caso eles estejam antigos, você terá que atualizá-los.
+
+3) instale os pacotes gcc-multilib e g++-multilib para compatibilidade com 32 bits:
+```sh
+$ sudo apt install gcc-multilib g++-multilib
+````
+
+4) Assim como no Windows, esse projeto também é gerado por CMake. Apesar de poder estar desatualizada, você pode instalar a versão com interface pelo terminal. Rode esses comandos:
+```sh
+$ sudo apt install cmake-qt-gui
+$ cmake-qt-gui --version
+````
+O output do segundo comando não pode ser inferior a 3.1.6, como especificado no início dessa página. Caso isso ocorra, baixe e usa a versão atualizada [daqui](https://cmake.org/) (Para usar basta extrair o zip em qualquer pasta. A interface fica em "bin", é o arquivo com "gui" no nome).
+
+5) Agora, com o CMake aberto, edite as informações da seguinte forma - apertando "Configure" ao final de cada passo:
+- Digite as pastas do mod e do projeto;
+- marque "*Unix Makefiles*" em "*specify the generator for this project:*";
+- insira em "*STEAM_COMMON*" a pasta "*common*" do Steam contendo o HL1;
+- selecione "*USE_OPFOR*", "*USE_ANGELSCRIPT*" e "*USE_AS_SQL"*;
+- escreva "*Release*" em "*CMAKE_BUIL_TYPE*" e "*-m32*" em "*CMAKE_CXX_FLAGS*" e "*CMAKE_C_FLAGS*";
+
+Sua tela deve estar [parecida com isso](http://i.imgur.com/Vtw0cRP.png).
+
+Aperte "Generate".
+
+5) Por fim, use a IDE de sua preferência para editar os arquivos do H3Lenchanced e tenha um terminal aberto na pasta do projeto. O comando "make" vai gerar as bibliotecas.
+
+```sh
+$ cd ~/H3LEnhanced
+$ make
+````
 
