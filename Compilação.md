@@ -81,7 +81,7 @@ O output do segundo comando não pode ser inferior a 3.1.6, como especificado no
 
 Sua janela deve estar parecida com essa: 
 
-![CMake Linux](http://i.imgur.com/Vtw0cRP.png).
+![CMake Linux](http://i.imgur.com/Vtw0cRP.png)
 
 Aperte "Generate".
 
