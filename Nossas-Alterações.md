@@ -210,7 +210,7 @@ Commits:
 <!-- ################# -->
 <details>
 <summary>Big Momma (Bicho Piruleta)</summary><p>
-<br/><i>O bicho Piruleta é um rapaz pelado verde gigante do Acre que gosta pular e gritar. Ele é conhecido pela capacidade de cagar aliens nativos dessa região e pode varejar bolas de porra a muitos metros de distância.</i>
+<br/><i>O bicho Piruleta é um rapaz pelado, verde e gigante do Acre. Suas atividades são saltitar e rir. Ele é conhecido pela capacidade de defecar pequenos aliens nativos desse estado e por poder varejar bolas de porra a muitos metros de distância.</i>
 
 Arquivos:
 - game/server/entities/NPCs/CBigMomma.cpp;
