@@ -4,10 +4,9 @@ Este documento visa manter o projeto o mais transparente possível para garantir
 
 Organizamos dessa forma:
 - classificações "grande", "média" ou "pequena" para cada modificação no código;
-- blocos de commits estão ordenados pelos antigos no topo até os mais novos embaixo;
-- cada bloco de modificações poderá conter várias seções explicativas diferentes.
-
-Logo abaixo, clique nos itens de seu interesse para que os seus detalhes apareçam.
+- deve-se clicar nas modificações para ler seus detalhes (estão precedidas de "►");
+- blocos de commits estão ordenados a partir dos antigos no topo até os mais novos embaixo;
+- cada bloco de modificações poderá conter várias seções explicativas diferentes;
 
 Boa leitura:
 
