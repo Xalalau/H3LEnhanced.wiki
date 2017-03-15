@@ -26,6 +26,62 @@ Commits:
 - [Tempo de recarga ajustado](https://github.com/xalalau/H3LEnhanced/commit/96bb65a2fc09454dcac8cad820ff940e6228a4c1).
 </p></details>
 
+<!-- ############################################################ -->
+## Entidades (no geral)
+
+<!-- ################# -->
+<details>
+<summary>func_healthcharger (Unidade SUS de Parede)</summary><p>
+<br/><i>O governo não cuida de você só na vida real, ele cuida de você no Hu3-Life também! Ao usar essa entidade, o player perde 7 unidade de vida por segundo.</i>
+
+Arquivos:
+- game/server/entities/items/CWallHealth.cpp.
+
+Commits:
+- [Implementação](https://github.com/xalalau/H3LEnhanced/commit/b18ceee9bccd4c4c6e21cd2292751b56465a8a78).
+</p></details>
+
+<!-- ############################################################ -->
+## Física
+
+<!-- ################# -->
+<details>
+<summary>Conserto de um bug na movimentação do jogador</summary><p>
+<br/><i>Esse é um problema que perturba modders da goldsource desde sempre... Os jogadores ficam com a visão (controlada pelo mouse) limitada a um tipo de cone de 45º fixo para frente.</i>
+
+Arquivos:
+- game/client/input/inputw32.cpp.
+
+Commits:
+- [Implementação](https://github.com/xalalau/H3LEnhanced/commit/6216c84d4603a03bfb4ad02114a701414fa8710f)
+</p></details>
+
+<!-- ################# -->
+<details>
+<summary>Física de tripas cagadas e sangrentas</summary><p>
+<br/><i>As tripas voas enlouquecidamente do mapa cagando tudo de sangue. Elas começam a sumir quando atingem a velocidade máxima.</i>
+
+Arquivos:
+- game/server/entities/CBaseEntity.combat.cpp;
+- game/server/entities/NPCs/CBaseMonster.combat.cpp;
+- game/server/entities/effects/CGib.cpp.
+
+Commits:
+- [Implementação](https://github.com/xalalau/H3LEnhanced/commit/7da64efd5156602762e19c40e36aaab72b96e39e).
+</p></details>
+
+<!-- ################# -->
+<details>
+<summary>NPCs podem ser arremessados ao morrerem</summary><p>
+<br/><i>Eles podem ser arremessados para o lado oposto do jogador com um ângulo de até 45º e uma força de até 800 unidades.</i>
+
+Arquivos:
+- game/server/entities/NPCs/CBaseMonster.combat.cpp.
+
+Commits:
+- [Implementação](https://github.com/xalalau/H3LEnhanced/commit/708cda9aee301fcac9d33fec10bfb6b5f0901367).
+</p></details>
+
 <!-- ################# -->
 <details>
 <summary>Sistema de câmeras e miras da terceira pessoa</summary><p>
@@ -79,81 +135,6 @@ Commits:
 - [Fortes atualizações](https://github.com/xalalau/H3LEnhanced/commit/91b01842539cc49a90fce80bac420df22313c0a0);
 - [Mira de terceira pessoa da AR47](https://github.com/xalalau/H3LEnhanced/commit/934c0d5db7e896370350a842182c7c87a0f2171b);
 - [Implementação](https://github.com/xalalau/H3LEnhanced/commit/168d1d0dbbf454d16d7087a9f7dbe2e5452338f0).
-
-</p></details>
-
-<!-- ############################################################ -->
-## Comandos
-
-<!-- ################# -->
-<details>
-<summary>"sv_maxspeed 0" agora também impede o jogador de pular</summary><p>
-<br/><i>Fizemos essa mudança para garantir que uma parte do mod não teria o gameplay interrompido. Com esse comando nós somos capazes de congelar o jogador no lugar.</i>
-
-Arquivos:
-- game/client/input/input.cpp.
-
-Commits:
-- [Implementação](https://github.com/xalalau/H3LEnhanced/commit/5f3876eded8f20b791a6cec2dd86538b52f5a7a7).
-</p></details>
-
-<!-- ############################################################ -->
-## Consertos
-
-<!-- ################# -->
-<details>
-<summary>Conserto de um bug na movimentação do jogador</summary><p>
-<br/><i>Esse é um problema que perturba modders da goldsource desde sempre... Os jogadores ficam com a visão (controlada pelo mouse) limitada a um tipo de cone de 45º fixo para frente.</i>
-
-Arquivos:
-- game/client/input/inputw32.cpp.
-
-Commits:
-- [Implementação](https://github.com/xalalau/H3LEnhanced/commit/6216c84d4603a03bfb4ad02114a701414fa8710f)
-</p></details>
-
-<!-- ############################################################ -->
-## Entidades (no geral)
-
-<!-- ################# -->
-<details>
-<summary>func_healthcharger (Unidade SUS de Parede)</summary><p>
-<br/><i>O governo não cuida de você só na vida real, ele cuida de você no Hu3-Life também! Ao usar essa entidade, o player perde 7 unidade de vida por segundo.</i>
-
-Arquivos:
-- game/server/entities/items/CWallHealth.cpp.
-
-Commits:
-- [Implementação](https://github.com/xalalau/H3LEnhanced/commit/b18ceee9bccd4c4c6e21cd2292751b56465a8a78).
-</p></details>
-
-<!-- ############################################################ -->
-## Física
-
-<!-- ################# -->
-<details>
-<summary>Física de tripas cagadas e sangrentas</summary><p>
-<br/><i>As tripas voas enlouquecidamente do mapa cagando tudo de sangue. Elas começam a sumir quando atingem a velocidade máxima.</i>
-
-Arquivos:
-- game/server/entities/CBaseEntity.combat.cpp;
-- game/server/entities/NPCs/CBaseMonster.combat.cpp;
-- game/server/entities/effects/CGib.cpp.
-
-Commits:
-- [Implementação](https://github.com/xalalau/H3LEnhanced/commit/7da64efd5156602762e19c40e36aaab72b96e39e).
-</p></details>
-
-<!-- ################# -->
-<details>
-<summary>NPCs podem ser arremessados ao morrerem</summary><p>
-<br/><i>Eles podem ser arremessados para o lado oposto do jogador com um ângulo de até 45º e uma força de até 800 unidades.</i>
-
-Arquivos:
-- game/server/entities/NPCs/CBaseMonster.combat.cpp.
-
-Commits:
-- [Implementação](https://github.com/xalalau/H3LEnhanced/commit/708cda9aee301fcac9d33fec10bfb6b5f0901367).
 </p></details>
 
 <!-- ################# -->
@@ -169,11 +150,23 @@ Commits:
 </p></details>
 
 <!-- ############################################################ -->
-## Funções
+## Geral
 
 <!-- ################# -->
 <details>
-<summary>Função para printar mensagens</summary><p>
+<summary>Jogo preparado para processar sangue negativo</summary><p>
+<br/><i> Nós não estávamos entendendo porque o Half-Life 1 só era capaz de dar sangue ao player, então fizemos o favor de adicionar a parte negativa.</i>
+
+Arquivos:
+- game/server/entities/CBaseEntity.server.cpp.
+
+Commits:
+- [Implementação](https://github.com/xalalau/H3LEnhanced/commit/4e826eeabea7c3104af6a3a648ebbe5c5a826a63).
+</p></details>
+
+<!-- ################# -->
+<details>
+<summary>Nova função para printar mensagens facilmente</summary><p>
 <br/><i>Pequena função que facilita a impressão de mensagens de console, chat ou tela.</i>
 
 Arquivos:
@@ -187,14 +180,14 @@ Commits:
 
 <!-- ################# -->
 <details>
-<summary>Jogo preparado para processar sangue negativo</summary><p>
-<br/><i> Nós não estávamos entendendo porque o Half-Life 1 só era capaz de dar sangue ao player, então fizemos o favor de adicionar a parte negativa.</i>
+<summary>"sv_maxspeed 0" agora também impede o jogador de pular</summary><p>
+<br/><i>Fizemos essa mudança para garantir que uma parte do mod não teria o gameplay interrompido. Com esse comando nós somos capazes de congelar o jogador no lugar.</i>
 
 Arquivos:
-- game/server/entities/CBaseEntity.server.cpp.
+- game/client/input/input.cpp.
 
 Commits:
-- [Implementação](https://github.com/xalalau/H3LEnhanced/commit/4e826eeabea7c3104af6a3a648ebbe5c5a826a63).
+- [Implementação](https://github.com/xalalau/H3LEnhanced/commit/5f3876eded8f20b791a6cec2dd86538b52f5a7a7).
 </p></details>
 
 <!-- ############################################################ -->
