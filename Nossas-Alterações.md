@@ -131,18 +131,6 @@ Commits:
 
 <!-- ################# -->
 <details>
-<summary>Wall jumping</summary><p>
-<br/><i>Ao pular contra paredes e começar a escorregar por elas, o player pode, antes de tocar no chão, apertar os botões movimentação para direções diferentes e tornar a pular. Isso possibilita escalar becos e pontos altos do mapa.</i>
-
-Arquivos:
-- pm_shared/pm_shared.cpp.
-
-Commits:
-- [Implementação](https://github.com/xalalau/H3LEnhanced/commit/75e087e3d290b917a54ee1415f0db318bd9ed3a8)
-</p></details>
-
-<!-- ################# -->
-<details>
 <summary>Física de tripas cagadas e sangrentas</summary><p>
 <br/><i>As tripas voas enlouquecidamente do mapa cagando tudo de sangue. Elas começam a sumir quando atingem a velocidade máxima.</i>
 
@@ -165,6 +153,18 @@ Arquivos:
 
 Commits:
 - [Implementação](https://github.com/xalalau/H3LEnhanced/commit/708cda9aee301fcac9d33fec10bfb6b5f0901367).
+</p></details>
+
+<!-- ################# -->
+<details>
+<summary>Wall jumping</summary><p>
+<br/><i>Ao pular contra paredes e começar a escorregar por elas, o player pode, antes de tocar no chão, apertar os botões movimentação para direções diferentes e tornar a pular. Isso possibilita escalar becos e pontos altos do mapa.</i>
+
+Arquivos:
+- pm_shared/pm_shared.cpp.
+
+Commits:
+- [Implementação](https://github.com/xalalau/H3LEnhanced/commit/75e087e3d290b917a54ee1415f0db318bd9ed3a8)
 </p></details>
 
 <!-- ############################################################ -->
