@@ -12,7 +12,7 @@ Nós seguimos e recomendamos as instruções do repositório original: [https://
 - [CMake](https://cmake.org/) 3.16 ou superior instalado;
 - [Nosso repositório](https://github.com/xalalau/H3LEnhanced) em uma pasta clonado ou extraído do zip.
 
-1) Acerta do último item logo acima, criamos uma pasta "H3Lenchanced" para armazenar o código fonte e as subpastas ".../H3Lenchanced/projects_linux" e "...\H3Lenchanced\projects_windows" para guardar os projetos. Estas últimas são importantes porque o Git está configurado para ignorá-las por padrão. Sugerimos que vocês se utilizem dessa mesma estrutura.
+1) Acerta do último item logo acima, criamos uma pasta "H3Lenchanced" para armazenar o código fonte e as subpastas ".../H3Lenchanced/projects_linux" e "...\H3Lenchanced\projects_windows" para guardar os projetos. Estas últimas são importantes porque o Git está configurado para ignorá-las por padrão. Sugerimos que você se utilize dessa mesma estrutura.
 
 2) Se você deseja compilar os arquivos no Mac ou utilizar uma engine diferente da GoldSource, terá que esperar. No momento essas ações ainda não são completamente possíveis (15/03/17). Leia mais informações [aqui](https://github.com/SamVanheer/HLEnhanced/wiki/Compiling).
 
@@ -33,7 +33,7 @@ Nós seguimos e recomendamos as instruções do repositório original: [https://
 ![Compilers](http://i.imgur.com/zZeIUmV.png)
 
 - insira em "*STEAM_COMMON*" a sua pasta "common" do Steam onde está localizada a instalação do HL1. Aperte "Configure";
-- Marque "*USE_OPFOR*", "*USE_ANGELSCRIPT*" e "*USE_AS_SQL"* e aperte "*Configure*"; 
+- Marque "*USE_OPFOR*", "*USE_ANGELSCRIPT*" e "*USE_AS_SQL"* e aperte "Configure"; 
 - Aperte "Generate".
 
 3) Acesse a pasta do projeto e abra o arquivo de extensão ".sln".
@@ -70,7 +70,7 @@ $ sudo apt install gcc-multilib g++-multilib
 $ sudo apt install cmake-qt-gui
 $ cmake-qt-gui --version
 ````
-O output do segundo comando não pode ser inferior a 3.1.6, como especificado no início dessa página. Caso isso ocorra, baixe e usa a versão atualizada [daqui](https://cmake.org/) (Para usar basta extrair o zip em qualquer pasta. A interface fica em "bin", é o arquivo com "gui" no nome).
+O output do segundo comando não pode ser inferior a 3.1.6, como especificado no início dessa página. Caso isso ocorra, baixe e use a versão atualizada [daqui](https://cmake.org/) (Basta extrair o zip em qualquer pasta. A interface fica em "bin", é o arquivo com "gui" no nome).
 
 5) Agora, com o CMake aberto, edite as informações da seguinte forma - apertando "Configure" ao final de cada passo:
 - Digite as pastas do mod e do projeto;
@@ -79,7 +79,7 @@ O output do segundo comando não pode ser inferior a 3.1.6, como especificado no
 - selecione "*USE_OPFOR*", "*USE_ANGELSCRIPT*" e "*USE_AS_SQL"*;
 - escreva "*Release*" em "*CMAKE_BUIL_TYPE*" e "*-m32*" em "*CMAKE_CXX_FLAGS*" e "*CMAKE_C_FLAGS*";
 
-Sua tela deve estar [parecida com isso](http://i.imgur.com/Vtw0cRP.png).
+Sua janela deve estar [parecida com essa](http://i.imgur.com/Vtw0cRP.png).
 
 Aperte "Generate".
 
