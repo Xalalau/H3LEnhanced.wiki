@@ -3,20 +3,20 @@
 Este documento visa manter o projeto o mais transparente possível para garantir a sua interpretação.
 
 Organizamos dessa forma:
-- classificações "grande", "média" ou "pequena" para cada modificação no código;
+- classificações como "NPCs", "Comandos" e "Armas" para dividir bem as modificações;
 - deve-se clicar nas modificações para ler seus detalhes (estão precedidas de "▶");
 - blocos de commits estão ordenados a partir dos antigos no topo até os mais novos embaixo;
-- cada bloco de modificações poderá conter várias seções explicativas diferentes;
+- cada bloco de modificações poderá conter várias seções explicativas diferentes.
 
 Boa leitura:
 
 <!-- ############################################################ -->
-## Grandes
+## Armas
 
 <!-- ################# -->
 <details>
 <summary>Sistema de câmeras e miras da terceira pessoa</summary><p>
-<br/><i>Torna a terceira pessoa utilizável e divertida.</i>
+<br/><i>Torna a terceira pessoa utilizável "consertando" o modo como ela age e adicionando uma mira que dá noção de profundidade. Implementamos três modos diferentes no total: (1) Terceira pessoa normal: consta da câmera atrás do jogador o seguindo com suavidade; (2) Terceira pessoa com câmera solta: o jogador pode movimentar a câmera ao redor de seu corpo enquanto está parado; (3) Terceira câmera com jogador solto: a câmera permanece presa na posição e jogador pode mover seu corpo, mas ela torna a o seguir assim que altera a sua posição. </i>
 
 Arquivos:
 - game/client/input/input.cpp;
@@ -70,7 +70,7 @@ Commits:
 </p></details>
 
 <!-- ############################################################ -->
-## Médias
+## Física
 
 <!-- ################# -->
 <details>
@@ -84,25 +84,13 @@ Commits:
 - [Implementação](https://github.com/xalalau/H3LEnhanced/commit/75e087e3d290b917a54ee1415f0db318bd9ed3a8)
 </p></details>
 
-<!-- ################# -->
-<details>
-<summary>Conserto de um bug na movimentação do jogador</summary><p>
-<br/><i>Esse é um problema que perturba modders da goldsource desde sempre... Os jogadores ficam com a visão (controlada pelo mouse) limitada a um tipo de cone de 45º fixo para frente.</i>
-
-Arquivos:
-- game/client/input/inputw32.cpp.
-
-Commits:
-- [Implementação](https://github.com/xalalau/H3LEnhanced/commit/6216c84d4603a03bfb4ad02114a701414fa8710f)
-</p></details>
-
 <!-- ############################################################ -->
-## Pequenas
+## Funções
 
 <!-- ################# -->
 <details>
 <summary>Função para printar mensagens</summary><p>
-<br/><i>*Pequena função que facilita a impressão de mensagens de console, chat ou tela.*</i>
+<br/><i>Pequena função que facilita a impressão de mensagens de console, chat ou tela.</i>
 
 Arquivos:
 - game/client/ui/hud/CHudTextMessage.cpp;
@@ -112,6 +100,9 @@ Commits:
 - [Implementação](https://github.com/xalalau/H3LEnhanced/commit/af116de782c88cff27d914843b70ae8cf23de4f4);
 - [Consertos](https://github.com/xalalau/H3LEnhanced/commit/39277bbf41107cbc29d56cd87167e489f54b36ed).
 </p></details>
+
+<!-- ############################################################ -->
+## Comandos
 
 <!-- ################# -->
 <details>
@@ -125,7 +116,20 @@ Commits:
 - [Implementação](https://github.com/xalalau/H3LEnhanced/commit/5f3876eded8f20b791a6cec2dd86538b52f5a7a7).
 </p></details>
 
+<!-- ############################################################ -->
+## Consertos
 
+<!-- ################# -->
+<details>
+<summary>Conserto de um bug na movimentação do jogador</summary><p>
+<br/><i>Esse é um problema que perturba modders da goldsource desde sempre... Os jogadores ficam com a visão (controlada pelo mouse) limitada a um tipo de cone de 45º fixo para frente.</i>
+
+Arquivos:
+- game/client/input/inputw32.cpp.
+
+Commits:
+- [Implementação](https://github.com/xalalau/H3LEnhanced/commit/6216c84d4603a03bfb4ad02114a701414fa8710f)
+</p></details>
 
 
 
