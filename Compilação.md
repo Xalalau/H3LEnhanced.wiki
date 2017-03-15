@@ -79,7 +79,9 @@ O output do segundo comando não pode ser inferior a 3.1.6, como especificado no
 - selecione "*USE_OPFOR*", "*USE_ANGELSCRIPT*" e "*USE_AS_SQL"*;
 - escreva "*Release*" em "*CMAKE_BUIL_TYPE*" e "*-m32*" em "*CMAKE_CXX_FLAGS*" e "*CMAKE_C_FLAGS*";
 
-Sua janela deve estar [parecida com essa](http://i.imgur.com/Vtw0cRP.png).
+Sua janela deve estar parecida com essa: 
+
+![CMake Linux](http://i.imgur.com/Vtw0cRP.png).
 
 Aperte "Generate".
 
