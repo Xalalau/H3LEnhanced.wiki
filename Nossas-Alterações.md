@@ -136,18 +136,36 @@ Commits:
 
 <!-- ################# -->
 <details>
-<summary>Barnacle (Samambaia Carnívora)</summary><p>
+<summary>Barnacle (Samambaia Carnívora do Acre)</summary><p>
 <br/><i>Samambaia do Acre muito conhecida por ingerir carne humana.</i>
 
 Arquivos:
-- game/server/entities/NPCs/CBarnacle.cpp.
+- game/server/entities/NPCs/CBarnacle.cpp;
+- game/server/entities/NPCs/CBarnacle.h.
 
 Commits:
-- [Velocidade de puxada da samambaia aumentada](https://github.com/xalalau/H3LEnhanced/commit/fb62eecd5141e3fcd433abe0dafe96a591dd30c6);
-- [Sangue da samambaia diminuído de 25 para 1](https://github.com/xalalau/H3LEnhanced/commit/62c52cefa2a2c48d4c345a2818259cf572ecb4b5).
+- [Velocidade de puxada aumentada](https://github.com/xalalau/H3LEnhanced/commit/fb62eecd5141e3fcd433abe0dafe96a591dd30c6);
+- [Sangue da samambaia de 25 para 1](https://github.com/xalalau/H3LEnhanced/commit/62c52cefa2a2c48d4c345a2818259cf572ecb4b5).
+</p></details>
+
+<!-- ################# -->
+<details>
+<summary>Big Momma (Bicho Piruleta)</summary><p>
+<br/><i>O bicho Piruleta é um rapaz pelado verde gigante do Acre que gosta pular e gritar. Ele conhecido pela capacidade de cagar aliens nativos dessa região e pode varejar bolas de porra a muitos metros de distância.</i>
+
+Arquivos:
+- game/server/entities/NPCs/CBigMomma.cpp;
+- game/server/entities/NPCs/CBigMomma.h.
+
+Commits:
+- [Dano foi adequado ao gameplay](https://github.com/xalalau/H3LEnhanced/commit/a9614dff377d9dc00485c0e94e9d916a4b46c380);
+- [Pode soltar até 100 aliens](https://github.com/xalalau/H3LEnhanced/commit/de0c52c72e0ccfbc7f2b166a1e7cf6a39d9557ec).
 </p></details>
 
 
+
+
+<!-- !!! FORMATÇÃO!!! -->
 
 <!-- ################# -->
 <!--
@@ -155,5 +173,12 @@ Commits:
 <summary></summary><p>
 <br/><i></i>
 
+Arquivos:
+- ;
+- .
+
+Commits:
+- []();
+- []().
 </p></details>
 -->
