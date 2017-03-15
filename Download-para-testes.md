@@ -11,7 +11,7 @@ Contém:
 **H3LEnchanced-Mod.zip**
 - é o [mod oficial do HLEnchanced](https://github.com/SamVanheer/HLEnhanced-Game) levemente alterado, onde:
   - incluímos o sample.wad;
-  - incluímos alguns dos nossos arquivos de configuração;
+  - incluímos alguns dos nossos arquivos de configuração do Hu3-Life;
   - incluímos os mapas hl_c00, hl_c01_a1 e hl_c01_a2 do Sven Coop para testar o modo coop;
   - incluímos alguns sprites;
   - o nome da pasta do mod já está acertado; e
