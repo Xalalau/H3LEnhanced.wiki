@@ -18,11 +18,11 @@ Notem que:
 - os pontos e sublinhados vermelhos nas imagens são os itens importantes a se avaliar;
 - os riscos pretos na imagem do Linux são para esconder o nome de um dos devs;
 - vocês devem apertar "Configure" até estar tudo no lugar. "Generate" irá criar o projeto.
+- o projeto será compilado pelo arquivo "Makefile" no Linux e pelo projeto ".sln" no Windows~;
 - as bibliotecas sempre devem ser compiladas em 32 bits;
-- as pastas ".../projects_linux" e "...\projects_windows" serão ignoradas pelo Git nesse projeto;
-- o projeto será compilado pelo arquivo "Makefile" no Linux e pelo projeto ".sln" no Windows.
+- as pastas ".../projects_linux" e "...\projects_windows" serão ignoradas pelo Git nesse projeto.
 
-Para mais informações realmente recomendamos que vocês leiam a wiki original linkada no topo desta página.
+Para mais informações, realmente recomendamos que vocês leiam a wiki original linkada no topo desta página.
 
 Divirtam-se.
 
