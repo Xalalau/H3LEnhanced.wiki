@@ -23,9 +23,34 @@ Arquivos:
 - game/client/renderer/in_camera.cpp;
 - game/client/ui/hud/CHudAmmo.cpp;
 - game/client/ui/hud/CHudAmmo.h;
+- game/shared/entities/weapons/CBarnacleGrapple.cpp;
+- game/shared/entities/weapons/CBarnacleGrapple.h;
+- game/shared/entities/weapons/CCrossbow.cpp;
+- game/shared/entities/weapons/CCrossbow.h;
+- game/shared/entities/weapons/CDisplacer.cpp;
+- game/shared/entities/weapons/CDisplacer.h;
+- game/shared/entities/weapons/CEgon.cpp;
+- game/shared/entities/weapons/CEgon.h;
+- game/shared/entities/weapons/CGauss.cpp;
+- game/shared/entities/weapons/CGauss.h;
+- game/shared/entities/weapons/CGlock.cpp;
+- game/shared/entities/weapons/CGlock.h;
+- game/shared/entities/weapons/CHornetG;un.cpp;
+- game/shared/entities/weapons/CHornetGun.h;
+- game/shared/entities/weapons/CM249.cpp;
+- game/shared/entities/weapons/CM249.h;
 - game/shared/entities/weapons/CMP5.cpp;
 - game/shared/entities/weapons/CMP5.h;
-- e demais arquivos de armas da como esse do MP5 logo acima.
+- game/shared/entities/weapons/CPython.cpp;
+- game/shared/entities/weapons/CPython.h;
+- game/shared/entities/weapons/CShockRifle.cpp;
+- game/shared/entities/weapons/CShockRifle.h;
+- game/shared/entities/weapons/CShotgun.cpp;
+- game/shared/entities/weapons/CShotgun.h;
+- game/shared/entities/weapons/CSniperRifle.cpp;
+- game/shared/entities/weapons/CSniperRifle.h;
+- game/shared/entities/weapons/CSporeLauncher.cpp;
+- game/shared/entities/weapons/CSporeLauncher.h.
 
 Comandos necessários:
 - cam_idealyaw 0
@@ -38,7 +63,9 @@ Comandos adicionados:
 Commits:
 - [Implementação](https://github.com/xalalau/H3LEnhanced/commit/168d1d0dbbf454d16d7087a9f7dbe2e5452338f0);
 - [Mira de terceira pessoa da AR47](https://github.com/xalalau/H3LEnhanced/commit/934c0d5db7e896370350a842182c7c87a0f2171b);
-- [Fortes atualizações](https://github.com/xalalau/H3LEnhanced/commit/91b01842539cc49a90fce80bac420df22313c0a0).
+- [Fortes atualizações](https://github.com/xalalau/H3LEnhanced/commit/91b01842539cc49a90fce80bac420df22313c0a0);
+- [UpdateSpot() reaposicionado](https://github.com/xalalau/H3LEnhanced/commit/8f1e753e7c5ed418b54661aa3ece325fed555a94);
+- [Suporte estendido para armas necessárias](https://github.com/xalalau/H3LEnhanced/commit/7dbcb3ba7b17f90b85571ad81359a7428aedb145).
 
 </p></details>
 
