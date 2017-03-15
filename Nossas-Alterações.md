@@ -17,7 +17,7 @@ Boa leitura:
 <!-- ################# -->
 <details>
 <summary>Glock (Pistola Gangster)</summary><p>
-<br/><i>Uma pistola digna de um gangster e manipulada por um deus. Obviamente ela é saca na altura da cabeça e usada nessa posição mesmo. Isso dá estilo às mortes dos inimigos.</i>
+<br/><i>Uma pistola digna de um gangster e manipulada por um deus. Obviamente ela é sacada e usada na altura da cabeça, pois isso dá estilo às mortes dos inimigos.</i>
 
 Arquivos:
 - game/shared/entities/weapons/CGlock.cpp.
