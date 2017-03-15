@@ -6,7 +6,7 @@ No Windows 7 usamos o [Visual Studio 2015 Community Edition](https://www.visuals
 
 ![CMake windows](http://i.imgur.com/AXYmi8m.png)
 
-Obs: após apertar o primeiro configure marque "Visual Studio 14 2015" em "specify the generator for this project:" caso você esteja seguindo nossas recomendações.
+Obs: após apertar o primeiro "Configure" marque "Visual Studio 14 2015" em "specify the generator for this project:" caso você esteja seguindo nossas recomendações.
 
 No Linux Mint 18.1 usamos o gcc e o g++ (com os pacotes gcc-multilib e g++-multilib) para compilar os arquivos client.so e hl.so. O projeto também foi gerado por [CMake](https://cmake.org/) (baixe o zip e execute a interface ("gui") que está na pasta bin), vejam nossas marcações: 
 
