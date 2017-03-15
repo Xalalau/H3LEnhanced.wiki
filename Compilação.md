@@ -12,7 +12,7 @@ No Linux Mint 18.1 usamos o gcc e o g++ (com os pacotes gcc-multilib e g++-multi
 
 ![CMake Linux](http://i.imgur.com/uk7H2An.png)
 
-Obs: após apertar o primeiro configure marque "Unix Makefiles" em "specify the generator for this project:".
+Obs: após apertar o primeiro "Configure" marque "Unix Makefiles" em "specify the generator for this project:".
 
 Notem que:
 - os pontos e sublinhados vermelhos nas imagens são os itens importantes a se avaliar;
