@@ -77,7 +77,7 @@ O output do segundo comando não pode ser inferior a 3.1.6, como especificado no
 - marque "*Unix Makefiles*" em "*specify the generator for this project:*";
 - insira em "*STEAM_COMMON*" a pasta "*common*" do Steam contendo o HL1;
 - selecione "*USE_OPFOR*", "*USE_ANGELSCRIPT*" e "*USE_AS_SQL"*;
-- escreva "*Release*" em "*CMAKE_BUIL_TYPE*" e "*-m32*" em "*CMAKE_CXX_FLAGS*" e "*CMAKE_C_FLAGS*";
+- marque "*Advanced*" e escreva "*Release*" em "*CMAKE_BUIL_TYPE*" e "*-m32*" em "*CMAKE_CXX_FLAGS*" e "*CMAKE_C_FLAGS*";
 
 Sua janela deve estar parecida com essa: 
 
