@@ -5,7 +5,7 @@ Este documento visa manter o projeto o mais transparente possível para garantir
 Organizamos dessa forma:
 - classificações como "NPCs", "Comandos" e "Armas" para dividir bem as modificações;
 - deve-se clicar nas modificações para ler seus detalhes (estão precedidas de "▶");
-- blocos de commits estão ordenados a partir dos antigos no topo até os mais novos embaixo;
+- blocos de commits estão ordenados a partir dos mais novos embaixo até os antigos no topo;
 - cada bloco de modificações poderá conter várias seções explicativas diferentes.
 
 Boa leitura:
@@ -61,11 +61,11 @@ Comandos adicionados:
 - cam_hu3_alternar = incrementa o valor do comando cam_hu3. Ao passar de 3, volta para 0.
 
 Commits:
-- [Implementação](https://github.com/xalalau/H3LEnhanced/commit/168d1d0dbbf454d16d7087a9f7dbe2e5452338f0);
-- [Mira de terceira pessoa da AR47](https://github.com/xalalau/H3LEnhanced/commit/934c0d5db7e896370350a842182c7c87a0f2171b);
-- [Fortes atualizações](https://github.com/xalalau/H3LEnhanced/commit/91b01842539cc49a90fce80bac420df22313c0a0);
+- [Suporte estendido para armas necessárias](https://github.com/xalalau/H3LEnhanced/commit/7dbcb3ba7b17f90b85571ad81359a7428aedb145);
 - [UpdateSpot() reaposicionado](https://github.com/xalalau/H3LEnhanced/commit/8f1e753e7c5ed418b54661aa3ece325fed555a94);
-- [Suporte estendido para armas necessárias](https://github.com/xalalau/H3LEnhanced/commit/7dbcb3ba7b17f90b85571ad81359a7428aedb145).
+- [Fortes atualizações](https://github.com/xalalau/H3LEnhanced/commit/91b01842539cc49a90fce80bac420df22313c0a0);
+- [Mira de terceira pessoa da AR47](https://github.com/xalalau/H3LEnhanced/commit/934c0d5db7e896370350a842182c7c87a0f2171b);
+- [Implementação](https://github.com/xalalau/H3LEnhanced/commit/168d1d0dbbf454d16d7087a9f7dbe2e5452338f0).
 
 </p></details>
 
@@ -127,8 +127,8 @@ Arquivos:
 - game/client/ui/hud/CHudTextMessage.h;
 
 Commits:
-- [Implementação](https://github.com/xalalau/H3LEnhanced/commit/af116de782c88cff27d914843b70ae8cf23de4f4);
-- [Consertos](https://github.com/xalalau/H3LEnhanced/commit/39277bbf41107cbc29d56cd87167e489f54b36ed).
+- [Consertos](https://github.com/xalalau/H3LEnhanced/commit/39277bbf41107cbc29d56cd87167e489f54b36ed);
+- [Implementação](https://github.com/xalalau/H3LEnhanced/commit/af116de782c88cff27d914843b70ae8cf23de4f4).
 </p></details>
 
 <!-- ############################################################ -->
@@ -144,24 +144,37 @@ Arquivos:
 - game/server/entities/NPCs/CBarnacle.h.
 
 Commits:
-- [Velocidade de puxada aumentada](https://github.com/xalalau/H3LEnhanced/commit/fb62eecd5141e3fcd433abe0dafe96a591dd30c6);
-- [Sangue alterado de 25 para 1](https://github.com/xalalau/H3LEnhanced/commit/62c52cefa2a2c48d4c345a2818259cf572ecb4b5).
+- [Sangue alterado de 25 para 1](https://github.com/xalalau/H3LEnhanced/commit/62c52cefa2a2c48d4c345a2818259cf572ecb4b5);
+- [Velocidade de puxada aumentada](https://github.com/xalalau/H3LEnhanced/commit/fb62eecd5141e3fcd433abe0dafe96a591dd30c6).
 </p></details>
 
 <!-- ################# -->
 <details>
 <summary>Big Momma (Bicho Piruleta)</summary><p>
-<br/><i>O bicho Piruleta é um rapaz pelado verde gigante do Acre que gosta pular e gritar. Ele conhecido pela capacidade de cagar aliens nativos dessa região e pode varejar bolas de porra a muitos metros de distância.</i>
+<br/><i>O bicho Piruleta é um rapaz pelado verde gigante do Acre que gosta pular e gritar. Ele é conhecido pela capacidade de cagar aliens nativos dessa região e pode varejar bolas de porra a muitos metros de distância.</i>
 
 Arquivos:
 - game/server/entities/NPCs/CBigMomma.cpp;
 - game/server/entities/NPCs/CBigMomma.h.
 
 Commits:
-- [Dano foi adequado ao gameplay](https://github.com/xalalau/H3LEnhanced/commit/a9614dff377d9dc00485c0e94e9d916a4b46c380);
-- [Pode soltar até 100 aliens](https://github.com/xalalau/H3LEnhanced/commit/de0c52c72e0ccfbc7f2b166a1e7cf6a39d9557ec).
+- [Pode soltar até 100 aliens](https://github.com/xalalau/H3LEnhanced/commit/de0c52c72e0ccfbc7f2b166a1e7cf6a39d9557ec);
+- [Dano foi adequado ao gameplay](https://github.com/xalalau/H3LEnhanced/commit/a9614dff377d9dc00485c0e94e9d916a4b46c380).
 </p></details>
 
+<!-- ################# -->
+<details>
+<summary>Bullsquid (Dinossauro Cidadão Do Acre)</summary><p>
+<br/><i>Um morador do Acre.</i>
+
+Arquivos:
+- game/server/entities/NPCs/CBullsquid.cpp;
+- game/server/entities/NPCs/CSquidSpit.cpp.
+
+Commits:
+- [Pancada lança os jogadores bem longe](https://github.com/xalalau/H3LEnhanced/commit/ed0c5dbffff1db3ac0552ee0d190d17ecd006dce);
+- [Vômito ficou rápido, grande e nojento](https://github.com/xalalau/H3LEnhanced/commit/0a57a5e2ae24e68991582bb12f55693e1e97eeb0).
+</p></details>
 
 
 
