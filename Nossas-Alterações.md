@@ -15,6 +15,18 @@ Boa leitura:
 
 <!-- ################# -->
 <details>
+<summary>Glock (Pistola Gangster)</summary><p>
+<br/><i>Uma pistola digna de um gangster e manipulada por um deus. Obviamente ela é saca na altura da cabeça e usada nessa posição mesmo. Isso dá estilo às mortes dos inimigos.</i>
+
+Arquivos:
+- game/shared/entities/weapons/CGlock.cpp.
+
+Commits:
+- [Tempo de recarga ajustado](https://github.com/xalalau/H3LEnhanced/commit/96bb65a2fc09454dcac8cad820ff940e6228a4c1).
+</p></details>
+
+<!-- ################# -->
+<details>
 <summary>Sistema de câmeras e miras da terceira pessoa</summary><p>
 <br/><i>Torna a terceira pessoa utilizável "consertando" o modo como ela age e adicionando uma mira que dá noção de profundidade. Implementamos três modos diferentes no total: (1) Terceira pessoa normal: consta da câmera atrás do jogador o seguindo com suavidade; (2) Terceira pessoa com câmera solta: o jogador pode movimentar a câmera ao redor de seu corpo enquanto está parado; (3) Terceira câmera com jogador solto: a câmera permanece presa na posição e jogador pode mover seu corpo, mas ela torna a o seguir assim que altera a sua posição. </i>
 
@@ -100,6 +112,21 @@ Commits:
 </p></details>
 
 <!-- ############################################################ -->
+## Entidades (no geral)
+
+<!-- ################# -->
+<details>
+<summary>func_healthcharger (Unidade SUS de Parede)</summary><p>
+<br/><i>O governo não cuida de você só na vida real, ele cuida de você no Hu3-Life também! Ao usar essa entidade, o player perde 7 unidade de vida por segundo.</i>
+
+Arquivos:
+- game/server/entities/items/CWallHealth.cpp.
+
+Commits:
+- [Implementação](https://github.com/xalalau/H3LEnhanced/commit/b18ceee9bccd4c4c6e21cd2292751b56465a8a78).
+</p></details>
+
+<!-- ############################################################ -->
 ## Física
 
 <!-- ################# -->
@@ -155,6 +182,18 @@ Arquivos:
 Commits:
 - [Consertos](https://github.com/xalalau/H3LEnhanced/commit/39277bbf41107cbc29d56cd87167e489f54b36ed);
 - [Implementação](https://github.com/xalalau/H3LEnhanced/commit/af116de782c88cff27d914843b70ae8cf23de4f4).
+</p></details>
+
+<!-- ################# -->
+<details>
+<summary>Jogo preparado para processar sangue negativo</summary><p>
+<br/><i> Nós não estávamos entendendo porque o Half-Life 1 só era capaz de dar sangue ao player, então fizemos o favor de adicionar a parte negativa.</i>
+
+Arquivos:
+- game/server/entities/CBaseEntity.server.cpp.
+
+Commits:
+- [Implementação](https://github.com/xalalau/H3LEnhanced/commit/4e826eeabea7c3104af6a3a648ebbe5c5a826a63).
 </p></details>
 
 <!-- ############################################################ -->
