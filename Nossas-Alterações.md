@@ -114,6 +114,32 @@ Commits:
 - [Implementação](https://github.com/xalalau/H3LEnhanced/commit/75e087e3d290b917a54ee1415f0db318bd9ed3a8)
 </p></details>
 
+<!-- ################# -->
+<details>
+<summary>Física de tripas cagadas e sangrentas</summary><p>
+<br/><i>As tripas voas enlouquecidamente do mapa cagando tudo de sangue. Elas começam a sumir quando atingem a velocidade máxima.</i>
+
+Arquivos:
+- game/server/entities/CBaseEntity.combat.cpp;
+- game/server/entities/NPCs/CBaseMonster.combat.cpp;
+- game/server/entities/effects/CGib.cpp.
+
+Commits:
+- [Implementação](https://github.com/xalalau/H3LEnhanced/commit/7da64efd5156602762e19c40e36aaab72b96e39e).
+</p></details>
+
+<!-- ################# -->
+<details>
+<summary>NPCs podem ser arremessados ao morrerem</summary><p>
+<br/><i>Eles podem ser arremessados para o lado oposto do jogador com um ângulo de até 45º e uma força de até 800 unidades.</i>
+
+Arquivos:
+- game/server/entities/NPCs/CBaseMonster.combat.cpp.
+
+Commits:
+- [Implementação](https://github.com/xalalau/H3LEnhanced/commit/708cda9aee301fcac9d33fec10bfb6b5f0901367).
+</p></details>
+
 <!-- ############################################################ -->
 ## Funções
 
