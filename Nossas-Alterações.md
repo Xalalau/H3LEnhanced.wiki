@@ -5,9 +5,9 @@ Este documento visa manter o projeto o mais transparente possível para garantir
 Organizamos dessa forma:
 - Adotamos classificações gerais como "NPCs", "Comandos", "Armas" etc;
 - As modificações ficam listadas alfabeticamente dentro das classificações e precedidas de "▶";
-- Ao clicar em uma modificação vários detalhes sobre ela são exibidos, seguindo essa forma:
-  - Há descrição, lista de arquivos modificados, lista de commints e outras seções que convirem;
-  - Blocos de commits iniciam pelos mais novos e terminando pelos mais antigos;
+- Ao clicar em uma modificação, os seguintes detalhes sobre ela são exibidos:
+  - Descrição, lista de arquivos modificados, lista de commits e mais seções que convirem; onde:
+    - Blocos de commits iniciam pelos mais novos e terminando pelos mais antigos.
 
 Boa leitura:
 
