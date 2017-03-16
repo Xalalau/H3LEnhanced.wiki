@@ -73,7 +73,7 @@ Commits:
 <!-- ################# -->
 <details>
 <summary>NPCs podem ser arremessados ao morrerem</summary><p>
-<br/><i>Eles podem ser arremessados para o lado oposto do jogador com um ângulo de até 45º e uma força de até 800 unidades.</i>
+<br/><i>Eles podem ser arremessados para o lado oposto a frente do jogador com um ângulo aleatório de 0 até 45º iniciando no nível do chão para cima e com uma força aleatória entre 0 e 800 unidades.</i>
 
 Arquivos:
 - game/server/entities/NPCs/CBaseMonster.combat.cpp.
