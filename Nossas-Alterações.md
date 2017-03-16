@@ -86,6 +86,18 @@ Commits:
 - [Implementação](https://github.com/xalalau/H3LEnhanced/commit/b18ceee9bccd4c4c6e21cd2292751b56465a8a78).
 </p></details>
 
+<!-- ################# -->
+<details>
+<summary>Lasers</summary><p>
+<br/><i>Todos eles.</i>
+
+Arquivos:
+- game/server/entities/effects/CBeam.cpp.
+
+Commits:
+- [Foram engrossados em 50 unidades por padrão](https://github.com/xalalau/H3LEnhanced/commit/76d93cd4f51c7a94cf7df3388754927219102d9f).
+</p></details>
+
 <!-- ############################################################ -->
 ## Física
 
