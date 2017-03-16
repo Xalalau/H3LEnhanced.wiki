@@ -153,6 +153,60 @@ Commits:
 
 <!-- ################# -->
 <details>
+<summary>Wall jumping</summary><p>
+<br/><i>Ao pular contra paredes e começar a escorregar por elas, o player pode, antes de tocar no chão, apertar os botões movimentação para direções diferentes e tornar a pular. Isso possibilita escalar becos e pontos altos do mapa.</i>
+
+Arquivos:
+- pm_shared/pm_shared.cpp.
+
+Commits:
+- [Implementação](https://github.com/xalalau/H3LEnhanced/commit/75e087e3d290b917a54ee1415f0db318bd9ed3a8)
+</p></details>
+
+<!-- ############################################################ -->
+## Geral
+
+<!-- ################# -->
+<!--
+<details>
+<summary>Aliens espirram sangue</summary><p>
+<br/><i>Agora saem filetes de sangue amarelo dos coitados quando nós os baleamos.</i>
+
+Arquivos:
+- game/server/Weapons.cpp.
+
+Commits:
+- [Implementação](https://github.com/xalalau/H3LEnhanced/commit/61e4677e86452e9739e3f7c454dc126b82862e8b).
+</p></details>
+
+<!-- ################# -->
+<details>
+<summary>Jogo preparado para processar sangue negativo</summary><p>
+<br/><i> Nós não estávamos entendendo porque o Half-Life 1 só era capaz de dar sangue ao player, então fizemos o favor de adicionar a parte negativa.</i>
+
+Arquivos:
+- game/server/entities/CBaseEntity.server.cpp.
+
+Commits:
+- [Implementação](https://github.com/xalalau/H3LEnhanced/commit/4e826eeabea7c3104af6a3a648ebbe5c5a826a63).
+</p></details>
+
+<!-- ################# -->
+<details>
+<summary>Nova função para printar mensagens facilmente</summary><p>
+<br/><i>Pequena função que facilita a impressão de mensagens de console, chat ou tela.</i>
+
+Arquivos:
+- game/client/ui/hud/CHudTextMessage.cpp;
+- game/client/ui/hud/CHudTextMessage.h;
+
+Commits:
+- [Consertos](https://github.com/xalalau/H3LEnhanced/commit/39277bbf41107cbc29d56cd87167e489f54b36ed);
+- [Implementação](https://github.com/xalalau/H3LEnhanced/commit/af116de782c88cff27d914843b70ae8cf23de4f4).
+</p></details>
+
+<!-- ################# -->
+<details>
 <summary>Sistema de câmeras e miras da terceira pessoa</summary><p>
 <br/><i>Torna a terceira pessoa utilizável "consertando" o modo como ela age e adicionando uma mira que dá noção de profundidade. Implementamos três modos diferentes no total: (1) Terceira pessoa normal: consta da câmera atrás do jogador o seguindo com suavidade; (2) Terceira pessoa com câmera solta: o jogador pode movimentar a câmera ao redor de seu corpo enquanto está parado; (3) Terceira pessoa com jogador solto: a câmera permanece presa na posição e jogador pode mover seu corpo, mas ela torna a o seguir assim que ele se sai do lugar. </i>
 
@@ -204,47 +258,6 @@ Commits:
 - [Fortes atualizações](https://github.com/xalalau/H3LEnhanced/commit/91b01842539cc49a90fce80bac420df22313c0a0);
 - [Mira de terceira pessoa da AK47](https://github.com/xalalau/H3LEnhanced/commit/934c0d5db7e896370350a842182c7c87a0f2171b);
 - [Implementação](https://github.com/xalalau/H3LEnhanced/commit/168d1d0dbbf454d16d7087a9f7dbe2e5452338f0).
-</p></details>
-
-<!-- ################# -->
-<details>
-<summary>Wall jumping</summary><p>
-<br/><i>Ao pular contra paredes e começar a escorregar por elas, o player pode, antes de tocar no chão, apertar os botões movimentação para direções diferentes e tornar a pular. Isso possibilita escalar becos e pontos altos do mapa.</i>
-
-Arquivos:
-- pm_shared/pm_shared.cpp.
-
-Commits:
-- [Implementação](https://github.com/xalalau/H3LEnhanced/commit/75e087e3d290b917a54ee1415f0db318bd9ed3a8)
-</p></details>
-
-<!-- ############################################################ -->
-## Geral
-
-<!-- ################# -->
-<details>
-<summary>Jogo preparado para processar sangue negativo</summary><p>
-<br/><i> Nós não estávamos entendendo porque o Half-Life 1 só era capaz de dar sangue ao player, então fizemos o favor de adicionar a parte negativa.</i>
-
-Arquivos:
-- game/server/entities/CBaseEntity.server.cpp.
-
-Commits:
-- [Implementação](https://github.com/xalalau/H3LEnhanced/commit/4e826eeabea7c3104af6a3a648ebbe5c5a826a63).
-</p></details>
-
-<!-- ################# -->
-<details>
-<summary>Nova função para printar mensagens facilmente</summary><p>
-<br/><i>Pequena função que facilita a impressão de mensagens de console, chat ou tela.</i>
-
-Arquivos:
-- game/client/ui/hud/CHudTextMessage.cpp;
-- game/client/ui/hud/CHudTextMessage.h;
-
-Commits:
-- [Consertos](https://github.com/xalalau/H3LEnhanced/commit/39277bbf41107cbc29d56cd87167e489f54b36ed);
-- [Implementação](https://github.com/xalalau/H3LEnhanced/commit/af116de782c88cff27d914843b70ae8cf23de4f4).
 </p></details>
 
 <!-- ################# -->
