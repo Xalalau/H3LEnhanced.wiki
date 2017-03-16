@@ -72,7 +72,7 @@ $ cmake-qt-gui --version
 ````
 O output do segundo comando não pode ser inferior a 3.1.6, como especificado no início dessa página. Caso isso ocorra, baixe e use a versão atualizada [daqui](https://cmake.org/) (Basta extrair o zip em qualquer pasta. A interface fica em "bin", é o arquivo com "gui" no nome).
 
-5) Agora, com o CMake aberto, edite as informações da seguinte forma - apertando "Configure" ao final de cada passo:
+5) Agora com o CMake aberto, apertando "Configure" ao final de cada passo, edite as informações da seguinte forma:
 - Digite as pastas do mod e do projeto;
 - marque "*Unix Makefiles*" em "*specify the generator for this project:*";
 - insira em "*STEAM_COMMON*" a pasta "*common*" do Steam contendo o HL1;
