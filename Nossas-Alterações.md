@@ -35,7 +35,7 @@ Boa leitura:
 <!-- ################# -->
 <details>
 <summary>Crowbar (Arma Banana)</summary><p>
-<br/><i>De bananada nos seus inimigos até que eles morrem. Você pode arremessá-la também, caso queira.</i>
+<br/><i>Dê bananadas nos seus inimigos até que eles morram. Você pode arremessá-las também, caso queira.</i>
 
 Arquivos:
 - game/shared/entities/weapons/CCrowbar.cpp;
@@ -44,7 +44,7 @@ Arquivos:
 - game/shared/entities/weapons/CFlyingCrowbar.h.
 
 Commits:
-- [Implementação](https://github.com/xalalau/H3LEnhanced/commit/7c8b444f355bed1aed0785c81e09164b4058736e).
+- [Tiro secundário (modo de arremesso)](https://github.com/xalalau/H3LEnhanced/commit/7c8b444f355bed1aed0785c81e09164b4058736e).
 </p></details>
 
 <!-- ################# -->
