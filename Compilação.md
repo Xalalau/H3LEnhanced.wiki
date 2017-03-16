@@ -28,11 +28,11 @@ Nós seguimos e recomendamos as instruções do repositório original: [https://
 
 ![CMake windows](http://i.imgur.com/UJjFrwF.png)
 
-- digite o diretório do mod e indique a pasta do projeto. Aperte "Configure". Vai aparecer uma mensagem. Caso você esteja usando o VS 2015, Selecione "Visual Studio 14 2015" em "specify the generator for this project:", se não, marque a opção adequada para você;
+- Digite o diretório do mod e indique a pasta do projeto. Aperte "Configure". Vai aparecer uma mensagem. Caso você esteja usando o VS 2015, Selecione "Visual Studio 14 2015" em "specify the generator for this project:", se não, marque a opção adequada para você;
 
 ![Compilers](http://i.imgur.com/zZeIUmV.png)
 
-- insira em "*STEAM_COMMON*" a sua pasta "common" do Steam onde está localizada a instalação do HL1. Aperte "Configure";
+- Insira em "*STEAM_COMMON*" a sua pasta "common" do Steam onde está localizada a instalação do HL1. Aperte "Configure";
 - Marque "*USE_OPFOR*", "*USE_ANGELSCRIPT*" e "*USE_AS_SQL"* e aperte "Configure"; 
 - Aperte "Generate".
 
@@ -60,7 +60,7 @@ $ g++ --version
 ````
 Caso eles estejam antigos, você terá que atualizá-los.
 
-3) instale os pacotes gcc-multilib e g++-multilib para compatibilidade com 32 bits:
+3) Instale os pacotes gcc-multilib e g++-multilib para compatibilidade com 32 bits:
 ```sh
 $ sudo apt install gcc-multilib g++-multilib
 ````
@@ -74,10 +74,10 @@ O output do segundo comando não pode ser inferior a 3.1.6, como especificado no
 
 5) Agora com o CMake aberto, apertando "Configure" ao final de cada passo, edite as informações da seguinte forma:
 - Digite as pastas do mod e do projeto;
-- marque "*Unix Makefiles*" em "*specify the generator for this project:*";
-- insira em "*STEAM_COMMON*" a pasta "*common*" do Steam contendo o HL1;
-- selecione "*USE_OPFOR*", "*USE_ANGELSCRIPT*" e "*USE_AS_SQL"*;
-- marque "*Advanced*" e escreva "*Release*" em "*CMAKE_BUIL_TYPE*" e "*-m32*" em "*CMAKE_CXX_FLAGS*" e "*CMAKE_C_FLAGS*".
+- Marque "*Unix Makefiles*" em "*specify the generator for this project:*";
+- Insira em "*STEAM_COMMON*" a pasta "*common*" do Steam contendo o HL1;
+- Selecione "*USE_OPFOR*", "*USE_ANGELSCRIPT*" e "*USE_AS_SQL"*;
+- Marque "*Advanced*" e escreva "*Release*" em "*CMAKE_BUIL_TYPE*" e "*-m32*" em "*CMAKE_CXX_FLAGS*" e "*CMAKE_C_FLAGS*".
 
 Sua janela deve estar parecida com essa: 
 
