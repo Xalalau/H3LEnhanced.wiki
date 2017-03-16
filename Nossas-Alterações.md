@@ -1,0 +1,256 @@
+# ![lupa](http://i.imgur.com/rzWQeHm.png) Modificações do Hu3-Life
+
+Este documento visa manter o projeto o mais transparente possível para garantir a sua interpretação.
+
+Organizamos dessa forma:
+- Adotamos classificações gerais como "NPCs", "Comandos", "Armas" etc;
+- As modificações ficam listadas alfabeticamente dentro das classificações e precedidas de "▶";
+- Ao clicar em uma modificação, os seguintes detalhes sobre ela são exibidos:
+  - Descrição, lista de arquivos alterados, lista de commits e outros dados relevantes; onde:
+    - Blocos de commits iniciam pelos envios mais novos e terminam pelos mais antigos.
+
+Boa leitura:
+
+<!-- ############################################################ -->
+## Armas
+
+<!-- ################# -->
+<details>
+<summary>Glock (Pistola Gangster)</summary><p>
+<br/><i>Uma pistola digna de um gangster e manipulada por um deus. Obviamente ela é sacada e usada na altura da cabeça, pois isso dá estilo às mortes dos inimigos.</i>
+
+Arquivos:
+- game/shared/entities/weapons/CGlock.cpp.
+
+Commits:
+- [Tempo de recarga ajustado](https://github.com/xalalau/H3LEnhanced/commit/96bb65a2fc09454dcac8cad820ff940e6228a4c1).
+</p></details>
+
+<!-- ############################################################ -->
+## Entidades (no geral)
+
+<!-- ################# -->
+<details>
+<summary>func_healthcharger (Unidade SUS de Parede)</summary><p>
+<br/><i>O governo não cuida de você só na vida real, ele cuida de você no Hu3-Life também! Ao usar essa entidade, o player perde 7 de vida por segundo.</i>
+
+Arquivos:
+- game/server/entities/items/CWallHealth.cpp.
+
+Commits:
+- [Implementação](https://github.com/xalalau/H3LEnhanced/commit/b18ceee9bccd4c4c6e21cd2292751b56465a8a78).
+</p></details>
+
+<!-- ############################################################ -->
+## Física
+
+<!-- ################# -->
+<details>
+<summary>Conserto de um bug na movimentação do jogador</summary><p>
+<br/><i>Esse é um problema que perturba modders da goldsource desde sempre... Os jogadores ficam com a visão (controlada pelo mouse) limitada a um tipo de cone de 45º fixo para frente.</i>
+
+Arquivos:
+- game/client/input/inputw32.cpp.
+
+Commits:
+- [Implementação](https://github.com/xalalau/H3LEnhanced/commit/6216c84d4603a03bfb4ad02114a701414fa8710f)
+</p></details>
+
+<!-- ################# -->
+<details>
+<summary>Física de tripas cagadas e sangrentas</summary><p>
+<br/><i>As tripas voas enlouquecidamente do mapa cagando tudo de sangue. Elas começam a sumir quando atingem a velocidade máxima.</i>
+
+Arquivos:
+- game/server/entities/CBaseEntity.combat.cpp;
+- game/server/entities/NPCs/CBaseMonster.combat.cpp;
+- game/server/entities/effects/CGib.cpp.
+
+Commits:
+- [Implementação](https://github.com/xalalau/H3LEnhanced/commit/7da64efd5156602762e19c40e36aaab72b96e39e).
+</p></details>
+
+<!-- ################# -->
+<details>
+<summary>NPCs podem ser arremessados ao morrerem</summary><p>
+<br/><i>Eles podem ser arremessados para o lado oposto a frente do jogador com um ângulo aleatório de 0 até 45º iniciando no nível do chão para cima e com uma força aleatória entre 0 e 800 unidades.</i>
+
+Arquivos:
+- game/server/entities/NPCs/CBaseMonster.combat.cpp.
+
+Commits:
+- [Implementação](https://github.com/xalalau/H3LEnhanced/commit/708cda9aee301fcac9d33fec10bfb6b5f0901367).
+</p></details>
+
+<!-- ################# -->
+<details>
+<summary>Sistema de câmeras e miras da terceira pessoa</summary><p>
+<br/><i>Torna a terceira pessoa utilizável "consertando" o modo como ela age e adicionando uma mira que dá noção de profundidade. Implementamos três modos diferentes no total: (1) Terceira pessoa normal: consta da câmera atrás do jogador o seguindo com suavidade; (2) Terceira pessoa com câmera solta: o jogador pode movimentar a câmera ao redor de seu corpo enquanto está parado; (3) Terceira pessoa com jogador solto: a câmera permanece presa na posição e jogador pode mover seu corpo, mas ela torna a o seguir assim que ele se sai do lugar. </i>
+
+Arquivos:
+- game/client/input/input.cpp;
+- game/client/renderer/in_camera.cpp;
+- game/client/ui/hud/CHudAmmo.cpp;
+- game/client/ui/hud/CHudAmmo.h;
+- game/shared/entities/weapons/CBarnacleGrapple.cpp;
+- game/shared/entities/weapons/CBarnacleGrapple.h;
+- game/shared/entities/weapons/CCrossbow.cpp;
+- game/shared/entities/weapons/CCrossbow.h;
+- game/shared/entities/weapons/CDisplacer.cpp;
+- game/shared/entities/weapons/CDisplacer.h;
+- game/shared/entities/weapons/CEgon.cpp;
+- game/shared/entities/weapons/CEgon.h;
+- game/shared/entities/weapons/CGauss.cpp;
+- game/shared/entities/weapons/CGauss.h;
+- game/shared/entities/weapons/CGlock.cpp;
+- game/shared/entities/weapons/CGlock.h;
+- game/shared/entities/weapons/CHornetG;un.cpp;
+- game/shared/entities/weapons/CHornetGun.h;
+- game/shared/entities/weapons/CM249.cpp;
+- game/shared/entities/weapons/CM249.h;
+- game/shared/entities/weapons/CMP5.cpp;
+- game/shared/entities/weapons/CMP5.h;
+- game/shared/entities/weapons/CPython.cpp;
+- game/shared/entities/weapons/CPython.h;
+- game/shared/entities/weapons/CShockRifle.cpp;
+- game/shared/entities/weapons/CShockRifle.h;
+- game/shared/entities/weapons/CShotgun.cpp;
+- game/shared/entities/weapons/CShotgun.h;
+- game/shared/entities/weapons/CSniperRifle.cpp;
+- game/shared/entities/weapons/CSniperRifle.h;
+- game/shared/entities/weapons/CSporeLauncher.cpp;
+- game/shared/entities/weapons/CSporeLauncher.h.
+
+Comandos necessários:
+- cam_idealyaw 0
+- cam_idealpitch 13
+
+Comandos adicionados:
+- cam_hu3 = alterna entre primeira pessoa (0) e modos de terceira pessoa (1, 2 e 3);
+- cam_hu3_alternar = incrementa o valor do comando cam_hu3. Ao passar de 3, volta para 0.
+
+Commits:
+- [Suporte estendido para armas necessárias](https://github.com/xalalau/H3LEnhanced/commit/7dbcb3ba7b17f90b85571ad81359a7428aedb145);
+- [UpdateSpot() reposicionado](https://github.com/xalalau/H3LEnhanced/commit/8f1e753e7c5ed418b54661aa3ece325fed555a94);
+- [Fortes atualizações](https://github.com/xalalau/H3LEnhanced/commit/91b01842539cc49a90fce80bac420df22313c0a0);
+- [Mira de terceira pessoa da AK47](https://github.com/xalalau/H3LEnhanced/commit/934c0d5db7e896370350a842182c7c87a0f2171b);
+- [Implementação](https://github.com/xalalau/H3LEnhanced/commit/168d1d0dbbf454d16d7087a9f7dbe2e5452338f0).
+</p></details>
+
+<!-- ################# -->
+<details>
+<summary>Wall jumping</summary><p>
+<br/><i>Ao pular contra paredes e começar a escorregar por elas, o player pode, antes de tocar no chão, apertar os botões movimentação para direções diferentes e tornar a pular. Isso possibilita escalar becos e pontos altos do mapa.</i>
+
+Arquivos:
+- pm_shared/pm_shared.cpp.
+
+Commits:
+- [Implementação](https://github.com/xalalau/H3LEnhanced/commit/75e087e3d290b917a54ee1415f0db318bd9ed3a8)
+</p></details>
+
+<!-- ############################################################ -->
+## Geral
+
+<!-- ################# -->
+<details>
+<summary>Jogo preparado para processar sangue negativo</summary><p>
+<br/><i> Nós não estávamos entendendo porque o Half-Life 1 só era capaz de dar sangue ao player, então fizemos o favor de adicionar a parte negativa.</i>
+
+Arquivos:
+- game/server/entities/CBaseEntity.server.cpp.
+
+Commits:
+- [Implementação](https://github.com/xalalau/H3LEnhanced/commit/4e826eeabea7c3104af6a3a648ebbe5c5a826a63).
+</p></details>
+
+<!-- ################# -->
+<details>
+<summary>Nova função para printar mensagens facilmente</summary><p>
+<br/><i>Pequena função que facilita a impressão de mensagens de console, chat ou tela.</i>
+
+Arquivos:
+- game/client/ui/hud/CHudTextMessage.cpp;
+- game/client/ui/hud/CHudTextMessage.h;
+
+Commits:
+- [Consertos](https://github.com/xalalau/H3LEnhanced/commit/39277bbf41107cbc29d56cd87167e489f54b36ed);
+- [Implementação](https://github.com/xalalau/H3LEnhanced/commit/af116de782c88cff27d914843b70ae8cf23de4f4).
+</p></details>
+
+<!-- ################# -->
+<details>
+<summary>"sv_maxspeed 0" agora também impede o jogador de pular</summary><p>
+<br/><i>Fizemos essa mudança para garantir que uma parte do mod não teria o gameplay interrompido. Com esse comando nós somos capazes de congelar o jogador no lugar.</i>
+
+Arquivos:
+- game/client/input/input.cpp.
+
+Commits:
+- [Implementação](https://github.com/xalalau/H3LEnhanced/commit/5f3876eded8f20b791a6cec2dd86538b52f5a7a7).
+</p></details>
+
+<!-- ############################################################ -->
+## NPCs
+
+<!-- ################# -->
+<details>
+<summary>Barnacle (Samambaia Carnívora do Acre)</summary><p>
+<br/><i>Samambaia do Acre muito conhecida por ingerir carne humana.</i>
+
+Arquivos:
+- game/server/entities/NPCs/CBarnacle.cpp;
+- game/server/entities/NPCs/CBarnacle.h.
+
+Commits:
+- [Sangue alterado de 25 para 1](https://github.com/xalalau/H3LEnhanced/commit/62c52cefa2a2c48d4c345a2818259cf572ecb4b5);
+- [Velocidade de puxada aumentada](https://github.com/xalalau/H3LEnhanced/commit/fb62eecd5141e3fcd433abe0dafe96a591dd30c6).
+</p></details>
+
+<!-- ################# -->
+<details>
+<summary>Big Momma (Bicho Piruleta)</summary><p>
+<br/><i>O bicho Piruleta é um rapaz pelado, verde e gigante do Acre. Suas atividades são saltitar e rir. Ele é conhecido pela capacidade de defecar pequenos aliens nativos desse estado e por poder varejar bolas de porra a muitos metros de distância.</i>
+
+Arquivos:
+- game/server/entities/NPCs/CBigMomma.cpp;
+- game/server/entities/NPCs/CBigMomma.h.
+
+Commits:
+- [Pode soltar até 100 aliens](https://github.com/xalalau/H3LEnhanced/commit/de0c52c72e0ccfbc7f2b166a1e7cf6a39d9557ec);
+- [Dano foi adequado ao gameplay](https://github.com/xalalau/H3LEnhanced/commit/a9614dff377d9dc00485c0e94e9d916a4b46c380).
+</p></details>
+
+<!-- ################# -->
+<details>
+<summary>Bullsquid (Dinossauro Cidadão Do Acre)</summary><p>
+<br/><i>Um morador do Acre.</i>
+
+Arquivos:
+- game/server/entities/NPCs/CBullsquid.cpp;
+- game/server/entities/NPCs/CSquidSpit.cpp.
+
+Commits:
+- [Pancada lança os jogadores bem longe](https://github.com/xalalau/H3LEnhanced/commit/ed0c5dbffff1db3ac0552ee0d190d17ecd006dce);
+- [Vômito ficou rápido, grande e nojento](https://github.com/xalalau/H3LEnhanced/commit/0a57a5e2ae24e68991582bb12f55693e1e97eeb0).
+</p></details>
+
+
+
+<!-- !!! FORMATÇÃO!!! -->
+
+<!-- ################# -->
+<!--
+<details>
+<summary></summary><p>
+<br/><i></i>
+
+Arquivos:
+- ;
+- .
+
+Commits:
+- []();
+- []().
+</p></details>
+-->
