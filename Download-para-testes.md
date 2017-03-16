@@ -9,20 +9,20 @@ Antes de qualquer coisa, note que o H3LEnchanced não é o Hu3-Life intero, é a
 Contém:
 
 **H3LEnchanced-Mod.zip**
-- é o [mod oficial do HLEnchanced](https://github.com/SamVanheer/HLEnhanced-Game), onde:
-  - incluímos o sample.wad;
-  - incluímos alguns dos nossos arquivos de configuração do Hu3-Life;
-  - incluímos os mapas hl_c00, hl_c01_a1 e hl_c01_a2 do Sven Coop para testar o coop;
-  - incluímos alguns sprites;
-  - o nome da pasta do mod já está acertado; e
-  - alguns arquivos já estão corretamente renomeados.
-- quase não atualizamos.
+- É o [mod oficial do HLEnchanced](https://github.com/SamVanheer/HLEnhanced-Game), onde:
+  - Incluímos o sample.wad;
+  - Incluímos alguns dos nossos arquivos de configuração do Hu3-Life;
+  - Incluímos os mapas hl_c00, hl_c01_a1 e hl_c01_a2 do Sven Coop para testar o coop;
+  - Incluímos alguns sprites;
+  - O nome da pasta do mod já está acertado; e
+  - Alguns arquivos já estão corretamente renomeados.
+- Quase não atualizamos.
 
 **client.dll e hl.dll / client.so e hl.so**
 - São as bibliotecas do Mod, o código do HL1, onde:
-  - incluímos as nossas alterações, todas [listadas aqui](https://github.com/xalalau/H3LEnhanced/wiki/Nossas-Altera%C3%A7%C3%B5es).
-- os ".dll" são para Windows e os ".so" para Linux.
-- estamos sempre os atualizando no Dropbox;
+  - Incluímos as nossas alterações, todas [listadas aqui](https://github.com/xalalau/H3LEnhanced/wiki/Nossas-Altera%C3%A7%C3%B5es).
+- Os ".dll" são para Windows e os ".so" para Linux.
+- Estamos sempre os atualizando no Dropbox;
 
 
 
