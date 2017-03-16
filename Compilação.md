@@ -12,7 +12,7 @@ Nós seguimos e recomendamos as instruções do repositório original: [https://
 - [CMake](https://cmake.org/) 3.16 ou superior instalado;
 - [Nosso repositório](https://github.com/xalalau/H3LEnhanced) em uma pasta clonado ou extraído do zip.
 
-1) Acerta do último item logo acima, criamos uma pasta "H3Lenchanced" para armazenar o código fonte e as subpastas ".../H3Lenchanced/projects_linux" e "...\H3Lenchanced\projects_windows" para guardar os projetos. Estas últimas são importantes porque o Git está configurado para ignorá-las por padrão. Sugerimos que você se utilize dessa mesma estrutura.
+1) Acerca do último item logo acima, criamos uma pasta "H3Lenchanced" para armazenar o código fonte e as subpastas ".../H3Lenchanced/projects_linux" e "...\H3Lenchanced\projects_windows" para guardar os projetos. Estas últimas são importantes porque o Git está configurado para ignorá-las por padrão. Sugerimos que você se utilize dessa mesma estrutura.
 
 2) Se você deseja compilar os arquivos no Mac ou utilizar uma engine diferente da GoldSource, terá que esperar. No momento essas ações ainda não são completamente possíveis (15/03/17). Leia mais informações [aqui](https://github.com/SamVanheer/HLEnhanced/wiki/Compiling).
 
