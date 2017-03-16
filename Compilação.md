@@ -42,7 +42,7 @@ Nós seguimos e recomendamos as instruções do repositório original: [https://
 
 4) Agora a programação e o domínio da IDE são com você.
 
-![Projeto aberto](http://i.imgur.com/hdtJw7y.png)
+[![Projeto aberto](http://i.imgur.com/hdtJw7y.png)](http://i.imgur.com/hdtJw7y.png)
 
 ## Compilando no Linux
 
