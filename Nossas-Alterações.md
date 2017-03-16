@@ -56,6 +56,7 @@ Arquivos:
 - game/shared/entities/weapons/CFlyingCrowbar.h.
 
 Commits:
+- [Restante do código do tiro secundário (estava faltando)](https://github.com/xalalau/H3LEnhanced/commit/4ed36b3186f99ae7cedfda7e7568d55b2bbcc6d4);
 - [Tiro secundário (modo de arremesso)](https://github.com/xalalau/H3LEnhanced/commit/7c8b444f355bed1aed0785c81e09164b4058736e).
 </p></details>
 
