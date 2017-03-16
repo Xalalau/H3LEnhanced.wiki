@@ -9,7 +9,7 @@ Antes de qualquer coisa, note que o H3LEnchanced não é o Hu3-Life intero, é a
 Contém:
 
 **H3LEnchanced-Mod.zip**
-- é o [mod oficial do HLEnchanced](https://github.com/SamVanheer/HLEnhanced-Game) levemente alterado, onde:
+- é o [mod oficial do HLEnchanced](https://github.com/SamVanheer/HLEnhanced-Game), onde:
   - incluímos o sample.wad;
   - incluímos alguns dos nossos arquivos de configuração do Hu3-Life;
   - incluímos os mapas hl_c00, hl_c01_a1 e hl_c01_a2 do Sven Coop para testar o modo coop;
