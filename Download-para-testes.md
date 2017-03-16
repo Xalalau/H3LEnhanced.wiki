@@ -18,9 +18,13 @@ Contém:
   - alguns arquivos já estão corretamente renomeados.
 - quase não atualizamos.
 
-**client.dll e hl.dll**
-- todas as nossas alterações estão [listadas aqui](https://github.com/xalalau/H3LEnhanced/wiki/Nossas-Altera%C3%A7%C3%B5es);
-- recebem muitas atualizações.
+**client.dll e hl.dll / client.so e hl.so**
+- São as bibliotecas do Mod, o código do HL1, onde:
+  - incluímos todas as nossas alterações, [listadas aqui](https://github.com/xalalau/H3LEnhanced/wiki/Nossas-Altera%C3%A7%C3%B5es);
+- os ".dll" são para Windows e os ".so" para Linux.
+- estamos sempre os atualizando no Dropbox;
+
+
 
 ## Instalação
 
