@@ -28,12 +28,12 @@ Contém:
 
 ## Instalação
 
-- Tenha o Half-Life 1 comprado e instalado no Steam;
-- Descompacte o H3LEnchanced-Mod.zip dentro da pasta ".../steamapps/common/Half-Life";
-- Coloque o client.dll dentro de ".../Half-Life/hlenchanced/cl_dlls";
-- Coloque o hl.dll dentro de ".../Half-Life/hlenchanced/dlls";
-- Reinicie o Steam;
-- O mod estará listado na biblioteca e pronto para uso.
+1) Tenha o Half-Life 1 comprado e instalado no Steam;
+2) Descompacte o H3LEnchanced-Mod.zip dentro da pasta ".../steamapps/common/Half-Life";
+3) Coloque o client.dll dentro de ".../Half-Life/hlenchanced/cl_dlls";
+4) Coloque o hl.dll dentro de ".../Half-Life/hlenchanced/dlls";
+5) Reinicie o Steam;
+6) O mod estará listado na biblioteca e pronto para uso.
 
 ## Atualização
 
