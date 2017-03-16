@@ -1,3 +1,21 @@
+<!-- !!! FORMATÇÃO!!! -->
+
+<!-- ################# -->
+<!--
+<details>
+<summary></summary><p>
+<br/><i></i>
+
+Arquivos:
+- ;
+- .
+
+Commits:
+- []();
+- []().
+</p></details>
+-->
+
 # ![lupa](http://i.imgur.com/rzWQeHm.png) Modificações do Hu3-Life
 
 Este documento visa manter o projeto o mais transparente possível para garantir a sua interpretação.
@@ -13,6 +31,21 @@ Boa leitura:
 
 <!-- ############################################################ -->
 ## Armas
+
+<!-- ################# -->
+<details>
+<summary>Crowbar (Arma Banana)</summary><p>
+<br/><i>De bananada nos seus inimigos até que eles morrem. Você pode arremessá-la também, caso queira.</i>
+
+Arquivos:
+- game/shared/entities/weapons/CCrowbar.cpp;
+- game/shared/entities/weapons/CCrowbar.h;
+- game/shared/entities/weapons/CFlyingCrowbar.cpp;
+- game/shared/entities/weapons/CFlyingCrowbar.h.
+
+Commits:
+- [Implementação](https://github.com/xalalau/H3LEnhanced/commit/7c8b444f355bed1aed0785c81e09164b4058736e).
+</p></details>
 
 <!-- ################# -->
 <details>
@@ -234,23 +267,3 @@ Commits:
 - [Pancada lança os jogadores bem longe](https://github.com/xalalau/H3LEnhanced/commit/ed0c5dbffff1db3ac0552ee0d190d17ecd006dce);
 - [Vômito ficou rápido, grande e nojento](https://github.com/xalalau/H3LEnhanced/commit/0a57a5e2ae24e68991582bb12f55693e1e97eeb0).
 </p></details>
-
-
-
-<!-- !!! FORMATÇÃO!!! -->
-
-<!-- ################# -->
-<!--
-<details>
-<summary></summary><p>
-<br/><i></i>
-
-Arquivos:
-- ;
-- .
-
-Commits:
-- []();
-- []().
-</p></details>
--->
