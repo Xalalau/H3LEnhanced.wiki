@@ -98,6 +98,18 @@ Commits:
 - [Foram engrossados em 50 unidades por padrão](https://github.com/xalalau/H3LEnhanced/commit/76d93cd4f51c7a94cf7df3388754927219102d9f).
 </p></details>
 
+<!-- ################# -->
+<details>
+<summary>Refrigerantes</summary><p>
+<br/><i>No Hu3-Life os refrigerantes fazem muito bem.</i>
+
+Arquivos:
+- game/server/entities/effects/CItemSoda.cpp.
+
+Commits:
+- [Latinhas recuperam 50 de vida](https://github.com/xalalau/H3LEnhanced/commit/5bc446c88ddb025d681317053974b29bd3c562dd).
+</p></details>
+
 <!-- ############################################################ -->
 ## Física
 
