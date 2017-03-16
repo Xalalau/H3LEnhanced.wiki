@@ -34,6 +34,18 @@ Boa leitura:
 
 <!-- ################# -->
 <details>
+<summary>Crossbow (Relógio 4:20)</summary><p>
+<br/><i>Nossos atiradores de elite utilizam esse equipamento.</i>
+
+Arquivos:
+- game/shared/entities/weapons/CCrossbow.cpp.
+
+Commits:
+- [Lançamentos de bananas com velocidade aleatória entre 10 e 2500](https://github.com/xalalau/H3LEnhanced/commit/ea88a3c58d6d2d95083623679fffe121b780bb91).
+</p></details>
+
+<!-- ################# -->
+<details>
 <summary>Crowbar (Arma Banana)</summary><p>
 <br/><i>Dê bananadas nos seus inimigos até que eles morram. Você pode arremessá-las também, caso queira.</i>
 
