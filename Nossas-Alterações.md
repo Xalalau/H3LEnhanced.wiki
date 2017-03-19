@@ -107,7 +107,7 @@ Commits:
 
 <!-- ################# -->
 <details>
-<summary>Lasers</summary><p>
+<summary>beam</summary><p>
 <br/><i>Todos eles.</i>
 
 Arquivos:
@@ -119,7 +119,7 @@ Commits:
 
 <!-- ################# -->
 <details>
-<summary>Refrigerantes</summary><p>
+<summary>item_sodacan</summary><p>
 <br/><i>No Hu3-Life os refrigerantes fazem muito bem.</i>
 
 Arquivos:
