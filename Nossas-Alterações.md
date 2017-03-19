@@ -32,6 +32,36 @@ Boa leitura:
 <!-- ############################################################ -->
 <!-- ############################################################ -->
 
+## Consertos
+
+<!-- ################# -->
+<details>
+<summary>A recarga de armadura estava hardcoded</summary><p>
+<br/><i>A entidade func_recharge não estava integrada corretamente com a
+variável global de armadura.</i>
+
+Arquivos:
+- game/server/entities/items/CRecharge.cpp.
+
+Commits:
+- [Alteração](https://github.com/xalalau/H3LEnhanced/commit/119f53f1173a8217b7438e9366edae0068cbba02).
+</p></details>
+
+<!-- ################# -->
+<details>
+<summary>Bug na movimentação do jogador</summary><p>
+<br/><i>Esse é um problema que perturba modders da goldsource desde sempre... Os jogadores ficam com a visão (controlada pelo mouse) limitada a um tipo de cone de 45º fixo para frente.</i>
+
+Arquivos:
+- game/client/input/inputw32.cpp.
+
+Commits:
+- [Implementação](https://github.com/xalalau/H3LEnhanced/commit/6216c84d4603a03bfb4ad02114a701414fa8710f)
+</p></details>
+
+<!-- ############################################################ -->
+<!-- ############################################################ -->
+
 ## Entidades
 
 <!-- ############################################################ -->
@@ -159,6 +189,51 @@ Commits:
 - [Latinhas recuperam 50 de vida](https://github.com/xalalau/H3LEnhanced/commit/5bc446c88ddb025d681317053974b29bd3c562dd).
 </p></details>
 
+<!-- ############################################################ -->
+### NPCs
+
+<!-- ################# -->
+<details>
+<summary>monster_barnacle (Samambaia Carnívora do Acre)</summary><p>
+<br/><i>Samambaia do Acre muito conhecida por ingerir carne humana.</i>
+
+Arquivos:
+- game/server/entities/NPCs/CBarnacle.cpp;
+- game/server/entities/NPCs/CBarnacle.h.
+
+Commits:
+- [Sangue alterado de 25 para 1](https://github.com/xalalau/H3LEnhanced/commit/62c52cefa2a2c48d4c345a2818259cf572ecb4b5);
+- [Velocidade de puxada aumentada](https://github.com/xalalau/H3LEnhanced/commit/fb62eecd5141e3fcd433abe0dafe96a591dd30c6).
+</p></details>
+
+<!-- ################# -->
+<details>
+<summary>monster_bigmomma (Bicho Piruleta)</summary><p>
+<br/><i>O bicho Piruleta é um rapaz pelado, verde e gigante do Acre. Suas atividades são saltitar e rir. Ele é conhecido pela capacidade de defecar pequenos aliens nativos desse estado e por poder varejar bolas de porra a muitos metros de distância.</i>
+
+Arquivos:
+- game/server/entities/NPCs/CBigMomma.cpp;
+- game/server/entities/NPCs/CBigMomma.h.
+
+Commits:
+- [Pode soltar até 100 aliens](https://github.com/xalalau/H3LEnhanced/commit/de0c52c72e0ccfbc7f2b166a1e7cf6a39d9557ec);
+- [Dano foi adequado ao gameplay](https://github.com/xalalau/H3LEnhanced/commit/a9614dff377d9dc00485c0e94e9d916a4b46c380).
+</p></details>
+
+<!-- ################# -->
+<details>
+<summary>monster_bullchicken (Dinossauro Cidadão Do Acre)</summary><p>
+<br/><i>Um morador do Acre.</i>
+
+Arquivos:
+- game/server/entities/NPCs/CBullsquid.cpp;
+- game/server/entities/NPCs/CSquidSpit.cpp.
+
+Commits:
+- [Pancada lança os jogadores bem longe](https://github.com/xalalau/H3LEnhanced/commit/ed0c5dbffff1db3ac0552ee0d190d17ecd006dce);
+- [Vômito ficou rápido, grande e nojento](https://github.com/xalalau/H3LEnhanced/commit/0a57a5e2ae24e68991582bb12f55693e1e97eeb0).
+</p></details>
+
 <!-- ################# -->
 <details>
 <summary>monster_generic_god</summary><p>
@@ -173,64 +248,7 @@ Commits:
 
 <!-- ################# -->
 <details>
-<summary>player (Gordon Freeman)</summary><p>
-<br/><i>O mito.</i>
-
-Arquivos:
-- game/server/entities/player/CBasePlayer.server.cpp.
-
-Commits:
-- [Sangue padrão alterado para 169](https://github.com/xalalau/H3LEnhanced/commit/4caf239c1b28ae9a5235807ec607aabea00b3855).
-</p></details>
-
-<!-- ############################################################ -->
-### NPCs
-
-<!-- ################# -->
-<details>
-<summary>Barnacle (Samambaia Carnívora do Acre)</summary><p>
-<br/><i>Samambaia do Acre muito conhecida por ingerir carne humana.</i>
-
-Arquivos:
-- game/server/entities/NPCs/CBarnacle.cpp;
-- game/server/entities/NPCs/CBarnacle.h.
-
-Commits:
-- [Sangue alterado de 25 para 1](https://github.com/xalalau/H3LEnhanced/commit/62c52cefa2a2c48d4c345a2818259cf572ecb4b5);
-- [Velocidade de puxada aumentada](https://github.com/xalalau/H3LEnhanced/commit/fb62eecd5141e3fcd433abe0dafe96a591dd30c6).
-</p></details>
-
-<!-- ################# -->
-<details>
-<summary>Big Momma (Bicho Piruleta)</summary><p>
-<br/><i>O bicho Piruleta é um rapaz pelado, verde e gigante do Acre. Suas atividades são saltitar e rir. Ele é conhecido pela capacidade de defecar pequenos aliens nativos desse estado e por poder varejar bolas de porra a muitos metros de distância.</i>
-
-Arquivos:
-- game/server/entities/NPCs/CBigMomma.cpp;
-- game/server/entities/NPCs/CBigMomma.h.
-
-Commits:
-- [Pode soltar até 100 aliens](https://github.com/xalalau/H3LEnhanced/commit/de0c52c72e0ccfbc7f2b166a1e7cf6a39d9557ec);
-- [Dano foi adequado ao gameplay](https://github.com/xalalau/H3LEnhanced/commit/a9614dff377d9dc00485c0e94e9d916a4b46c380).
-</p></details>
-
-<!-- ################# -->
-<details>
-<summary>Bullsquid (Dinossauro Cidadão Do Acre)</summary><p>
-<br/><i>Um morador do Acre.</i>
-
-Arquivos:
-- game/server/entities/NPCs/CBullsquid.cpp;
-- game/server/entities/NPCs/CSquidSpit.cpp.
-
-Commits:
-- [Pancada lança os jogadores bem longe](https://github.com/xalalau/H3LEnhanced/commit/ed0c5dbffff1db3ac0552ee0d190d17ecd006dce);
-- [Vômito ficou rápido, grande e nojento](https://github.com/xalalau/H3LEnhanced/commit/0a57a5e2ae24e68991582bb12f55693e1e97eeb0).
-</p></details>
-
-<!-- ################# -->
-<details>
-<summary>Houndeye (Bicho Banana Hu3)</summary><p>
+<summary>monster_houndeye (Bicho Banana Hu3)</summary><p>
 <br/><i>Animal da fauna acreana.</i>
 
 Arquivos:
@@ -242,7 +260,7 @@ Commits:
 
 <!-- ################# -->
 <details>
-<summary>Scientist (Cientistas Corinthianos)</summary><p>
+<summary>monster_scientist (Cientistas Corinthianos)</summary><p>
 <br/><i>Futebol é ciência.</i>
 
 Arquivos:
@@ -252,21 +270,37 @@ Commits:
 - [Flag gag corta respostas](https://github.com/xalalau/H3LEnhanced/commit/9c5a34ede52e56bcc0cf301c867764b369998021).
 </p></details>
 
-<!-- ############################################################ -->
-<!-- ############################################################ -->
-## Física
+<!-- ################# -->
+<details>
+<summary>monster_scientist_falsificado</summary><p>
+<br/><i>Quando por alguma razão o nosso cientista faz o jogo dar pau, usamos essa falsificação no lugar.</i>
+
+Arquivos:
+- game/server/entities/NPCs/CScientistParaguai.cpp;
+- game/server/entities/NPCs/CScientistParaguai.h;
+- game/server/entities/NPCs/CMakeLists.txt.
+
+Commits:
+- [implementação](https://github.com/xalalau/H3LEnhanced/commit/0d7b0ddb4b5991eaafb4099b1733f3e8a41db071).
+</p></details>
 
 <!-- ################# -->
 <details>
-<summary>Conserto de um bug na movimentação do jogador</summary><p>
-<br/><i>Esse é um problema que perturba modders da goldsource desde sempre... Os jogadores ficam com a visão (controlada pelo mouse) limitada a um tipo de cone de 45º fixo para frente.</i>
+<summary>monster_scientist_giant</summary><p>
+<br/><i>Versão gigantesca do nosso cientista normal.</i>
 
 Arquivos:
-- game/client/input/inputw32.cpp.
+- game/server/entities/NPCs/CScientistGiant.cpp;
+- game/server/entities/NPCs/CScientistGiant.h;
+- game/server/entities/NPCs/CMakeLists.txt.
 
 Commits:
-- [Implementação](https://github.com/xalalau/H3LEnhanced/commit/6216c84d4603a03bfb4ad02114a701414fa8710f)
+- [implementação](https://github.com/xalalau/H3LEnhanced/commit/d073d89f3c6e3e2afaac54278c01ff5d974a6710).
 </p></details>
+
+<!-- ############################################################ -->
+<!-- ############################################################ -->
+## Física
 
 <!-- ################# -->
 <details>
@@ -336,19 +370,6 @@ Commits:
 
 <!-- ################# -->
 <details>
-<summary>Conserto: a recarga de armadura estava hardcoded</summary><p>
-<br/><i>A entidade func_recharge não estava integrada corretamente com a
-variável global de armadura.</i>
-
-Arquivos:
-- game/server/entities/items/CRecharge.cpp.
-
-Commits:
-- [Alteração](https://github.com/xalalau/H3LEnhanced/commit/119f53f1173a8217b7438e9366edae0068cbba02).
-</p></details>
-
-<!-- ################# -->
-<details>
 <summary>Jogo preparado para processar sangue negativo</summary><p>
 <br/><i> Nós não estávamos entendendo porque os aliados e itens só eram capazes de dar sangue ao player, então fizemos o favor de adicionar a parte negativa.</i>
 
@@ -371,6 +392,18 @@ Arquivos:
 Commits:
 - [Consertos](https://github.com/xalalau/H3LEnhanced/commit/39277bbf41107cbc29d56cd87167e489f54b36ed);
 - [Implementação](https://github.com/xalalau/H3LEnhanced/commit/af116de782c88cff27d914843b70ae8cf23de4f4).
+</p></details>
+
+<!-- ################# -->
+<details>
+<summary>Sangue máximo do jogador aumentado para 169</summary><p>
+<br/><i>Porque 69 é um número fascinante.</i>
+
+Arquivos:
+- game/server/entities/player/CBasePlayer.server.cpp.
+
+Commits:
+- [Implementação](https://github.com/xalalau/H3LEnhanced/commit/4caf239c1b28ae9a5235807ec607aabea00b3855).
 </p></details>
 
 <!-- ################# -->
