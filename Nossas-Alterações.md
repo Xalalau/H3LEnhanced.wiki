@@ -217,7 +217,7 @@ Commits:
 <!-- ################# -->
 <details>
 <summary>Jogo preparado para processar sangue negativo</summary><p>
-<br/><i> Nós não estávamos entendendo porque o Half-Life 1 só era capaz de dar sangue ao player, então fizemos o favor de adicionar a parte negativa.</i>
+<br/><i> Nós não estávamos entendendo porque os aliados e itens só eram capazes de dar sangue ao player, então fizemos o favor de adicionar a parte negativa.</i>
 
 Arquivos:
 - game/server/entities/CBaseEntity.server.cpp.
