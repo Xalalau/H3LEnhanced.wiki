@@ -354,7 +354,7 @@ Commits:
 
 <!-- ################# -->
 <details>
-<summary>houndeye (Bicho Banana Hu3)</summary><p>
+<summary>Houndeye (Bicho Banana Hu3)</summary><p>
 <br/><i>Animal da fauna acreana.</i>
 
 Arquivos:
