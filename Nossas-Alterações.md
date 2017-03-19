@@ -248,6 +248,20 @@ Commits:
 
 <!-- ################# -->
 <details>
+<summary>monster_peitos_gloriosos</summary><p>
+<br/><i>Uma moça de peitos muito especiais e digitalmente animados.</i>
+
+Arquivos:
+- game/server/entities/NPCs/CGloriousBreasts.cpp;
+- game/server/entities/NPCs/CGloriousBreasts.h;
+- game/server/entities/NPCs/CMakeLists.txt.
+
+Commits:
+- [Implementação](https://github.com/xalalau/H3LEnhanced/commit/bebd4eb44f6a69dd50abec23485276945e572a8a).
+</p></details>
+
+<!-- ################# -->
+<details>
 <summary>monster_houndeye (Bicho Banana Hu3)</summary><p>
 <br/><i>Animal da fauna acreana.</i>
 
