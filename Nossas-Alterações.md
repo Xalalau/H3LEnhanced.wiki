@@ -1,4 +1,4 @@
-<!-- !!! FORMATÇÃO!!! -->
+<!-- !!! FORMATAÇÃO!!! -->
 
 <!-- ################# -->
 <!--
@@ -77,7 +77,17 @@ Commits:
 <!-- ############################################################ -->
 ## Entidades
 
-<!-- !!! FORMATÇÃO!!! -->
+<!-- ################# -->
+<details>
+<summary>beam</summary><p>
+<br/><i>Todos eles.</i>
+
+Arquivos:
+- game/server/entities/effects/CBeam.cpp.
+
+Commits:
+- [Foram engrossados em 50 unidades por padrão](https://github.com/xalalau/H3LEnhanced/commit/76d93cd4f51c7a94cf7df3388754927219102d9f).
+</p></details>
 
 <!-- ################# -->
 <details>
@@ -105,8 +115,6 @@ Commits:
 - [Implementação](https://github.com/xalalau/H3LEnhanced/commit/b18ceee9bccd4c4c6e21cd2292751b56465a8a78).
 </p></details>
 
-<!-- !!! FORMATÇÃO!!! -->
-
 <!-- ################# -->
 <details>
 <summary>func_parent</summary><p>
@@ -123,6 +131,18 @@ Commits:
 
 <!-- ################# -->
 <details>
+<summary>item_sodacan</summary><p>
+<br/><i>No Hu3-Life os refrigerantes fazem muito bem.</i>
+
+Arquivos:
+- game/server/entities/effects/CItemSoda.cpp.
+
+Commits:
+- [Latinhas recuperam 50 de vida](https://github.com/xalalau/H3LEnhanced/commit/5bc446c88ddb025d681317053974b29bd3c562dd).
+</p></details>
+
+<!-- ################# -->
+<details>
 <summary>player (Gordon Freeman)</summary><p>
 <br/><i>O mito.</i>
 
@@ -133,29 +153,6 @@ Commits:
 - [Sangue padrão alterado para 169](https://github.com/xalalau/H3LEnhanced/commit/4caf239c1b28ae9a5235807ec607aabea00b3855).
 </p></details>
 
-<!-- ################# -->
-<details>
-<summary>beam</summary><p>
-<br/><i>Todos eles.</i>
-
-Arquivos:
-- game/server/entities/effects/CBeam.cpp.
-
-Commits:
-- [Foram engrossados em 50 unidades por padrão](https://github.com/xalalau/H3LEnhanced/commit/76d93cd4f51c7a94cf7df3388754927219102d9f).
-</p></details>
-
-<!-- ################# -->
-<details>
-<summary>item_sodacan</summary><p>
-<br/><i>No Hu3-Life os refrigerantes fazem muito bem.</i>
-
-Arquivos:
-- game/server/entities/effects/CItemSoda.cpp.
-
-Commits:
-- [Latinhas recuperam 50 de vida](https://github.com/xalalau/H3LEnhanced/commit/5bc446c88ddb025d681317053974b29bd3c562dd).
-</p></details>
 
 <!-- ############################################################ -->
 ## Física
