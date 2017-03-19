@@ -77,6 +77,22 @@ Commits:
 <!-- ############################################################ -->
 ## Entidades
 
+<!-- !!! FORMATÇÃO!!! -->
+
+<!-- ################# -->
+<details>
+<summary>foodshooter</summary><p>
+<br/><i>Espalha comidas brasileiras pelo ambiente.</i>
+
+Arquivos:
+- game/server/entities/effects/CFoodShooter.cpp;
+- game/server/entities/effects/CFoodShooter.h;
+- game/server/entities/effects/CMakeLists.txt.
+
+Commits:
+- [Implementação](https://github.com/xalalau/H3LEnhanced/commit/982305a7bb622efa96aebace37c3e9994bf589a5).
+</p></details>
+
 <!-- ################# -->
 <details>
 <summary>func_healthcharger (SUS)</summary><p>
