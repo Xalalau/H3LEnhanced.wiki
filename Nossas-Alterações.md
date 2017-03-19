@@ -79,7 +79,7 @@ Commits:
 
 <!-- ################# -->
 <details>
-<summary>func_healthcharger (Unidade SUS de Parede)</summary><p>
+<summary>func_healthcharger (SUS)</summary><p>
 <br/><i>O governo não cuida de você só na vida real, ele cuida de você no Hu3-Life também! Ao usar essa entidade, o player perde 7 de vida por segundo.</i>
 
 Arquivos:
