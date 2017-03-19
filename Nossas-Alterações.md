@@ -69,7 +69,7 @@ Commits:
 
 <!-- ################# -->
 <details>
-<summary>Crossbow</summary><p>
+<summary>weapon_crossbow</summary><p>
 <br/><i>Arma Relógio 4:20 - Nossos atiradores de elite utilizam esse equipamento.</i>
 
 Arquivos:
@@ -81,7 +81,7 @@ Commits:
 
 <!-- ################# -->
 <details>
-<summary>Crowbar</summary><p>
+<summary>weapon_crowbar</summary><p>
 <br/><i>Arma Banana - Dê bananadas nos seus inimigos até que eles morram. Você pode arremessá-las também, caso queira.</i>
 
 Arquivos:
@@ -99,7 +99,7 @@ Commits:
 
 <!-- ################# -->
 <details>
-<summary>Glock</summary><p>
+<summary>weapon_glock</summary><p>
 <br/><i>Arma Pistola Gangster - Objeto digno de um gangster e manipulado por um deus (Gordon). Obviamente ela é sacada e usada na altura da cabeça, pois isso dá estilo às mortes dos inimigos.</i>
 
 Arquivos:
@@ -111,7 +111,19 @@ Commits:
 
 <!-- ################# -->
 <details>
-<summary>Satchel</summary><p>
+<summary>weapon_handgrenade</summary><p>
+<br/><i>Feijoada - Um produto brasileiro.</i>
+
+Arquivos:
+- game/shared/entities/weapons/CHandGrenade.cpp.
+
+Commits:
+- [Som "AH, QUE DELICIA" ao jogar](https://github.com/xalalau/H3LEnhanced/commit/f1901f2bd35809fdd33e54f45ef9bef9d07dcb8a).
+</p></details>
+
+<!-- ################# -->
+<details>
+<summary>weapon_satchel</summary><p>
 <br/><i>Churrasqueira Controle Remoto - Aperta o número 1, liga.</i>
 
 Arquivos:
@@ -190,7 +202,7 @@ Commits:
 </p></details>
 
 <!-- ############################################################ -->
-### NPCs
+### Monstros
 
 <!-- ################# -->
 <details>
