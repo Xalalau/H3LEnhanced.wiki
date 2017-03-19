@@ -143,6 +143,18 @@ Commits:
 
 <!-- ################# -->
 <details>
+<summary>monster_generic_god</summary><p>
+<br/><i>Essa função é um atalho fácil para criarmos monstros com sangue estupidamente alto, praticamente imortais.</i>
+
+Arquivos:
+- game/server/entities/NPCs/CGenericMonsterGod.cpp;.
+
+Commits:
+- [Implementação](https://github.com/xalalau/H3LEnhanced/commit/f28aae86e32d3222dd2a8ffb61f8a73c44a87153).
+</p></details>
+
+<!-- ################# -->
+<details>
 <summary>player (Gordon Freeman)</summary><p>
 <br/><i>O mito.</i>
 
