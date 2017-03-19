@@ -69,8 +69,8 @@ Commits:
 
 <!-- ################# -->
 <details>
-<summary>Crossbow (Relógio 4:20)</summary><p>
-<br/><i>Nossos atiradores de elite utilizam esse equipamento.</i>
+<summary>Crossbow</summary><p>
+<br/><i>Arma Relógio 4:20, nossos atiradores de elite utilizam esse equipamento.</i>
 
 Arquivos:
 - game/shared/entities/weapons/CCrossbow.cpp.
@@ -81,8 +81,8 @@ Commits:
 
 <!-- ################# -->
 <details>
-<summary>Crowbar (Arma Banana)</summary><p>
-<br/><i>Dê bananadas nos seus inimigos até que eles morram. Você pode arremessá-las também, caso queira.</i>
+<summary>Crowbar</summary><p>
+<br/><i>Arma Banana. Dê bananadas nos seus inimigos até que eles morram. Você pode arremessá-las também, caso queira.</i>
 
 Arquivos:
 - game/shared/entities/weapons/CCrowbar.cpp;
@@ -99,8 +99,8 @@ Commits:
 
 <!-- ################# -->
 <details>
-<summary>Glock (Pistola Gangster)</summary><p>
-<br/><i>Uma pistola digna de um gangster e manipulada por um deus. Obviamente ela é sacada e usada na altura da cabeça, pois isso dá estilo às mortes dos inimigos.</i>
+<summary>Glock</summary><p>
+<br/><i>Arma Pistola Gangster, objeto digno de um gangster e manipulado por um deus (Gordon). Obviamente ela é sacada e usada na altura da cabeça, pois isso dá estilo às mortes dos inimigos.</i>
 
 Arquivos:
 - game/shared/entities/weapons/CGlock.cpp.
@@ -111,8 +111,8 @@ Commits:
 
 <!-- ################# -->
 <details>
-<summary>Satchel (Churrasqueira Controle Remoto)</summary><p>
-<br/><i></i>
+<summary>Satchel</summary><p>
+<br/><i>Churrasqueira Controle Remoto. Aperta o número 1, liga.</i>
 
 Arquivos:
 - game/shared/entities/weapons/CSatchel.cpp.
@@ -128,7 +128,7 @@ Commits:
 <!-- ################# -->
 <details>
 <summary>beam</summary><p>
-<br/><i>Todos eles.</i>
+<br/><i>Os lasers do HL no geral.</i>
 
 Arquivos:
 - game/server/entities/effects/CBeam.cpp.
