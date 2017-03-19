@@ -118,7 +118,7 @@ Commits:
 <!-- ################# -->
 <details>
 <summary>func_parent</summary><p>
-<br/><i>Uma função feita por nós. Ela torna possível que uma entidade seja seguida por até 16 outras ao se mover.</i>
+<br/><i>Uma função feita por nós. Ela é capaz de arrastar consigo até 16 outras entidades ao se mover.</i>
 
 Arquivos:
 - game/server/entities/CMakeLists.txt;
