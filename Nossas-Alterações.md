@@ -79,6 +79,18 @@ Commits:
 - [Tempo de recarga ajustado](https://github.com/xalalau/H3LEnhanced/commit/96bb65a2fc09454dcac8cad820ff940e6228a4c1).
 </p></details>
 
+<!-- ################# -->
+<details>
+<summary>Satchel (Churrasqueira Controle Remoto)</summary><p>
+<br/><i></i>
+
+Arquivos:
+- game/shared/entities/weapons/CSatchel.cpp.
+
+Commits:
+- [Adicionados sons do Faustão](https://github.com/xalalau/H3LEnhanced/commit/5ee392c32f6521657837a4c72bd92cfb3021ed34).
+</p></details>
+
 <!-- ############################################################ -->
 
 ### Geral
@@ -226,6 +238,18 @@ Arquivos:
 
 Commits:
 - [Solta anéis verdes ao invés de azuis](https://github.com/xalalau/H3LEnhanced/commit/919758c4edaea7c29280277d85311e75514369c2).
+</p></details>
+
+<!-- ################# -->
+<details>
+<summary>Scientist (Cientistas Corinthianos)</summary><p>
+<br/><i>Futebol é ciência.</i>
+
+Arquivos:
+- game/server/entities/NPCs/CScientist.cpp.
+
+Commits:
+- [Flag gag corta respostas](https://github.com/xalalau/H3LEnhanced/commit/9c5a34ede52e56bcc0cf301c867764b369998021).
 </p></details>
 
 <!-- ############################################################ -->
