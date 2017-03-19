@@ -52,10 +52,11 @@ Commits:
 Arquivos:
 - game/shared/entities/weapons/CCrowbar.cpp;
 - game/shared/entities/weapons/CCrowbar.h;
-- game/shared/entities/weapons/CFlyingCrowbar.cpp;
-- game/shared/entities/weapons/CFlyingCrowbar.h.
+- game/server/entities/weapons/CFlyingCrowbar.cpp;
+- game/server/entities/weapons/CFlyingCrowbar.h.
 
 Commits:
+- [Arquivos do tiro secundário movidos](https://github.com/xalalau/H3LEnhanced/commit/726f832a5907cffeaba6296e60247633597f5615);
 - [Arquivos do tiro secundário adicionados no CMake](https://github.com/xalalau/H3LEnhanced/commit/5731cbb3ce7b46022d49877f55869913f4dd35f0);
 - [Restante do código do tiro secundário (estava faltando)](https://github.com/xalalau/H3LEnhanced/commit/4ed36b3186f99ae7cedfda7e7568d55b2bbcc6d4);
 - [Tiro secundário (modo de arremesso)](https://github.com/xalalau/H3LEnhanced/commit/7c8b444f355bed1aed0785c81e09164b4058736e).
