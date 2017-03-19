@@ -123,6 +123,18 @@ Commits:
 
 <!-- ################# -->
 <details>
+<summary>player (Gordon Freeman)</summary><p>
+<br/><i>O mito.</i>
+
+Arquivos:
+- game/server/entities/player/CBasePlayer.server.cpp.
+
+Commits:
+- [Sangue padrão alterado para 169](https://github.com/xalalau/H3LEnhanced/commit/4caf239c1b28ae9a5235807ec607aabea00b3855).
+</p></details>
+
+<!-- ################# -->
+<details>
 <summary>beam</summary><p>
 <br/><i>Todos eles.</i>
 
