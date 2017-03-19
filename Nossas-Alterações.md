@@ -274,6 +274,24 @@ Commits:
 
 <!-- ################# -->
 <details>
+<summary>monster_pedestre_*</summary><p>
+<br/><i>monster_pedestre_1 ao 3. Nossos cidadãos do morro.</i>
+
+Arquivos:
+- game/server/entities/NPCs/CMakeLists.txt;
+- game/server/entities/NPCs/CPedestrian1.cpp;
+- game/server/entities/NPCs/CPedestrian1.h;
+- game/server/entities/NPCs/CPedestrian2.cpp;
+- game/server/entities/NPCs/CPedestrian2.h;
+- game/server/entities/NPCs/CPedestrian3.cpp;
+- game/server/entities/NPCs/CPedestrian3.h.
+
+Commits:
+- [Implementação](https://github.com/xalalau/H3LEnhanced/commit/bbdc345e9afd810a2ded1655972eb2d8eba83ab8).
+</p></details>
+
+<!-- ################# -->
+<details>
 <summary>monster_puta_*</summary><p>
 <br/><i>Do monster_puta_1 ao monster_puta_4. Elas gemem bastante no gameplay.</i>
 
