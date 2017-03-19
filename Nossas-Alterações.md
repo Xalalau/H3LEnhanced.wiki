@@ -89,6 +89,22 @@ Commits:
 - [Implementação](https://github.com/xalalau/H3LEnhanced/commit/b18ceee9bccd4c4c6e21cd2292751b56465a8a78).
 </p></details>
 
+<!-- !!! FORMATÇÃO!!! -->
+
+<!-- ################# -->
+<details>
+<summary>func_parent</summary><p>
+<br/><i>Uma função feita por nós. Ela torna possível que uma entidade seja seguida por até 16 outras ao se mover.</i>
+
+Arquivos:
+- game/server/entities/CMakeLists.txt;
+- game/server/entities/CParentDoor.cpp;
+- game/server/entities/CParentDoor.h.
+
+Commits:
+- [Implementação](https://github.com/xalalau/H3LEnhanced/commit/bcfc971484a50a09fd91d1e7b98145d9467a61f3).
+</p></details>
+
 <!-- ################# -->
 <details>
 <summary>Lasers</summary><p>
