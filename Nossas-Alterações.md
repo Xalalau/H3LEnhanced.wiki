@@ -411,6 +411,20 @@ Commits:
 
 <!-- ################# -->
 <details>
+<summary>Adicionado comando mp_hu3_strip</summary><p>
+<br/><i>Esse comando remove as armas e a armadura do jogador.</i>
+
+Arquivos:
+- game/server/Server.cpp;
+- game/server/Server.h;
+- game/server/entities/player/CBasePlayer.server.game.cpp.
+
+Commits:
+- [Implementação](https://github.com/xalalau/H3LEnhanced/commit/d5bd20d91ead384f98ae7240de2033bed5dde587).
+</p></details>
+
+<!-- ################# -->
+<details>
 <summary>Agora os aliens espirram sangue amarelo</summary><p>
 <br/><i>Filetes de sangue amarelo saem dos coitados quando nós os acertamos.</i>
 
@@ -431,6 +445,18 @@ Arquivos:
 
 Commits:
 - [Alteração](https://github.com/xalalau/H3LEnhanced/commit/119f53f1173a8217b7438e9366edae0068cbba02).
+</p></details>
+
+<!-- ################# -->
+<details>
+<summary>Estrutura cvar_t alterada</summary><p>
+<br/><i>Tirei o tipo "const" de uma das variáveis para poder alterá-la no meio do código.</i>
+
+Arquivos:
+- common/cvardef.h.
+
+Commits:
+- [Alteração](https://github.com/xalalau/H3LEnhanced/commit/783a2e03c08bfd0c9b951010eef32559d676f0f1).
 </p></details>
 
 <!-- ################# -->
