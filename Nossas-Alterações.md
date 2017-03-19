@@ -70,7 +70,7 @@ Commits:
 <!-- ################# -->
 <details>
 <summary>Crossbow</summary><p>
-<br/><i>Arma Relógio 4:20, nossos atiradores de elite utilizam esse equipamento.</i>
+<br/><i>Arma Relógio 4:20 - Nossos atiradores de elite utilizam esse equipamento.</i>
 
 Arquivos:
 - game/shared/entities/weapons/CCrossbow.cpp.
@@ -82,7 +82,7 @@ Commits:
 <!-- ################# -->
 <details>
 <summary>Crowbar</summary><p>
-<br/><i>Arma Banana. Dê bananadas nos seus inimigos até que eles morram. Você pode arremessá-las também, caso queira.</i>
+<br/><i>Arma Banana - Dê bananadas nos seus inimigos até que eles morram. Você pode arremessá-las também, caso queira.</i>
 
 Arquivos:
 - game/shared/entities/weapons/CCrowbar.cpp;
@@ -100,7 +100,7 @@ Commits:
 <!-- ################# -->
 <details>
 <summary>Glock</summary><p>
-<br/><i>Arma Pistola Gangster, objeto digno de um gangster e manipulado por um deus (Gordon). Obviamente ela é sacada e usada na altura da cabeça, pois isso dá estilo às mortes dos inimigos.</i>
+<br/><i>Arma Pistola Gangster - Objeto digno de um gangster e manipulado por um deus (Gordon). Obviamente ela é sacada e usada na altura da cabeça, pois isso dá estilo às mortes dos inimigos.</i>
 
 Arquivos:
 - game/shared/entities/weapons/CGlock.cpp.
@@ -112,7 +112,7 @@ Commits:
 <!-- ################# -->
 <details>
 <summary>Satchel</summary><p>
-<br/><i>Churrasqueira Controle Remoto. Aperta o número 1, liga.</i>
+<br/><i>Churrasqueira Controle Remoto - Aperta o número 1, liga.</i>
 
 Arquivos:
 - game/shared/entities/weapons/CSatchel.cpp.
@@ -154,7 +154,7 @@ Commits:
 <!-- ################# -->
 <details>
 <summary>func_healthcharger</summary><p>
-<br/><i>Unidade de Parede do SUS. O governo não cuida de você só na vida real, ele cuida de você no Hu3-Life também! Ao usar essa entidade, o player perde 7 de vida por segundo.</i>
+<br/><i>Unidade de Parede do SUS - O governo não cuida de você só na vida real, ele cuida de você no Hu3-Life também! Ao usar essa entidade, o player perde 7 de vida por segundo.</i>
 
 Arquivos:
 - game/server/entities/items/CWallHealth.cpp.
@@ -195,7 +195,7 @@ Commits:
 <!-- ################# -->
 <details>
 <summary>monster_barnacle</summary><p>
-<br/><i>Samambaia Carnívora do Acre, muito conhecida por ingerir carne humana.</i>
+<br/><i>Samambaia Carnívora do Acre - Muito conhecida por ingerir carne humana.</i>
 
 Arquivos:
 - game/server/entities/NPCs/CBarnacle.cpp;
@@ -209,7 +209,7 @@ Commits:
 <!-- ################# -->
 <details>
 <summary>monster_bigmomma</summary><p>
-<br/><i>Bicho Piruleta, um rapaz pelado, verde e gigante do Acre. Suas atividades são saltitar e rir. Ele é conhecido pela capacidade de defecar pequenos aliens nativos desse estado e por poder varejar bolas de porra a muitos metros de distância.</i>
+<br/><i>Bicho Piruleta - Um rapaz pelado, verde e gigante do Acre. Suas atividades são saltitar e rir. Ele é conhecido pela capacidade de defecar pequenos aliens nativos desse estado e por poder varejar bolas de porra a muitos metros de distância.</i>
 
 Arquivos:
 - game/server/entities/NPCs/CBigMomma.cpp;
@@ -223,7 +223,7 @@ Commits:
 <!-- ################# -->
 <details>
 <summary>monster_bullchicken</summary><p>
-<br/><i>Dinossauro Cidadão Do Acre, um morador qualquer do Acre.</i>
+<br/><i>Dinossauro Cidadão Do Acre - Um morador qualquer do Acre.</i>
 
 Arquivos:
 - game/server/entities/NPCs/CBullsquid.cpp;
@@ -263,7 +263,7 @@ Commits:
 <!-- ################# -->
 <details>
 <summary>monster_houndeye</summary><p>
-<br/><i>Bicho Banana Hu3, animal da fauna acreana.</i>
+<br/><i>Bicho Banana Hu3 - Animal da fauna acreana.</i>
 
 Arquivos:
 - game/server/entities/NPCs/CHoundeye.cpp.
@@ -275,7 +275,7 @@ Commits:
 <!-- ################# -->
 <details>
 <summary>monster_pedestre_*</summary><p>
-<br/><i>monster_pedestre_1 ao 3. Nossos cidadãos do morro.</i>
+<br/><i>monster_pedestre_1 ao 3 - Nossos cidadãos do morro.</i>
 
 Arquivos:
 - game/server/entities/NPCs/CMakeLists.txt;
@@ -293,7 +293,7 @@ Commits:
 <!-- ################# -->
 <details>
 <summary>monster_puta_*</summary><p>
-<br/><i>Do monster_puta_1 ao monster_puta_4. Elas gemem bastante no gameplay.</i>
+<br/><i>Do monster_puta_1 ao monster_puta_4 - Putas que gemem bastante no gameplay.</i>
 
 Arquivos:
 - game/server/entities/NPCs/CBitch1.cpp;
@@ -314,7 +314,7 @@ Commits:
 <!-- ################# -->
 <details>
 <summary>monster_scientist</summary><p>
-<br/><i>Cientistas Corinthianos, porque futebol é ciência.</i>
+<br/><i>Cientistas Corinthianos - Porque futebol é ciência.</i>
 
 Arquivos:
 - game/server/entities/NPCs/CScientist.cpp.
