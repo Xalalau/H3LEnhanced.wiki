@@ -259,6 +259,29 @@ Commits:
 </p></details>
 
 <!-- ################# -->
+<!--
+<details>
+<summary>monster_puta_*</summary><p>
+<br/><i>Do monster_puta_1 ao monster_puta_4. Elas gemem bastante no gameplay.</i>
+
+Arquivos:
+- game/server/entities/NPCs/CBitch1.cpp;
+- game/server/entities/NPCs/CBitch1.h;
+- game/server/entities/NPCs/CBitch2.cpp;
+- game/server/entities/NPCs/CBitch2.h;
+- game/server/entities/NPCs/CBitch3.cpp;
+- game/server/entities/NPCs/CBitch3.h;
+- game/server/entities/NPCs/CBitch4.cpp;
+- game/server/entities/NPCs/CBitch4.h;
+- game/server/entities/NPCs/CMakeLists.txt.
+
+Commits:
+- [Adicionados monster_puta_2 até 4](https://github.com/xalalau/H3LEnhanced/commit/7e277bb9ea5be39e8b6c6923477c962d2f34ff69);
+- [Adicionado monster_puta_1](https://github.com/xalalau/H3LEnhanced/commit/f703837fa1cf2719514a75dff2babd0535239ee4).
+</p></details>
+-->
+
+<!-- ################# -->
 <details>
 <summary>monster_scientist (Cientistas Corinthianos)</summary><p>
 <br/><i>Futebol é ciência.</i>
