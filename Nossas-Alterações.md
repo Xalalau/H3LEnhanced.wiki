@@ -30,7 +30,12 @@ Organizamos dessa forma:
 Boa leitura:
 
 <!-- ############################################################ -->
-## Armas
+<!-- ############################################################ -->
+
+## Entidades
+
+<!-- ############################################################ -->
+### Armas
 
 <!-- ################# -->
 <details>
@@ -75,7 +80,8 @@ Commits:
 </p></details>
 
 <!-- ############################################################ -->
-## Entidades
+
+### Geral
 
 <!-- ################# -->
 <details>
@@ -165,7 +171,64 @@ Commits:
 - [Sangue padrão alterado para 169](https://github.com/xalalau/H3LEnhanced/commit/4caf239c1b28ae9a5235807ec607aabea00b3855).
 </p></details>
 
+<!-- ############################################################ -->
+### NPCs
 
+<!-- ################# -->
+<details>
+<summary>Barnacle (Samambaia Carnívora do Acre)</summary><p>
+<br/><i>Samambaia do Acre muito conhecida por ingerir carne humana.</i>
+
+Arquivos:
+- game/server/entities/NPCs/CBarnacle.cpp;
+- game/server/entities/NPCs/CBarnacle.h.
+
+Commits:
+- [Sangue alterado de 25 para 1](https://github.com/xalalau/H3LEnhanced/commit/62c52cefa2a2c48d4c345a2818259cf572ecb4b5);
+- [Velocidade de puxada aumentada](https://github.com/xalalau/H3LEnhanced/commit/fb62eecd5141e3fcd433abe0dafe96a591dd30c6).
+</p></details>
+
+<!-- ################# -->
+<details>
+<summary>Big Momma (Bicho Piruleta)</summary><p>
+<br/><i>O bicho Piruleta é um rapaz pelado, verde e gigante do Acre. Suas atividades são saltitar e rir. Ele é conhecido pela capacidade de defecar pequenos aliens nativos desse estado e por poder varejar bolas de porra a muitos metros de distância.</i>
+
+Arquivos:
+- game/server/entities/NPCs/CBigMomma.cpp;
+- game/server/entities/NPCs/CBigMomma.h.
+
+Commits:
+- [Pode soltar até 100 aliens](https://github.com/xalalau/H3LEnhanced/commit/de0c52c72e0ccfbc7f2b166a1e7cf6a39d9557ec);
+- [Dano foi adequado ao gameplay](https://github.com/xalalau/H3LEnhanced/commit/a9614dff377d9dc00485c0e94e9d916a4b46c380).
+</p></details>
+
+<!-- ################# -->
+<details>
+<summary>Bullsquid (Dinossauro Cidadão Do Acre)</summary><p>
+<br/><i>Um morador do Acre.</i>
+
+Arquivos:
+- game/server/entities/NPCs/CBullsquid.cpp;
+- game/server/entities/NPCs/CSquidSpit.cpp.
+
+Commits:
+- [Pancada lança os jogadores bem longe](https://github.com/xalalau/H3LEnhanced/commit/ed0c5dbffff1db3ac0552ee0d190d17ecd006dce);
+- [Vômito ficou rápido, grande e nojento](https://github.com/xalalau/H3LEnhanced/commit/0a57a5e2ae24e68991582bb12f55693e1e97eeb0).
+</p></details>
+
+<!-- ################# -->
+<details>
+<summary>Houndeye (Bicho Banana Hu3)</summary><p>
+<br/><i>Animal da fauna acreana.</i>
+
+Arquivos:
+- game/server/entities/NPCs/CHoundeye.cpp.
+
+Commits:
+- [Solta anéis verdes ao invés de azuis](https://github.com/xalalau/H3LEnhanced/commit/919758c4edaea7c29280277d85311e75514369c2).
+</p></details>
+
+<!-- ############################################################ -->
 <!-- ############################################################ -->
 ## Física
 
@@ -220,19 +283,44 @@ Commits:
 </p></details>
 
 <!-- ############################################################ -->
-## Geral
+<!-- ############################################################ -->
+## Miscelânea
 
 <!-- ################# -->
-<!--
 <details>
-<summary>Aliens espirram sangue</summary><p>
-<br/><i>Agora saem filetes de sangue amarelo dos coitados quando nós os baleamos.</i>
+<summary>Agora os aliens espirram sangue amarelo</summary><p>
+<br/><i>Filetes de sangue amarelo saem dos coitados quando nós os acertamos.</i>
 
 Arquivos:
 - game/server/Weapons.cpp.
 
 Commits:
 - [Implementação](https://github.com/xalalau/H3LEnhanced/commit/61e4677e86452e9739e3f7c454dc126b82862e8b).
+</p></details>
+
+<!-- ################# -->
+<details>
+<summary>Armadura máxima alterada para 666</summary><p>
+<br/><i>Nós sabemos que vocês gostam desse número.</i>
+
+Arquivos:
+- game/shared/WeaponsConst.h.
+
+Commits:
+- [Alteração](https://github.com/xalalau/H3LEnhanced/commit/119f53f1173a8217b7438e9366edae0068cbba02).
+</p></details>
+
+<!-- ################# -->
+<details>
+<summary>Conserto: a recarga de armadura estava hardcoded</summary><p>
+<br/><i>A entidade func_recharge não estava integrada corretamente com a
+variável global de armadura.</i>
+
+Arquivos:
+- game/server/entities/items/CRecharge.cpp.
+
+Commits:
+- [Alteração](https://github.com/xalalau/H3LEnhanced/commit/119f53f1173a8217b7438e9366edae0068cbba02).
 </p></details>
 
 <!-- ################# -->
@@ -326,61 +414,4 @@ Arquivos:
 
 Commits:
 - [Implementação](https://github.com/xalalau/H3LEnhanced/commit/5f3876eded8f20b791a6cec2dd86538b52f5a7a7).
-</p></details>
-
-<!-- ############################################################ -->
-## NPCs
-
-<!-- ################# -->
-<details>
-<summary>Barnacle (Samambaia Carnívora do Acre)</summary><p>
-<br/><i>Samambaia do Acre muito conhecida por ingerir carne humana.</i>
-
-Arquivos:
-- game/server/entities/NPCs/CBarnacle.cpp;
-- game/server/entities/NPCs/CBarnacle.h.
-
-Commits:
-- [Sangue alterado de 25 para 1](https://github.com/xalalau/H3LEnhanced/commit/62c52cefa2a2c48d4c345a2818259cf572ecb4b5);
-- [Velocidade de puxada aumentada](https://github.com/xalalau/H3LEnhanced/commit/fb62eecd5141e3fcd433abe0dafe96a591dd30c6).
-</p></details>
-
-<!-- ################# -->
-<details>
-<summary>Big Momma (Bicho Piruleta)</summary><p>
-<br/><i>O bicho Piruleta é um rapaz pelado, verde e gigante do Acre. Suas atividades são saltitar e rir. Ele é conhecido pela capacidade de defecar pequenos aliens nativos desse estado e por poder varejar bolas de porra a muitos metros de distância.</i>
-
-Arquivos:
-- game/server/entities/NPCs/CBigMomma.cpp;
-- game/server/entities/NPCs/CBigMomma.h.
-
-Commits:
-- [Pode soltar até 100 aliens](https://github.com/xalalau/H3LEnhanced/commit/de0c52c72e0ccfbc7f2b166a1e7cf6a39d9557ec);
-- [Dano foi adequado ao gameplay](https://github.com/xalalau/H3LEnhanced/commit/a9614dff377d9dc00485c0e94e9d916a4b46c380).
-</p></details>
-
-<!-- ################# -->
-<details>
-<summary>Bullsquid (Dinossauro Cidadão Do Acre)</summary><p>
-<br/><i>Um morador do Acre.</i>
-
-Arquivos:
-- game/server/entities/NPCs/CBullsquid.cpp;
-- game/server/entities/NPCs/CSquidSpit.cpp.
-
-Commits:
-- [Pancada lança os jogadores bem longe](https://github.com/xalalau/H3LEnhanced/commit/ed0c5dbffff1db3ac0552ee0d190d17ecd006dce);
-- [Vômito ficou rápido, grande e nojento](https://github.com/xalalau/H3LEnhanced/commit/0a57a5e2ae24e68991582bb12f55693e1e97eeb0).
-</p></details>
-
-<!-- ################# -->
-<details>
-<summary>Houndeye (Bicho Banana Hu3)</summary><p>
-<br/><i>Animal da fauna acreana.</i>
-
-Arquivos:
-- game/server/entities/NPCs/CHoundeye.cpp.
-
-Commits:
-- [Solta anéis verdes ao invés de azuis](https://github.com/xalalau/H3LEnhanced/commit/919758c4edaea7c29280277d85311e75514369c2).
 </p></details>
