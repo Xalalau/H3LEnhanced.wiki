@@ -351,3 +351,15 @@ Commits:
 - [Pancada lança os jogadores bem longe](https://github.com/xalalau/H3LEnhanced/commit/ed0c5dbffff1db3ac0552ee0d190d17ecd006dce);
 - [Vômito ficou rápido, grande e nojento](https://github.com/xalalau/H3LEnhanced/commit/0a57a5e2ae24e68991582bb12f55693e1e97eeb0).
 </p></details>
+
+<!-- ################# -->
+<details>
+<summary>houndeye (Bicho Banana Hu3)</summary><p>
+<br/><i>Animal da fauna acreana.</i>
+
+Arquivos:
+- game/server/entities/NPCs/CHoundeye.cpp.
+
+Commits:
+- [Solta anéis verdes ao invés de azuis](https://github.com/xalalau/H3LEnhanced/commit/919758c4edaea7c29280277d85311e75514369c2).
+</p></details>
