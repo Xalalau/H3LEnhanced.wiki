@@ -99,6 +99,19 @@ Commits:
 
 <!-- ################# -->
 <details>
+<summary>weapon_gauss</summary><p>
+<br/><i>Cajado Maçom Supremo - Uma relíquia mágica da maçonaria com grande poder de destruição.</i>
+
+Arquivos:
+- game/shared/entities/weapons/CGauss.cpp;
+- game/shared/entities/weapons/CGauss.h.
+
+Commits:
+- [Implementação](https://github.com/xalalau/H3LEnhanced/commit/f95a4935513a9680e049c10a32046a99c22e4fde).
+</p></details>
+
+<!-- ################# -->
+<details>
 <summary>weapon_glock</summary><p>
 <br/><i>Arma Pistola Gangster - Objeto digno de um gangster e manipulado por um deus (Gordon). Obviamente ela é sacada e usada na altura da cabeça, pois isso dá estilo às mortes dos inimigos.</i>
 
@@ -361,6 +374,18 @@ Arquivos:
 
 Commits:
 - [implementação](https://github.com/xalalau/H3LEnhanced/commit/d073d89f3c6e3e2afaac54278c01ff5d974a6710).
+</p></details>
+
+<!-- ################# -->
+<details>
+<summary>monster_snark</summary><p>
+<br/><i>Barriguinha Mole - O melhor leite para o consumo é o pasteurizado.</i>
+
+Arquivos:
+- game/server/entities/weapons/CSqueakGrenade.cpp.
+
+Commits:
+- [Não morre mais por tempo](https://github.com/xalalau/H3LEnhanced/commit/61c74c321fcf844d8454f32db79d24e0d55f4510).
 </p></details>
 
 <!-- ############################################################ -->
