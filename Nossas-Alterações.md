@@ -194,8 +194,8 @@ Commits:
 
 <!-- ################# -->
 <details>
-<summary>monster_barnacle (Samambaia Carnívora do Acre)</summary><p>
-<br/><i>Samambaia do Acre muito conhecida por ingerir carne humana.</i>
+<summary>monster_barnacle</summary><p>
+<br/><i>Samambaia Carnívora do Acre, muito conhecida por ingerir carne humana.</i>
 
 Arquivos:
 - game/server/entities/NPCs/CBarnacle.cpp;
@@ -208,8 +208,8 @@ Commits:
 
 <!-- ################# -->
 <details>
-<summary>monster_bigmomma (Bicho Piruleta)</summary><p>
-<br/><i>O bicho Piruleta é um rapaz pelado, verde e gigante do Acre. Suas atividades são saltitar e rir. Ele é conhecido pela capacidade de defecar pequenos aliens nativos desse estado e por poder varejar bolas de porra a muitos metros de distância.</i>
+<summary>monster_bigmomma</summary><p>
+<br/><i>Bicho Piruleta, um rapaz pelado, verde e gigante do Acre. Suas atividades são saltitar e rir. Ele é conhecido pela capacidade de defecar pequenos aliens nativos desse estado e por poder varejar bolas de porra a muitos metros de distância.</i>
 
 Arquivos:
 - game/server/entities/NPCs/CBigMomma.cpp;
@@ -222,8 +222,8 @@ Commits:
 
 <!-- ################# -->
 <details>
-<summary>monster_bullchicken (Dinossauro Cidadão Do Acre)</summary><p>
-<br/><i>Um morador do Acre.</i>
+<summary>monster_bullchicken</summary><p>
+<br/><i>Dinossauro Cidadão Do Acre, um morador qualquer do Acre.</i>
 
 Arquivos:
 - game/server/entities/NPCs/CBullsquid.cpp;
@@ -262,8 +262,8 @@ Commits:
 
 <!-- ################# -->
 <details>
-<summary>monster_houndeye (Bicho Banana Hu3)</summary><p>
-<br/><i>Animal da fauna acreana.</i>
+<summary>monster_houndeye</summary><p>
+<br/><i>Bicho Banana Hu3, animal da fauna acreana.</i>
 
 Arquivos:
 - game/server/entities/NPCs/CHoundeye.cpp.
@@ -313,8 +313,8 @@ Commits:
 
 <!-- ################# -->
 <details>
-<summary>monster_scientist (Cientistas Corinthianos)</summary><p>
-<br/><i>Futebol é ciência.</i>
+<summary>monster_scientist</summary><p>
+<br/><i>Cientistas Corinthianos, porque futebol é ciência.</i>
 
 Arquivos:
 - game/server/entities/NPCs/CScientist.cpp.
