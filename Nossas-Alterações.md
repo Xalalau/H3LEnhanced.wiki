@@ -36,7 +36,7 @@ Boa leitura:
 
 <!-- ################# -->
 <details>
-<summary>A recarga de armadura estava hardcoded</summary><p>
+<summary>A recarga de armadura estava hardcoded²</summary><p>
 <br/><i>A entidade func_recharge não estava integrada corretamente com a
 variável global de armadura.</i>
 
