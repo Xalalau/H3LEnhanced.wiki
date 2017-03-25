@@ -9,7 +9,7 @@ Antes de qualquer coisa, note que o H3LEnhanced não é o Hu3-Life intero, é ap
 Contém:
 
 **H3LEnhanced-Mod.zip**
-- É o [mod oficial do HLEnchanced](https://github.com/SamVanheer/HLEnhanced-Game), onde:
+- É o [mod oficial do H3LEnhanced](https://github.com/SamVanheer/HLEnhanced-Game), onde:
   - Incluímos o sample.wad;
   - Incluímos alguns dos nossos arquivos de configuração do Hu3-Life;
   - Incluímos os mapas hl_c00, hl_c01_a1 e hl_c01_a2 do Sven Coop para testar o coop;
@@ -30,8 +30,8 @@ Contém:
 
 1) Tenha o Half-Life 1 comprado e instalado no Steam;
 2) Descompacte o H3LEnhanced-Mod.zip dentro da pasta ".../steamapps/common/Half-Life";
-3) Coloque o client.dll dentro de ".../Half-Life/hlenchanced/cl_dlls";
-4) Coloque o hl.dll dentro de ".../Half-Life/hlenchanced/dlls";
+3) Coloque o client.dll dentro de ".../Half-Life/H3LEnhanced/cl_dlls";
+4) Coloque o hl.dll dentro de ".../Half-Life/H3LEnhanced/dlls";
 5) Reinicie o Steam;
 6) O mod estará listado na biblioteca e pronto para uso.
 
