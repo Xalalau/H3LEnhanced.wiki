@@ -152,11 +152,10 @@ Commits:
 <br/><i>Mina Pênis de Parede.</i>
 
 Arquivos:
-- game/server/entities/weapons/CTripmineGrenade.cpp;
 - game/shared/entities/weapons/CTripmine.cpp.
 
 Commits:
-- [Implementação](https://github.com/xalalau/H3LEnhanced/commit/7f4d8f89d7a3e12da554a9abd5e9aa9220e26d10).
+- [Modificações](https://github.com/xalalau/H3LEnhanced/commit/7f4d8f89d7a3e12da554a9abd5e9aa9220e26d10).
 </p></details>
 
 <!-- ############################################################ -->
@@ -427,6 +426,18 @@ Arquivos:
 
 Commits:
 - [Não morre mais por tempo](https://github.com/xalalau/H3LEnhanced/commit/61c74c321fcf844d8454f32db79d24e0d55f4510).
+</p></details>
+
+<!-- ################# -->
+<details>
+<summary>monster_tripmine</summary><p>
+<br/><i>Mina Pênis de Parede.</i>
+
+Arquivos:
+- game/server/entities/weapons/CTripmineGrenade.cpp.
+
+Commits:
+- [Modificações](https://github.com/xalalau/H3LEnhanced/commit/7f4d8f89d7a3e12da554a9abd5e9aa9220e26d10).
 </p></details>
 
 <!-- ############################################################ -->
