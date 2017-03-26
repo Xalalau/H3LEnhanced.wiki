@@ -367,7 +367,7 @@ Arquivos:
 - game/server/entities/NPCs/CPedestrian3.h.
 
 Commits:
-- [Conserto: flag gag não estava cortando respostas](https://github.com/xalalau/H3LEnhanced/commit/bc7dbfba70b10a2385c31073639b82e2ac338d65).
+- [Conserto: flag gag não estava cortando respostas](https://github.com/xalalau/H3LEnhanced/commit/bc7dbfba70b10a2385c31073639b82e2ac338d65);
 - [Conserto nas variáveis](https://github.com/xalalau/H3LEnhanced/commit/c0470d3d4dda45f25e95309a47752e20fc2fdfd9);
 - [Implementação](https://github.com/xalalau/H3LEnhanced/commit/bbdc345e9afd810a2ded1655972eb2d8eba83ab8).
 </p></details>
@@ -389,7 +389,7 @@ Arquivos:
 - game/server/entities/NPCs/CMakeLists.txt.
 
 Commits:
-- [Conserto: flag gag não estava cortando respostas](https://github.com/xalalau/H3LEnhanced/commit/bc7dbfba70b10a2385c31073639b82e2ac338d65).
+- [Conserto: flag gag não estava cortando respostas](https://github.com/xalalau/H3LEnhanced/commit/bc7dbfba70b10a2385c31073639b82e2ac338d65);
 - [Conserto nas variáveis](https://github.com/xalalau/H3LEnhanced/commit/c0470d3d4dda45f25e95309a47752e20fc2fdfd9);
 - [Adicionados monster_puta_2 até 4](https://github.com/xalalau/H3LEnhanced/commit/7e277bb9ea5be39e8b6c6923477c962d2f34ff69);
 - [Adicionado monster_puta_1](https://github.com/xalalau/H3LEnhanced/commit/f703837fa1cf2719514a75dff2babd0535239ee4).
@@ -404,7 +404,7 @@ Arquivos:
 - game/server/entities/NPCs/CScientist.cpp.
 
 Commits:
-- [Conserto: flag gag não estava cortando respostas](https://github.com/xalalau/H3LEnhanced/commit/bc7dbfba70b10a2385c31073639b82e2ac338d65).
+- [Conserto: flag gag não estava cortando respostas](https://github.com/xalalau/H3LEnhanced/commit/bc7dbfba70b10a2385c31073639b82e2ac338d65);
 - [Conserto nas variáveis](https://github.com/xalalau/H3LEnhanced/commit/c0470d3d4dda45f25e95309a47752e20fc2fdfd9);
 - [Flag gag agora corta respostas](https://github.com/xalalau/H3LEnhanced/commit/9c5a34ede52e56bcc0cf301c867764b369998021).
 </p></details>
