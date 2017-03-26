@@ -259,6 +259,20 @@ Commits:
 
 <!-- ################# -->
 <details>
+<summary>bope_aereo</summary><p>
+<br/><i>O helicóptero do Bope.</i>
+
+Arquivos:
+- game/server/entities/NPCs/CAirBope.cpp;
+- game/server/entities/NPCs/CAirBope.h;
+- game/server/entities/NPCs/CMakeLists.txt.
+
+Commits:
+- [Implementação](https://github.com/xalalau/H3LEnhanced/commit/b4be219d114fb6e7447997ed73c9181a5073af7f).
+</p></details>
+
+<!-- ################# -->
+<details>
 <summary>monster_barnacle</summary><p>
 <br/><i>Samambaia Carnívora do Acre - Muito conhecida por ingerir carne humana.</i>
 
@@ -322,6 +336,7 @@ Arquivos:
 - game/server/entities/NPCs/CMakeLists.txt.
 
 Commits:
+- [Conserto nas variáveis](https://github.com/xalalau/H3LEnhanced/commit/1520ba3f7585b99b1110ff49db7dd167af369675);
 - [Implementação](https://github.com/xalalau/H3LEnhanced/commit/bebd4eb44f6a69dd50abec23485276945e572a8a).
 </p></details>
 
@@ -352,6 +367,8 @@ Arquivos:
 - game/server/entities/NPCs/CPedestrian3.h.
 
 Commits:
+- [Conserto: flag gag não estava cortando respostas](https://github.com/xalalau/H3LEnhanced/commit/bc7dbfba70b10a2385c31073639b82e2ac338d65).
+- [Conserto nas variáveis](https://github.com/xalalau/H3LEnhanced/commit/c0470d3d4dda45f25e95309a47752e20fc2fdfd9);
 - [Implementação](https://github.com/xalalau/H3LEnhanced/commit/bbdc345e9afd810a2ded1655972eb2d8eba83ab8).
 </p></details>
 
@@ -372,6 +389,8 @@ Arquivos:
 - game/server/entities/NPCs/CMakeLists.txt.
 
 Commits:
+- [Conserto: flag gag não estava cortando respostas](https://github.com/xalalau/H3LEnhanced/commit/bc7dbfba70b10a2385c31073639b82e2ac338d65).
+- [Conserto nas variáveis](https://github.com/xalalau/H3LEnhanced/commit/c0470d3d4dda45f25e95309a47752e20fc2fdfd9);
 - [Adicionados monster_puta_2 até 4](https://github.com/xalalau/H3LEnhanced/commit/7e277bb9ea5be39e8b6c6923477c962d2f34ff69);
 - [Adicionado monster_puta_1](https://github.com/xalalau/H3LEnhanced/commit/f703837fa1cf2719514a75dff2babd0535239ee4).
 </p></details>
@@ -385,7 +404,9 @@ Arquivos:
 - game/server/entities/NPCs/CScientist.cpp.
 
 Commits:
-- [Flag gag corta respostas](https://github.com/xalalau/H3LEnhanced/commit/9c5a34ede52e56bcc0cf301c867764b369998021).
+- [Conserto: flag gag não estava cortando respostas](https://github.com/xalalau/H3LEnhanced/commit/bc7dbfba70b10a2385c31073639b82e2ac338d65).
+- [Conserto nas variáveis](https://github.com/xalalau/H3LEnhanced/commit/c0470d3d4dda45f25e95309a47752e20fc2fdfd9);
+- [Flag gag agora corta respostas](https://github.com/xalalau/H3LEnhanced/commit/9c5a34ede52e56bcc0cf301c867764b369998021).
 </p></details>
 
 <!-- ################# -->
@@ -399,6 +420,7 @@ Arquivos:
 - game/server/entities/NPCs/CMakeLists.txt.
 
 Commits:
+- [Conserto nas variáveis](https://github.com/xalalau/H3LEnhanced/commit/1520ba3f7585b99b1110ff49db7dd167af369675);
 - [implementação](https://github.com/xalalau/H3LEnhanced/commit/0d7b0ddb4b5991eaafb4099b1733f3e8a41db071).
 </p></details>
 
@@ -413,6 +435,7 @@ Arquivos:
 - game/server/entities/NPCs/CMakeLists.txt.
 
 Commits:
+- [Conserto nas variáveis](https://github.com/xalalau/H3LEnhanced/commit/1520ba3f7585b99b1110ff49db7dd167af369675);
 - [implementação](https://github.com/xalalau/H3LEnhanced/commit/d073d89f3c6e3e2afaac54278c01ff5d974a6710).
 </p></details>
 
@@ -535,6 +558,18 @@ Arquivos:
 
 Commits:
 - [Alteração](https://github.com/xalalau/H3LEnhanced/commit/783a2e03c08bfd0c9b951010eef32559d676f0f1).
+</p></details>
+
+<!-- ################# -->
+<details>
+<summary>Função ExplodeModel() reintegrada no jogo</summary><p>
+<br/><i>Nós a reintegramos pois ela é extremamente bugada.</i>
+
+Arquivos:
+- game/server/Weapons.cpp.
+
+Commits:
+- [Modificações](https://github.com/xalalau/H3LEnhanced/commit/56b53a5022566d679f7cbbb5c98c6ca73d81a3f1).
 </p></details>
 
 <!-- ################# -->
