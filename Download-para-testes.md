@@ -4,11 +4,7 @@ Antes de qualquer coisa, note que o H3LEnhanced não é o Hu3-Life intero, é ap
 
 ## Download
 
-#### [Client.*](https://www.dropbox.com/sh/b2hytbqn7h4p5aa/AACGXXyLMHJlzEryGOjHEPsJa?dl=0) | [hl.*](https://www.dropbox.com/sh/0a8b4cmslcwk9xk/AACBQFQQUtnZl_UHqKMxFpwfa?dl=0) [H3LEnhanced-Mod.zip](https://www.dropbox.com/s/jt3zwsw1969qssm/H3LEnhanced-Mod.zip?dl=0)
-
-Detalhes:
-
-**H3LEnhanced-Mod.zip**
+#### [H3LEnhanced-Mod.zip](https://www.dropbox.com/s/jt3zwsw1969qssm/H3LEnhanced-Mod.zip?dl=0)
 - É o [mod oficial do H3LEnhanced](https://github.com/SamVanheer/HLEnhanced-Game), onde:
   - Incluímos o sample.wad;
   - Incluímos alguns dos nossos arquivos de configuração do Hu3-Life;
@@ -18,7 +14,7 @@ Detalhes:
   - Alguns arquivos já estão corretamente renomeados.
 - Quase não atualizamos.
 
-**client.dll e hl.dll / client.so e hl.so**
+### [Client.*](https://www.dropbox.com/sh/b2hytbqn7h4p5aa/AACGXXyLMHJlzEryGOjHEPsJa?dl=0) e [hl.*](https://www.dropbox.com/sh/0a8b4cmslcwk9xk/AACBQFQQUtnZl_UHqKMxFpwfa?dl=0)
 - São as bibliotecas do Mod, o código do HL1, onde:
   - Incluímos as nossas alterações, todas [listadas aqui](https://github.com/xalalau/H3LEnhanced/wiki/Nossas-Altera%C3%A7%C3%B5es).
 - Os ".dll" são para Windows e os ".so" para Linux.
