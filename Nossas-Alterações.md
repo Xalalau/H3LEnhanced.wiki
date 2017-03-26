@@ -146,6 +146,19 @@ Commits:
 - [Adicionados sons do Faustão](https://github.com/xalalau/H3LEnhanced/commit/5ee392c32f6521657837a4c72bd92cfb3021ed34).
 </p></details>
 
+<!-- ################# -->
+<details>
+<summary>weapon_tripmine</summary><p>
+<br/><i>Mina Pênis de Parede.</i>
+
+Arquivos:
+- game/server/entities/weapons/CTripmineGrenade.cpp;
+- game/shared/entities/weapons/CTripmine.cpp.
+
+Commits:
+- [Implementação](https://github.com/xalalau/H3LEnhanced/commit/7f4d8f89d7a3e12da554a9abd5e9aa9220e26d10).
+</p></details>
+
 <!-- ############################################################ -->
 
 ### Geral
@@ -212,6 +225,34 @@ Arquivos:
 
 Commits:
 - [Latinhas recuperam 50 de vida](https://github.com/xalalau/H3LEnhanced/commit/5bc446c88ddb025d681317053974b29bd3c562dd).
+</p></details>
+
+<!-- ################# -->
+<details>
+<summary>point_cmd</summary><p>
+<br/><i>Entidade que altera o valor de um comando de console ao ser chamada.</i>
+
+Arquivos:
+- game/server/entities/CMakeLists.txt;
+- game/server/entities/CPointCMD.cpp;
+- game/server/entities/CPointCMD.h.
+
+Commits:
+- [Implementação](https://github.com/xalalau/H3LEnhanced/commit/f264c451589194faf4628f38fef2c8ad91198e93).
+</p></details>
+
+<!-- ################# -->
+<details>
+<summary>trigger_cmd</summary><p>
+<br/><i>Entidade que altera o valor de um comando de console ao jogador entrar em contato com ela.</i>
+
+Arquivos:
+- game/server/entities/triggers/CMakeLists.txt;
+- game/server/entities/triggers/CTriggerCMD.cpp;
+- game/server/entities/triggers/CTriggerCMD.h.
+
+Commits:
+- [Implementação](https://github.com/xalalau/H3LEnhanced/commit/acfc54b35f39244bd1f9aaa6a199d76fe9a91b56).
 </p></details>
 
 <!-- ############################################################ -->
@@ -445,6 +486,7 @@ Arquivos:
 - game/server/entities/player/CBasePlayer.server.game.cpp.
 
 Commits:
+- [Conserto para compilar no Linux](https://github.com/xalalau/H3LEnhanced/commit/c07e658f13f3d71fbf99c74860e8bac7352a053a).
 - [Implementação](https://github.com/xalalau/H3LEnhanced/commit/d5bd20d91ead384f98ae7240de2033bed5dde587).
 </p></details>
 
@@ -482,6 +524,24 @@ Arquivos:
 
 Commits:
 - [Alteração](https://github.com/xalalau/H3LEnhanced/commit/783a2e03c08bfd0c9b951010eef32559d676f0f1).
+</p></details>
+
+<!-- ################# -->
+<details>
+<summary>HUD do Hu3-Life</summary><p>
+<br/><i>O visor do hu3-suit jamais poderia ser igual ao do hev-suit!</i>
+
+Arquivos:
+- common/Color.h;
+- game/client/ui/hud/CHudAmmo.cpp;
+- game/client/ui/hud/CHudBattery.cpp;
+- game/client/ui/hud/CHudFlashlight.cpp;
+- game/client/ui/hud/CHudHealth.cpp;
+- game/client/ui/hud/ammohistory.cpp;
+- game/client/ui/hud/ammohistory.h.
+
+Commits:
+- [Implementação](https://github.com/xalalau/H3LEnhanced/commit/2e1a5f83f0427501b156d76a5b95ad9f2181411c).
 </p></details>
 
 <!-- ################# -->
@@ -532,6 +592,8 @@ Arquivos:
 - game/client/renderer/in_camera.cpp;
 - game/client/ui/hud/CHudAmmo.cpp;
 - game/client/ui/hud/CHudAmmo.h;
+- game/shared/entities/player/CBasePlayer.h;
+- game/shared/entities/weapons/CBasePlayerWeapon.shared.cpp;
 - game/shared/entities/weapons/CBarnacleGrapple.cpp;
 - game/shared/entities/weapons/CBarnacleGrapple.h;
 - game/shared/entities/weapons/CCrossbow.cpp;
@@ -570,6 +632,7 @@ Comandos adicionados:
 - cam_hu3_alternar = incrementa o valor do comando cam_hu3. Ao passar de 3, volta para 0.
 
 Commits:
+- [Aviso no HUD de arma recarregando durante a terceira pessoa](https://github.com/xalalau/H3LEnhanced/commit/1ec0909a3d2797bfefcc4569733a0c5d4204f905);
 - [Suporte estendido para armas necessárias](https://github.com/xalalau/H3LEnhanced/commit/7dbcb3ba7b17f90b85571ad81359a7428aedb145);
 - [UpdateSpot() reposicionado](https://github.com/xalalau/H3LEnhanced/commit/8f1e753e7c5ed418b54661aa3ece325fed555a94);
 - [Fortes atualizações](https://github.com/xalalau/H3LEnhanced/commit/91b01842539cc49a90fce80bac420df22313c0a0);
