@@ -4,9 +4,9 @@ Antes de qualquer coisa, note que o H3LEnhanced não é o Hu3-Life intero, é ap
 
 ## Download
 
-#### [https://www.dropbox.com/sh/baglmzfhmn8oxf4/AAAOiunM85Vk5KIXzUNh0OYza?dl=0](https://www.dropbox.com/sh/baglmzfhmn8oxf4/AAAOiunM85Vk5KIXzUNh0OYza?dl=0).
+#### [Client.*](https://www.dropbox.com/sh/b2hytbqn7h4p5aa/AACGXXyLMHJlzEryGOjHEPsJa?dl=0) | [hl.*](https://www.dropbox.com/sh/0a8b4cmslcwk9xk/AACBQFQQUtnZl_UHqKMxFpwfa?dl=0) [H3LEnhanced-Mod.zip](https://www.dropbox.com/s/jt3zwsw1969qssm/H3LEnhanced-Mod.zip?dl=0)
 
-Contém:
+Detalhes:
 
 **H3LEnhanced-Mod.zip**
 - É o [mod oficial do H3LEnhanced](https://github.com/SamVanheer/HLEnhanced-Game), onde:
