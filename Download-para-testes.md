@@ -31,7 +31,7 @@ Antes de qualquer coisa, note que o H3LEnhanced não é o Hu3-Life intero, é ap
 5) Reinicie o Steam;
 6) O mod estará listado na biblioteca e pronto para uso.
 
-## Atualização
+## Atualizando
 
 Os arquivos client.* e hl.* no link do Dropbox são atualizados sempre que terminarmos de enviar commits, portanto mantenha-se alerta às nossas atividades e renove-os no seu PC quando puder.
 
