@@ -528,7 +528,7 @@ Commits:
 
 <!-- ################# -->
 <details>
-<summary>HUD do Hu3-Life</summary><p>
+<summary>HUD base do hu3-suit</summary><p>
 <br/><i>O visor do hu3-suit jamais poderia ser igual ao do hev-suit!</i>
 
 Arquivos:
