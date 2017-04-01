@@ -211,6 +211,7 @@ Arquivos:
 - game/server/entities/CParentDoor.h.
 
 Commits:
+- [Código refeito](https://github.com/xalalau/H3LEnhanced/commit/2fe3ca91c0fef167e52e352d613eaf8e4fe7fd39);
 - [Implementação](https://github.com/xalalau/H3LEnhanced/commit/bcfc971484a50a09fd91d1e7b98145d9467a61f3).
 </p></details>
 
@@ -237,6 +238,7 @@ Arquivos:
 - game/server/entities/CPointCMD.h.
 
 Commits:
+- [Conserto para compilar no Linux](https://github.com/xalalau/H3LEnhanced/commit/3d70d5c273b20099e396662a08f38fd6aa8bee65);
 - [Implementação](https://github.com/xalalau/H3LEnhanced/commit/f264c451589194faf4628f38fef2c8ad91198e93).
 </p></details>
 
@@ -251,6 +253,7 @@ Arquivos:
 - game/server/entities/triggers/CTriggerCMD.h.
 
 Commits:
+- [Conserto para compilar no Linux](https://github.com/xalalau/H3LEnhanced/commit/3d70d5c273b20099e396662a08f38fd6aa8bee65);
 - [Implementação](https://github.com/xalalau/H3LEnhanced/commit/acfc54b35f39244bd1f9aaa6a199d76fe9a91b56).
 </p></details>
 
