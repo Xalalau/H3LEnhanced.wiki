@@ -209,7 +209,6 @@ Arquivos:
 
 Commits:
 - [Armadura máxima alterada para 666](https://github.com/xalalau/H3LEnhanced/commit/119f53f1173a8217b7438e9366edae0068cbba02);
-- [A recarga de armadura estava hardcoded²](https://github.com/xalalau/H3LEnhanced/commit/119f53f1173a8217b7438e9366edae0068cbba02);
 - [Sangue máximo do jogador aumentado para 169](https://github.com/xalalau/H3LEnhanced/commit/4caf239c1b28ae9a5235807ec607aabea00b3855).
 </p></details>
 
@@ -646,6 +645,7 @@ Commits:
 <!-- ############################################################ -->
 ## Commits avulsos
 - [Agora os aliens espirram sangue amarelo](https://github.com/xalalau/H3LEnhanced/commit/61e4677e86452e9739e3f7c454dc126b82862e8b);
+- [A recarga de armadura estava hardcoded²](https://github.com/xalalau/H3LEnhanced/commit/119f53f1173a8217b7438e9366edae0068cbba02);
 - [Estrutura do cvar_t alterada](https://github.com/xalalau/H3LEnhanced/commit/783a2e03c08bfd0c9b951010eef32559d676f0f1);
 - [Função ExplodeModel() reintegrada no jogo](https://github.com/xalalau/H3LEnhanced/commit/56b53a5022566d679f7cbbb5c98c6ca73d81a3f1);
 - [Jogo preparado para processar sangue negativo](https://github.com/xalalau/H3LEnhanced/commit/4e826eeabea7c3104af6a3a648ebbe5c5a826a63);
