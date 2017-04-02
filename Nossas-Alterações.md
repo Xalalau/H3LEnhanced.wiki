@@ -458,7 +458,7 @@ Commits:
 
 <!-- ################# -->
 <details>
-<summary>Bug na movimentação do jogador</summary><p>
+<summary>Conserto na movimentação do jogador</summary><p>
 <br/><i>Esse é um problema que perturba modders da goldsource desde sempre... Os jogadores ficam com a visão (controlada pelo mouse) limitada a um tipo de cone de 45º fixo para frente.</i>
 
 Arquivos:
