@@ -31,36 +31,6 @@ E para fins de colaboração, consulte a parte de "Compile" no menu logo à dire
 <!-- ############################################################ -->
 <!-- ############################################################ -->
 
-## Consertos
-
-<!-- ################# -->
-<details>
-<summary>A recarga de armadura estava hardcoded²</summary><p>
-<br/><i>A entidade func_recharge não estava integrada corretamente com a
-variável global de armadura.</i>
-
-Arquivos:
-- game/server/entities/items/CRecharge.cpp.
-
-Commits:
-- [Alteração](https://github.com/xalalau/H3LEnhanced/commit/119f53f1173a8217b7438e9366edae0068cbba02).
-</p></details>
-
-<!-- ################# -->
-<details>
-<summary>Bug na movimentação do jogador</summary><p>
-<br/><i>Esse é um problema que perturba modders da goldsource desde sempre... Os jogadores ficam com a visão (controlada pelo mouse) limitada a um tipo de cone de 45º fixo para frente.</i>
-
-Arquivos:
-- game/client/input/inputw32.cpp.
-
-Commits:
-- [Implementação](https://github.com/xalalau/H3LEnhanced/commit/6216c84d4603a03bfb4ad02114a701414fa8710f)
-</p></details>
-
-<!-- ############################################################ -->
-<!-- ############################################################ -->
-
 ## Entidades
 
 <!-- ############################################################ -->
@@ -239,6 +209,7 @@ Arquivos:
 
 Commits:
 - [Armadura máxima alterada para 666](https://github.com/xalalau/H3LEnhanced/commit/119f53f1173a8217b7438e9366edae0068cbba02);
+- [A recarga de armadura estava hardcoded²](https://github.com/xalalau/H3LEnhanced/commit/119f53f1173a8217b7438e9366edae0068cbba02);
 - [Sangue máximo do jogador aumentado para 169](https://github.com/xalalau/H3LEnhanced/commit/4caf239c1b28ae9a5235807ec607aabea00b3855).
 </p></details>
 
@@ -484,6 +455,18 @@ Commits:
 <!-- ############################################################ -->
 <!-- ############################################################ -->
 ## Física
+
+<!-- ################# -->
+<details>
+<summary>Bug na movimentação do jogador</summary><p>
+<br/><i>Esse é um problema que perturba modders da goldsource desde sempre... Os jogadores ficam com a visão (controlada pelo mouse) limitada a um tipo de cone de 45º fixo para frente.</i>
+
+Arquivos:
+- game/client/input/inputw32.cpp.
+
+Commits:
+- [Implementação](https://github.com/xalalau/H3LEnhanced/commit/6216c84d4603a03bfb4ad02114a701414fa8710f).
+</p></details>
 
 <!-- ################# -->
 <details>
