@@ -586,6 +586,7 @@ Commits:
 <br/><i>Torna a terceira pessoa utilizável "consertando" o modo como ela age e adicionando uma mira que dá noção de profundidade. Implementamos três modos diferentes no total: (1) Terceira pessoa normal: consta da câmera atrás do jogador o seguindo com suavidade; (2) Terceira pessoa com câmera solta: o jogador pode movimentar a câmera ao redor de seu corpo enquanto está parado; (3) Terceira pessoa com jogador solto: a câmera permanece presa na posição e jogador pode mover seu corpo, mas ela torna a o seguir assim que ele se sai do lugar. </i>
 
 Arquivos:
+- game/client/ui/hud/CHudAmmo.cpp;
 - game/client/ev_hldm.cpp;
 - game/server/entities/weapons/CHu3XSpot.h
 - game/server/entities/weapons/CHu3XSpot.cpp;
