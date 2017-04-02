@@ -548,8 +548,9 @@ Commits:
 <br/><i>O visor do hu3-suit jamais poderia ser igual ao do hev-suit!</i>
 
 Arquivos:
-- game/client/ui/hud/CHudSayText.cpp;
 - common/Color.h;
+- game/server/client.cpp;
+- game/client/ui/hud/CHudSayText.cpp;
 - game/client/ui/hud/CHudAmmo.cpp;
 - game/client/ui/hud/CHudBattery.cpp;
 - game/client/ui/hud/CHudFlashlight.cpp;
@@ -561,6 +562,7 @@ Commits:
 - [Limite de mensagens no chat aumentado de 5 para 8](https://github.com/xalalau/H3LEnhanced/commit/47b00cad43fb36747461e06f7697ae64b7961d73);
 - [Nova mensagem de reload na terceira pessoa](https://github.com/xalalau/H3LEnhanced/commit/4b2308f19047966cd8ea74c1d6ed4e5af113f4f0);
 - [Chat reposicionado](game/client/ui/hud/CHudSayText.cpp);
+- [Removido limite de tempo contra spam no chat](https://github.com/xalalau/H3LEnhanced/commit/eee94f3c3d8b790c40b75e62a339d0bf14f868e4);
 - [Consertos no posicionamento do menu de armas](https://github.com/xalalau/H3LEnhanced/commit/4b2308f19047966cd8ea74c1d6ed4e5af113f4f0);
 - [Aviso de arma recarregando durante a terceira pessoa](https://github.com/xalalau/H3LEnhanced/commit/1ec0909a3d2797bfefcc4569733a0c5d4204f905);
 - [Implementação](https://github.com/xalalau/H3LEnhanced/commit/2e1a5f83f0427501b156d76a5b95ad9f2181411c).
@@ -654,5 +656,4 @@ Commits:
 - [Função ExplodeModel() reintegrada no jogo](https://github.com/xalalau/H3LEnhanced/commit/56b53a5022566d679f7cbbb5c98c6ca73d81a3f1);
 - [Jogo preparado para processar sangue negativo](https://github.com/xalalau/H3LEnhanced/commit/4e826eeabea7c3104af6a3a648ebbe5c5a826a63);
 - ["sv_maxspeed 0" agora também impede o jogador de pular](https://github.com/xalalau/H3LEnhanced/commit/5f3876eded8f20b791a6cec2dd86538b52f5a7a7);
-- [Nova mensagem cagada de desconexão no terminal](https://github.com/xalalau/H3LEnhanced/commit/99dce89b4b549ed2f33cf3568203153a819bea3c);
-- [Removido limite de tempo contra spam no chat](https://github.com/xalalau/H3LEnhanced/commit/eee94f3c3d8b790c40b75e62a339d0bf14f868e4).
+- [Nova mensagem cagada de desconexão no terminal](https://github.com/xalalau/H3LEnhanced/commit/99dce89b4b549ed2f33cf3568203153a819bea3c).
