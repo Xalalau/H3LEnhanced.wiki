@@ -18,16 +18,14 @@ Commits:
 
 # ![lupa](http://i.imgur.com/rzWQeHm.png) Modificações do Hu3-Life
 
-Este documento visa manter o projeto o mais transparente possível para garantir a sua interpretação.
+Este documento é uma segunda forma de observar os commits do projeto; ele objetiva deixar claro o desenvolvimento.
 
-Organizamos dessa forma:
-- Adotamos classificações gerais como "NPCs", "Comandos", "Armas" etc;
-- Modificações ficam listadas alfabeticamente dentro das classificações e precedidas de "▶";
-- Ao clicar em uma modificação, os seguintes detalhes sobre ela são exibidos:
-  - Descrição, lista de arquivos alterados, lista de commits e outros dados relevantes; onde:
-    - Blocos de commits iniciam pelos envios mais novos e terminam pelos mais antigos.
+No geral, estamos agrupando alfabeticamente as modificações sob títulos como "NPCs", "Comandos", "Armas", etc, todos precedidos do caractere "▶". Nós escrevemos uma breve descrição, listamos os arquivos alterados, os commits em ordem do mais novo para o mais antigo e quaisquer outros dados que consideramos relevantes.
 
-Boa leitura:
+Mudanças pequenas e dispersas estão sendo listadas em ordem alfabética no final dessa página até que fique claro onde que elas podem ser encaixadas.
+
+Obrigado pela atenção,
+boa leitura:
 
 <!-- ############################################################ -->
 <!-- ############################################################ -->
@@ -211,6 +209,7 @@ Arquivos:
 - game/server/entities/CParentDoor.h.
 
 Commits:
+- [Limpeza e suporte a mais entidades](https://github.com/xalalau/H3LEnhanced/commit/dad1169c083894833d65519e402b1304eff0fe7f);
 - [Código refeito](https://github.com/xalalau/H3LEnhanced/commit/2fe3ca91c0fef167e52e352d613eaf8e4fe7fd39);
 - [Implementação](https://github.com/xalalau/H3LEnhanced/commit/bcfc971484a50a09fd91d1e7b98145d9467a61f3).
 </p></details>
@@ -529,54 +528,6 @@ Commits:
 
 <!-- ################# -->
 <details>
-<summary>Agora os aliens espirram sangue amarelo</summary><p>
-<br/><i>Filetes de sangue amarelo saem dos coitados quando nós os acertamos.</i>
-
-Arquivos:
-- game/server/Weapons.cpp.
-
-Commits:
-- [Implementação](https://github.com/xalalau/H3LEnhanced/commit/61e4677e86452e9739e3f7c454dc126b82862e8b).
-</p></details>
-
-<!-- ################# -->
-<details>
-<summary>Armadura máxima alterada para 666</summary><p>
-<br/><i>Nós sabemos que vocês gostam desse número.</i>
-
-Arquivos:
-- game/shared/WeaponsConst.h.
-
-Commits:
-- [Alteração](https://github.com/xalalau/H3LEnhanced/commit/119f53f1173a8217b7438e9366edae0068cbba02).
-</p></details>
-
-<!-- ################# -->
-<details>
-<summary>Estrutura cvar_t alterada</summary><p>
-<br/><i>Tirei o tipo "const" de uma das variáveis para poder alterá-la no meio do código.</i>
-
-Arquivos:
-- common/cvardef.h.
-
-Commits:
-- [Alteração](https://github.com/xalalau/H3LEnhanced/commit/783a2e03c08bfd0c9b951010eef32559d676f0f1).
-</p></details>
-
-<!-- ################# -->
-<details>
-<summary>Função ExplodeModel() reintegrada no jogo</summary><p>
-<br/><i>Nós a reintegramos pois ela é extremamente bugada.</i>
-
-Arquivos:
-- game/server/Weapons.cpp.
-
-Commits:
-- [Modificações](https://github.com/xalalau/H3LEnhanced/commit/56b53a5022566d679f7cbbb5c98c6ca73d81a3f1).
-</p></details>
-
-<!-- ################# -->
-<details>
 <summary>HUD base do hu3-suit</summary><p>
 <br/><i>O visor do hu3-suit jamais poderia ser igual ao do hev-suit!</i>
 
@@ -590,19 +541,9 @@ Arquivos:
 - game/client/ui/hud/ammohistory.h.
 
 Commits:
+- [Chat reposicionado](Chat dos jogadores reposicionado);
+- [Consertos no posicionamento do menu de armas](https://github.com/xalalau/H3LEnhanced/commit/4b2308f19047966cd8ea74c1d6ed4e5af113f4f0);
 - [Implementação](https://github.com/xalalau/H3LEnhanced/commit/2e1a5f83f0427501b156d76a5b95ad9f2181411c).
-</p></details>
-
-<!-- ################# -->
-<details>
-<summary>Jogo preparado para processar sangue negativo</summary><p>
-<br/><i> Nós não estávamos entendendo porque os aliados e itens só eram capazes de dar sangue ao player, então fizemos o favor de adicionar a parte negativa.</i>
-
-Arquivos:
-- game/server/entities/CBaseEntity.server.cpp.
-
-Commits:
-- [Implementação](https://github.com/xalalau/H3LEnhanced/commit/4e826eeabea7c3104af6a3a648ebbe5c5a826a63).
 </p></details>
 
 <!-- ################# -->
@@ -621,22 +562,13 @@ Commits:
 
 <!-- ################# -->
 <details>
-<summary>Sangue máximo do jogador aumentado para 169</summary><p>
-<br/><i>Porque 69 é um número fascinante.</i>
-
-Arquivos:
-- game/server/entities/player/CBasePlayer.server.cpp.
-
-Commits:
-- [Implementação](https://github.com/xalalau/H3LEnhanced/commit/4caf239c1b28ae9a5235807ec607aabea00b3855).
-</p></details>
-
-<!-- ################# -->
-<details>
 <summary>Sistema de câmeras e miras da terceira pessoa</summary><p>
 <br/><i>Torna a terceira pessoa utilizável "consertando" o modo como ela age e adicionando uma mira que dá noção de profundidade. Implementamos três modos diferentes no total: (1) Terceira pessoa normal: consta da câmera atrás do jogador o seguindo com suavidade; (2) Terceira pessoa com câmera solta: o jogador pode movimentar a câmera ao redor de seu corpo enquanto está parado; (3) Terceira pessoa com jogador solto: a câmera permanece presa na posição e jogador pode mover seu corpo, mas ela torna a o seguir assim que ele se sai do lugar. </i>
 
 Arquivos:
+- game/client/ev_hldm.cpp;
+- game/server/entities/weapons/CHu3XSpot.h
+- game/server/entities/weapons/CHu3XSpot.cpp;
 - game/client/input/input.cpp;
 - game/client/renderer/in_camera.cpp;
 - game/client/ui/hud/CHudAmmo.cpp;
@@ -681,7 +613,10 @@ Comandos adicionados:
 - cam_hu3_alternar = incrementa o valor do comando cam_hu3. Ao passar de 3, volta para 0.
 
 Commits:
+- [Mira refeita na forma antiga](https://github.com/xalalau/H3LEnhanced/commit/e5d77b8cd07ded1934588c909372b4795a1e240e);
+- [Nova mensagem de reload](https://github.com/xalalau/H3LEnhanced/commit/4b2308f19047966cd8ea74c1d6ed4e5af113f4f0);
 - [HUD: aviso de arma recarregando durante a terceira pessoa](https://github.com/xalalau/H3LEnhanced/commit/1ec0909a3d2797bfefcc4569733a0c5d4204f905);
+- [Consertos no respawn](https://github.com/xalalau/H3LEnhanced/commit/f9e7d83dbebfdecfb4e5f9713c8a3a66a4874c83);
 - [Suporte estendido para armas necessárias](https://github.com/xalalau/H3LEnhanced/commit/7dbcb3ba7b17f90b85571ad81359a7428aedb145);
 - [UpdateSpot() reposicionado](https://github.com/xalalau/H3LEnhanced/commit/8f1e753e7c5ed418b54661aa3ece325fed555a94);
 - [Fortes atualizações](https://github.com/xalalau/H3LEnhanced/commit/91b01842539cc49a90fce80bac420df22313c0a0);
@@ -689,14 +624,17 @@ Commits:
 - [Implementação](https://github.com/xalalau/H3LEnhanced/commit/168d1d0dbbf454d16d7087a9f7dbe2e5452338f0).
 </p></details>
 
-<!-- ################# -->
-<details>
-<summary>"sv_maxspeed 0" agora também impede o jogador de pular</summary><p>
-<br/><i>Fizemos essa mudança para garantir que uma parte do mod não teria o gameplay interrompido. Com esse comando nós somos capazes de congelar o jogador no lugar.</i>
 
-Arquivos:
-- game/client/input/input.cpp.
-
-Commits:
-- [Implementação](https://github.com/xalalau/H3LEnhanced/commit/5f3876eded8f20b791a6cec2dd86538b52f5a7a7).
-</p></details>
+<!-- ############################################################ -->
+<!-- ############################################################ -->
+## Commits avulsos
+- [Agora os aliens espirram sangue amarelo](https://github.com/xalalau/H3LEnhanced/commit/61e4677e86452e9739e3f7c454dc126b82862e8b);
+- [Armadura máxima alterada para 666](https://github.com/xalalau/H3LEnhanced/commit/119f53f1173a8217b7438e9366edae0068cbba02);
+- [Estrutura do cvar_t alterada](https://github.com/xalalau/H3LEnhanced/commit/783a2e03c08bfd0c9b951010eef32559d676f0f1);
+- [Função ExplodeModel() reintegrada no jogo](https://github.com/xalalau/H3LEnhanced/commit/56b53a5022566d679f7cbbb5c98c6ca73d81a3f1);
+- [Jogo preparado para processar sangue negativo](https://github.com/xalalau/H3LEnhanced/commit/4e826eeabea7c3104af6a3a648ebbe5c5a826a63);
+- [Limite de mensagens no chat aumentado de 5 para 8](https://github.com/xalalau/H3LEnhanced/commit/47b00cad43fb36747461e06f7697ae64b7961d73);
+- [Sangue máximo do jogador aumentado para 169](https://github.com/xalalau/H3LEnhanced/commit/4caf239c1b28ae9a5235807ec607aabea00b3855);
+- ["sv_maxspeed 0" agora também impede o jogador de pular](https://github.com/xalalau/H3LEnhanced/commit/5f3876eded8f20b791a6cec2dd86538b52f5a7a7);
+- [Nova mensagem cagada de desconexão no terminal](https://github.com/xalalau/H3LEnhanced/commit/99dce89b4b549ed2f33cf3568203153a819bea3c);
+- [Removido limite de tempo contra spam no chat](https://github.com/xalalau/H3LEnhanced/commit/eee94f3c3d8b790c40b75e62a339d0bf14f868e4).
