@@ -208,6 +208,7 @@ Arquivos:
 - game/server/entities/player/CBasePlayer.server.cpp.
 
 Commits:
+- [Ajustes para merge com upstream](https://github.com/xalalau/H3LEnhanced/commit/41a03998ccbd91c34c9bc41251f300279c93172f);
 - [Armadura máxima alterada para 666](https://github.com/xalalau/H3LEnhanced/commit/119f53f1173a8217b7438e9366edae0068cbba02);
 - [Sangue máximo do jogador aumentado para 169](https://github.com/xalalau/H3LEnhanced/commit/4caf239c1b28ae9a5235807ec607aabea00b3855).
 </p></details>
@@ -535,6 +536,7 @@ Arquivos:
 - game/client/ui/hud/CHudSayText.cpp.
 
 Commits:
+- [Ajustes para merge com upstream](https://github.com/xalalau/H3LEnhanced/commit/41a03998ccbd91c34c9bc41251f300279c93172f);
 - [Limite de mensagens aumentado de 5 para 8](https://github.com/xalalau/H3LEnhanced/commit/47b00cad43fb36747461e06f7697ae64b7961d73);
 - [Reposicionado na tela](game/client/ui/hud/CHudSayText.cpp);
 - [Removido limite de tempo contra spam](https://github.com/xalalau/H3LEnhanced/commit/eee94f3c3d8b790c40b75e62a339d0bf14f868e4).
@@ -555,6 +557,7 @@ Arquivos:
 - game/client/ui/hud/ammohistory.h.
 
 Commits:
+- [Ajustes para merge com upstream](https://github.com/xalalau/H3LEnhanced/commit/41a03998ccbd91c34c9bc41251f300279c93172f);
 - [Nova mensagem de reload na terceira pessoa](https://github.com/xalalau/H3LEnhanced/commit/4b2308f19047966cd8ea74c1d6ed4e5af113f4f0);
 - [Consertos no posicionamento do menu de armas](https://github.com/xalalau/H3LEnhanced/commit/4b2308f19047966cd8ea74c1d6ed4e5af113f4f0);
 - [Aviso de arma recarregando durante a terceira pessoa](https://github.com/xalalau/H3LEnhanced/commit/1ec0909a3d2797bfefcc4569733a0c5d4204f905);
@@ -629,6 +632,7 @@ Comandos adicionados:
 - cam_hu3_alternar = incrementa o valor do comando cam_hu3. Ao passar de 3, volta para 0.
 
 Commits:
+- [Ajustes para merge com upstream](https://github.com/xalalau/H3LEnhanced/commit/41a03998ccbd91c34c9bc41251f300279c93172f);
 - [Mira refeita na forma antiga](https://github.com/xalalau/H3LEnhanced/commit/e5d77b8cd07ded1934588c909372b4795a1e240e);
 - [Nova mensagem de reload](https://github.com/xalalau/H3LEnhanced/commit/4b2308f19047966cd8ea74c1d6ed4e5af113f4f0);
 - [Aviso de arma recarregando durante a terceira pessoa](https://github.com/xalalau/H3LEnhanced/commit/1ec0909a3d2797bfefcc4569733a0c5d4204f905);
@@ -644,6 +648,7 @@ Commits:
 <!-- ############################################################ -->
 <!-- ############################################################ -->
 ## Commits avulsos
+- [Nova mensagem idiota quando o jogador desconecta](https://github.com/xalalau/H3LEnhanced/commit/99dce89b4b549ed2f33cf3568203153a819bea3c)[+](https://github.com/xalalau/H3LEnhanced/commit/41a03998ccbd91c34c9bc41251f300279c93172f);
 - [Agora os aliens espirram sangue amarelo](https://github.com/xalalau/H3LEnhanced/commit/61e4677e86452e9739e3f7c454dc126b82862e8b);
 - [A recarga de armadura estava hardcoded²](https://github.com/xalalau/H3LEnhanced/commit/119f53f1173a8217b7438e9366edae0068cbba02);
 - [Estrutura do cvar_t alterada](https://github.com/xalalau/H3LEnhanced/commit/783a2e03c08bfd0c9b951010eef32559d676f0f1);
