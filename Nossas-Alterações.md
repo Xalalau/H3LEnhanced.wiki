@@ -574,6 +574,8 @@ Arquivos:
 - game/client/ui/hud/CHudTextMessage.h;
 
 Commits:
+- [Não estava exibindo a primeira letra e tinha uma variável desnecessária](https://github.com/xalalau/H3LEnhanced/commit/44185b743e6d90fbd5377cb2c4169fc5eebbef32);
+- [Ajustes para merge com upstream](https://github.com/xalalau/H3LEnhanced/commit/41a03998ccbd91c34c9bc41251f300279c93172f);
 - [Consertos](https://github.com/xalalau/H3LEnhanced/commit/39277bbf41107cbc29d56cd87167e489f54b36ed);
 - [Implementação](https://github.com/xalalau/H3LEnhanced/commit/af116de782c88cff27d914843b70ae8cf23de4f4).
 </p></details>
