@@ -574,8 +574,7 @@ Arquivos:
 - game/client/ui/hud/CHudTextMessage.h;
 
 Commits:
-- [Não estava exibindo a primeira letra e tinha uma variável desnecessária](https://github.com/xalalau/H3LEnhanced/commit/44185b743e6d90fbd5377cb2c4169fc5eebbef32);
-- [Ajustes para merge com upstream](https://github.com/xalalau/H3LEnhanced/commit/41a03998ccbd91c34c9bc41251f300279c93172f);
+- [Reorganização](https://github.com/xalalau/H3LEnhanced/commit/18a1ea29741c90c31783b6dab2234c80ffe13b8f);
 - [Consertos](https://github.com/xalalau/H3LEnhanced/commit/39277bbf41107cbc29d56cd87167e489f54b36ed);
 - [Implementação](https://github.com/xalalau/H3LEnhanced/commit/af116de782c88cff27d914843b70ae8cf23de4f4).
 </p></details>
@@ -650,7 +649,7 @@ Commits:
 <!-- ############################################################ -->
 <!-- ############################################################ -->
 ## Commits avulsos
-- [Nova mensagem idiota quando o jogador desconecta](https://github.com/xalalau/H3LEnhanced/commit/99dce89b4b549ed2f33cf3568203153a819bea3c) [[+](https://github.com/xalalau/H3LEnhanced/commit/41a03998ccbd91c34c9bc41251f300279c93172f)];
+- [Nova mensagem idiota quando o jogador desconecta](https://github.com/xalalau/H3LEnhanced/commit/99dce89b4b549ed2f33cf3568203153a819bea3c) [[+](https://github.com/xalalau/H3LEnhanced/commit/632e48cafa4e857a8dadf0a05e1baf855c7cf0b9];
 - [Agora os aliens espirram sangue amarelo](https://github.com/xalalau/H3LEnhanced/commit/61e4677e86452e9739e3f7c454dc126b82862e8b);
 - [A recarga de armadura estava hardcoded²](https://github.com/xalalau/H3LEnhanced/commit/119f53f1173a8217b7438e9366edae0068cbba02);
 - [Estrutura do cvar_t alterada](https://github.com/xalalau/H3LEnhanced/commit/783a2e03c08bfd0c9b951010eef32559d676f0f1);
