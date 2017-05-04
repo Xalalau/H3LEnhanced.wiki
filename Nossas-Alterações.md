@@ -555,10 +555,32 @@ Arquivos:
 - game/client/ui/hud/ammohistory.h.
 
 Commits:
+- [Conserto de crash devido a mudanças no HUD](https://github.com/xalalau/H3LEnhanced/commit/1232e6cbaf2a81125666500be44a418b4ee21f81);
 - [Nova mensagem de reload na terceira pessoa](https://github.com/xalalau/H3LEnhanced/commit/4b2308f19047966cd8ea74c1d6ed4e5af113f4f0);
 - [Consertos no posicionamento do menu de armas](https://github.com/xalalau/H3LEnhanced/commit/4b2308f19047966cd8ea74c1d6ed4e5af113f4f0);
 - [Aviso de arma recarregando durante a terceira pessoa](https://github.com/xalalau/H3LEnhanced/commit/1ec0909a3d2797bfefcc4569733a0c5d4204f905);
 - [Implementação](https://github.com/xalalau/H3LEnhanced/commit/2e1a5f83f0427501b156d76a5b95ad9f2181411c).
+</p></details>
+
+<!-- ################# -->
+<details>
+<summary>Modo Cooperativo</summary><p>
+<br/><i>Jogar sozinho não é bom o suficiente.</i>
+
+Arquivos:
+- game/server/entities/player/CBasePlayer.server.cpp;
+- game/server/entities/player/CBasePlayer.server.game.cpp;
+- game/server/entities/player/CBasePlayer.weapons.cpp;
+- game/server/entities/triggers/CChangeLevel.cpp;
+- game/server/gamerules/CGameRules.cpp;
+- game/server/gamerules/CHu3LifeCoop.cpp;
+- game/server/gamerules/CHu3LifeCoop.h;
+- game/server/gamerules/CMakeLists.txt;
+- game/shared/entities/player/CBasePlayer.h;
+- game/shared/entities/weapons/CGauss.cpp.
+
+Commits:
+- [Primeiros passos](https://github.com/xalalau/H3LEnhanced/commit/07e58c635a52e8aca9d2a5695682b3281adef8d2).
 </p></details>
 
 <!-- ################# -->
