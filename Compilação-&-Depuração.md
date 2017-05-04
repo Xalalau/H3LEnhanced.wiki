@@ -1,4 +1,4 @@
-# Guia de manipulação noob do client.* e do hl.*
+# Guia de manipulação do client.* e do hl.*
 
 Aprenda a compilar e depurar as bibliotecas para fazer suas próprias modificações.
 
