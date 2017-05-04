@@ -1,4 +1,4 @@
-# Guia de compilação do client.* e do hl.*
+# Guia de manipulação básica do client.* e do hl.*
 
 Aprenda a compilar as bibliotecas e fazer suas próprias modificações.
 
