@@ -33,7 +33,7 @@ Nós seguimos e recomendamos as instruções do repositório original: [https://
 ![Compilers](http://i.imgur.com/zZeIUmV.png)
 
 - Insira em "*STEAM_COMMON*" a sua pasta "common" do Steam onde está localizada a instalação do HL1. Aperte "Configure";
-- Marque "*USE_OPFOR*", "*USE_ANGELSCRIPT*" e "*USE_AS_SQL"* e aperte "Configure"; 
+- Marque "*USE_OPFOR*", "*USE_ANGELSCRIPT*" e "*USE_AS_SQL"* e aperte "Configure" (Obs: para evitar crashs não ative o USE_AS_SQL); 
 - Aperte "Generate".
 
 3) Acesse a pasta do projeto e abra o arquivo de extensão ".sln".
@@ -76,7 +76,7 @@ O output do segundo comando não pode ser inferior a 3.1.6, como especificado no
 - Digite as pastas do mod e do projeto;
 - Marque "*Unix Makefiles*" em "*specify the generator for this project:*";
 - Insira em "*STEAM_COMMON*" a pasta "*common*" do Steam contendo o HL1;
-- Selecione "*USE_OPFOR*", "*USE_ANGELSCRIPT*" e "*USE_AS_SQL"*;
+- Selecione "*USE_OPFOR*", "*USE_ANGELSCRIPT*" e "*USE_AS_SQL"* (Obs: para evitar crashs não ative o USE_AS_SQL);
 - Marque "*Advanced*" e escreva "*Release*" em "*CMAKE_BUIL_TYPE*" e "*-m32*" em "*CMAKE_CXX_FLAGS*" e "*CMAKE_C_FLAGS*".
 
 Sua janela deve estar parecida com essa: 
@@ -92,3 +92,16 @@ $ cd ~/H3LEnhanced
 $ make
 ````
 
+## Depurando no Linux
+
+- Para que a sua compilação gere arquivos em modo depuração de erros, siga os mesmos passos da seção acima mas escrevendo "*Debug*" em "*CMAKE_BUIL_TYPE*";
+- Agora basta rodar o jogo. Abra o Steam, o terminal e, assumindo que você usa os diretórios padrões, utilize os seguintes comandos neste:
+
+```sh
+$ cd ~/.steam/steam/steamapps/common/Half-Life
+$ ~/.steam/bin32/steam-runtime/run.sh gdb --args ~/.steam/steam/steamapps/common/Half-Life/hl_linux -game hlenhanced -dev -console
+(gdb) run
+(gdb) quit
+````
+
+- Se ocorrem crashs o adb vai informar o arquivo e a função onde os erros estão presentes. Para manipulações mais elaborados no adb a fim de corrigir erros menos trágicos, procure por tutoriais deste na internet.
