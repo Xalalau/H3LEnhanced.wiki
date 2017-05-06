@@ -28,21 +28,53 @@ Nós seguimos e recomendamos as instruções do repositório original: [https://
 
 ![CMake windows](http://i.imgur.com/UJjFrwF.png)
 
-- Digite o diretório do mod e indique a pasta do projeto. Aperte "Configure". Vai aparecer uma mensagem. Caso você esteja usando o VS 2015, Selecione "Visual Studio 14 2015" em "specify the generator for this project:", se não, marque a opção adequada para você;
+- Digite o diretório do mod e indique a pasta do projeto. Aperte "Configure". Vai aparecer uma mensagem. Caso você esteja usando o VS 2015, Selecione "Visual Studio 14 2015" em "specify the generator for this project:", se não, marque a opção adequada para você e aperte Finish;
 
 ![Compilers](http://i.imgur.com/zZeIUmV.png)
 
-- Insira em "*STEAM_COMMON*" a sua pasta "common" do Steam onde está localizada a instalação do HL1. Aperte "Configure";
+- Nesse ponto vários campos aparecerão vermelhos, mas não se assuste. Insira em "*STEAM_COMMON*" a sua pasta "common" do Steam onde está localizada a instalação do HL1 e aperte "Configure" novamente;
 - Marque "*USE_OPFOR*", "*USE_ANGELSCRIPT*" e "*USE_AS_SQL"* e aperte "Configure" (Obs: para evitar crashs não ative o USE_AS_SQL); 
 - Aperte "Generate".
 
-3) Acesse a pasta do projeto e abra o arquivo de extensão ".sln".
+3) Acesse a pasta do projeto e abra o arquivo de extensão ".sln";
 
 ![Pasta](http://i.imgur.com/pCbFKbz.png)
 
 4) Agora a programação e o domínio da IDE são com você.
 
 [![Projeto aberto](http://i.imgur.com/hdtJw7y.png)](http://i.imgur.com/hdtJw7y.png)
+
+- Lembre-se de utilizar o modo "Release" para compilar e distribuir as bibliotecas.
+
+[![Release](http://i.imgur.com/kPa5nWS.png)](http://i.imgur.com/kPa5nWS.png)
+
+
+## Depurando no Windows
+
+
+Para depurar os erros no código através da interface do Visual Studio 2015, siga esses passos:
+
+1) Compile o código em modo "debug":
+
+[![Debug](http://i.imgur.com/Gndk46a.png)](http://i.imgur.com/Gndk46a.png)
+
+2) Configure o projeto corretamente:
+
+- Clique com o botão direito do mouse em "client" no explorador da solução e selecione "Properties";
+
+[![Opções](http://i.imgur.com/naei2VR.png)](http://i.imgur.com/naei2VR.png)
+
+- Acerte "commands", "commands arguments" e "working directory" de forma parecida com a imagem seguinte. "hlenhanced" é o nome da pasta onde está o mod;
+
+[![Janela de propriedades](http://i.imgur.com/oFaRh6o.png)](http://i.imgur.com/oFaRh6o.png)
+
+- Repita o procedimento para o "hl" no explorador da solução.
+
+3) Execute o jogo no modo de depuração utilizando o botão "Local Windows Debugger" no topo da IDE
+
+[![Debugger](http://i.imgur.com/ABclaTp.png)](http://i.imgur.com/ABclaTp.png)
+
+- Para manipulações mais elaboradas da depuração a fim de corrigir erros menos trágicos que crashs, procure por tutoriais na internet.
 
 ## Compilando no Linux
 
@@ -75,7 +107,7 @@ O output do segundo comando não pode ser inferior a 3.1.6, como especificado no
 5) Agora com o CMake aberto, apertando "Configure" ao final de cada passo, edite as informações da seguinte forma:
 - Digite as pastas do mod e do projeto;
 - Marque "*Unix Makefiles*" em "*specify the generator for this project:*";
-- Insira em "*STEAM_COMMON*" a pasta "*common*" do Steam contendo o HL1;
+- Nesse ponto várias opções aparecerão vermelhas para você, não se assuste. Insira em "*STEAM_COMMON*" a pasta "*common*" do Steam contendo o HL1;
 - Selecione "*USE_OPFOR*", "*USE_ANGELSCRIPT*" e "*USE_AS_SQL"* (Obs: para evitar crashs não ative o USE_AS_SQL);
 - Marque "*Advanced*" e escreva "*Release*" em "*CMAKE_BUIL_TYPE*" e "*-m32*" em "*CMAKE_CXX_FLAGS*" e "*CMAKE_C_FLAGS*".
 
@@ -104,4 +136,4 @@ $ ~/.steam/bin32/steam-runtime/run.sh gdb --args ~/.steam/steam/steamapps/common
 (gdb) quit
 ````
 
-- Se ocorrem crashs o adb vai informar o arquivo e a função onde os erros estão presentes. Para manipulações mais elaborados no adb a fim de corrigir erros menos trágicos, procure por tutoriais deste na internet.
+- Se ocorrem crashs o adb vai informar o arquivo e a função onde os erros estão presentes. Para manipulações mais elaboradas no adb a fim de corrigir erros menos trágicos, procure por tutoriais deste na internet.
