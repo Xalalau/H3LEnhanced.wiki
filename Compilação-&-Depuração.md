@@ -64,7 +64,7 @@ Para depurar os erros no código através da interface do Visual Studio 2015, si
 
 [![Opções](http://i.imgur.com/naei2VR.png)](http://i.imgur.com/naei2VR.png)
 
-- Acerte "commands", "commands arguments" e "working directory" de forma parecida com a imagem seguinte. "hlenhanced" é o nome da pasta onde está o mod;
+- Na aba "Debugging", acerte "commands", "commands arguments" e "working directory" de forma parecida com a imagem seguinte. "hlenhanced" é o nome da pasta onde está o mod;
 
 [![Janela de propriedades](http://i.imgur.com/oFaRh6o.png)](http://i.imgur.com/oFaRh6o.png)
 
