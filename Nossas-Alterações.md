@@ -303,6 +303,20 @@ Commits:
 
 <!-- ################# -->
 <details>
+<summary>monster_butano</summary><p>
+<br/><i>Depois de te perseguir nas redes sociais, o homem do gás agora vai te perseguir no Hu3-Life.</i>
+
+Arquivos:
+- game/server/entities/NPCs/CButano.cpp;
+- game/server/entities/NPCs/CButano.h;
+- game/server/entities/NPCs/CMakeLists.txt.
+
+Commits:
+- [Commit inicial do NPC monster_butano](https://github.com/xalalau/H3LEnhanced/commit/4b49ee2881e7b7d63f664ed0c91904bd1699ddbf).
+</p></details>
+
+<!-- ################# -->
+<details>
 <summary>monster_generic_god</summary><p>
 <br/><i>Essa função é um atalho fácil para criarmos monstros com sangue estupidamente alto, praticamente imortais.</i>
 
