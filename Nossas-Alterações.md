@@ -355,6 +355,7 @@ Arquivos:
 - game/server/entities/NPCs/CPedestrian3.h.
 
 Commits:
+- [Conserto: Função StartTask não estava dando override](https://github.com/xalalau/H3LEnhanced/commit/cf079b5127297e5ee53c4c71ddc2b9f7457aaabb);
 - [Conserto: flag gag não estava cortando respostas](https://github.com/xalalau/H3LEnhanced/commit/bc7dbfba70b10a2385c31073639b82e2ac338d65);
 - [Conserto nas variáveis](https://github.com/xalalau/H3LEnhanced/commit/c0470d3d4dda45f25e95309a47752e20fc2fdfd9);
 - [Implementação](https://github.com/xalalau/H3LEnhanced/commit/bbdc345e9afd810a2ded1655972eb2d8eba83ab8).
@@ -377,6 +378,7 @@ Arquivos:
 - game/server/entities/NPCs/CMakeLists.txt.
 
 Commits:
+- [Conserto: Função StartTask não estava dando override](https://github.com/xalalau/H3LEnhanced/commit/cf079b5127297e5ee53c4c71ddc2b9f7457aaabb);
 - [Conserto: flag gag não estava cortando respostas](https://github.com/xalalau/H3LEnhanced/commit/bc7dbfba70b10a2385c31073639b82e2ac338d65);
 - [Conserto nas variáveis](https://github.com/xalalau/H3LEnhanced/commit/c0470d3d4dda45f25e95309a47752e20fc2fdfd9);
 - [Adicionados monster_puta_2 até 4](https://github.com/xalalau/H3LEnhanced/commit/7e277bb9ea5be39e8b6c6923477c962d2f34ff69);
