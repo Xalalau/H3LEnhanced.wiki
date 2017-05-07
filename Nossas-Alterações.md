@@ -312,7 +312,7 @@ Arquivos:
 - game/server/entities/NPCs/CMakeLists.txt.
 
 Commits:
-- [Commit inicial do NPC monster_butano](https://github.com/xalalau/H3LEnhanced/commit/4b49ee2881e7b7d63f664ed0c91904bd1699ddbf).
+- [Commit inicial](https://github.com/xalalau/H3LEnhanced/commit/4b49ee2881e7b7d63f664ed0c91904bd1699ddbf).
 </p></details>
 
 <!-- ################# -->
