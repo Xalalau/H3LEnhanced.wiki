@@ -312,6 +312,7 @@ Arquivos:
 - game/server/entities/NPCs/CMakeLists.txt.
 
 Commits:
+- [Limpeza e pequenas melhorias](https://github.com/xalalau/H3LEnhanced/commit/141a4fe9aee18e5f515b937ee1b1cfe890d82c97);
 - [Commit inicial](https://github.com/xalalau/H3LEnhanced/commit/4b49ee2881e7b7d63f664ed0c91904bd1699ddbf).
 </p></details>
 
