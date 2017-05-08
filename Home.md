@@ -7,7 +7,7 @@ Olá! Sejam bem-vindos à zona!
 
 Nosso objetivo é criar a ultimate experiência 100% cagada 3D conhecida como [Hu3-Life](http://www.moddb.com/mods/hu3-life)!
 
-Começamos a utilizar o GitHub porque, além da bela organização e controle oferecidos, cientistas forenses comprovaram por A + B que se montarmos nosso mod em cima do [H3LEnhanced](https://github.com/SamVanheer/HLEnhanced) (ao invés do [antigo HL1 SDK](https://github.com/ValveSoftware/halflife)) nós teremos:
+Começamos a utilizar o GitHub porque, além da bela organização e controle oferecidos, cientistas forenses comprovaram por A + B que se montarmos nosso mod em cima do [HLEnhanced](https://github.com/SamVanheer/HLEnhanced) (ao invés do [antigo HL1 SDK](https://github.com/ValveSoftware/halflife)) nós teremos:
 
 - modo cooperativo (mutiplayer ++); 
 - scripts (usuários PRO ++);
