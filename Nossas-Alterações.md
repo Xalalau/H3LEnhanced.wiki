@@ -158,7 +158,7 @@ Commits:
 <!-- ################# -->
 <details>
 <summary>func_healthcharger</summary><p>
-<br/><i>Unidade de Parede do SUS - O governo não cuida de você só na vida real, ele cuida de você no Hu3-Life também! Ao usar essa entidade, o player perde 7 de vida por segundo.</i>
+<br/><i>Unidade de Parede do SUS - O governo não cuida de você só na vida real, ele cuida de você no Hu3-Life também! Ao usar essa entidade, o player perde 7 de vida por pulso!</i>
 
 Arquivos:
 - game/server/entities/items/CWallHealth.cpp.
