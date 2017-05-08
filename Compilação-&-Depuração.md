@@ -136,4 +136,4 @@ $ ~/.steam/bin32/steam-runtime/run.sh gdb --args ~/.steam/steam/steamapps/common
 (gdb) quit
 ````
 
-- Se ocorrem crashs o adb vai informar o arquivo e a função onde os erros estão presentes. Para manipulações mais elaboradas no adb a fim de corrigir erros menos trágicos, procure por tutoriais deste na internet.
+- Se ocorrem crashs o adb vai informar o arquivo e a função onde os erros estão presentes. Para manipulações mais elaboradas deste a fim de corrigir erros menos trágicos que travamentos, procure por tutoriais na internet.
