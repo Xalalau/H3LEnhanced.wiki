@@ -37,4 +37,4 @@ Os arquivos client.* e hl.* no link do Dropbox são atualizados sempre que termi
 
 ## Colabore
 
-Estamos disponibilizando todo esse material para que as pessoas possam testar as modificações e nos ajudar a melhorá-las. Sinta-se à vontade para clonar o repositório, fazer edições, compilar e nos enviar mudanças... E lembrem-se de que a festa de verdade ainda não é aqui!
+Uma das razões de estarmos disponibilizando todo esse material é para que as pessoas possam testar as modificações e nos ajudar a melhorá-las. Sinta-se à vontade para clonar o repositório, fazer edições, compilar, nos enviar mudanças... E lembre-se de que a festa de verdade ainda não é aqui!
