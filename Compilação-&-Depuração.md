@@ -24,7 +24,7 @@ Nós seguimos e recomendamos as instruções do repositório original: [https://
 
 ![VC++](http://i.imgur.com/0ClYwb0.jpg)
 
-2) Abra o CMake. Vamos deixá-lo parecido com isso:
+2) Abra o CMake. Vamos deixá-lo parecido com isso (no final do processo):
 
 ![CMake windows](http://i.imgur.com/UJjFrwF.png)
 
