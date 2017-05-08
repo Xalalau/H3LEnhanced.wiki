@@ -33,7 +33,7 @@ Nós seguimos e recomendamos as instruções do repositório original: [https://
 ![Compilers](http://i.imgur.com/zZeIUmV.png)
 
 - Nesse ponto vários campos aparecerão vermelhos, mas não se assuste. Insira em "*STEAM_COMMON*" a sua pasta "common" do Steam onde está localizada a instalação do HL1 e aperte "Configure" novamente;
-- Marque "*USE_OPFOR*", "*USE_ANGELSCRIPT*" e "*USE_AS_SQL"* e aperte "Configure" (Obs: para evitar crashs não ative o USE_AS_SQL); 
+- Marque "*USE_OPFOR*", "*USE_ANGELSCRIPT*" e "*USE_AS_SQL"* e aperte "Configure" (Obs: para evitar crashs no jogo não ative o USE_AS_SQL); 
 - Aperte "Generate".
 
 3) Acesse a pasta do projeto e abra o arquivo de extensão ".sln";
@@ -108,7 +108,7 @@ O output do segundo comando não pode ser inferior a 3.1.6, como especificado no
 - Digite as pastas do mod e do projeto;
 - Marque "*Unix Makefiles*" em "*specify the generator for this project:*";
 - Nesse ponto várias opções aparecerão vermelhas para você, não se assuste. Insira em "*STEAM_COMMON*" a pasta "*common*" do Steam contendo o HL1;
-- Selecione "*USE_OPFOR*", "*USE_ANGELSCRIPT*" e "*USE_AS_SQL"* (Obs: para evitar crashs não ative o USE_AS_SQL);
+- Selecione "*USE_OPFOR*", "*USE_ANGELSCRIPT*" e "*USE_AS_SQL"* (Obs: para evitar crashs no jogo não ative o USE_AS_SQL);
 - Marque "*Advanced*" e escreva "*Release*" em "*CMAKE_BUIL_TYPE*" e "*-m32*" em "*CMAKE_CXX_FLAGS*" e "*CMAKE_C_FLAGS*".
 
 Sua janela deve estar parecida com essa: 
