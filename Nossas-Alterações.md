@@ -26,8 +26,6 @@ Quando há mudanças pequenas e dispersas nós estamos nos detendo a listá-las 
 
 Fique à vontade para ler e explorar essa hu3ragem!
 
-E para fins de colaboração, consulte a parte de "Compile" no menu logo à direita.
-
 <!-- ############################################################ -->
 <!-- ############################################################ -->
 
