@@ -127,7 +127,7 @@ $ make
 ## Depurando no Linux
 
 - Para que a sua compilação gere arquivos em modo depuração de erros, siga os mesmos passos da seção acima mas escrevendo "*Debug*" em "*CMAKE_BUIL_TYPE*";
-- Agora basta rodar o jogo. Abra o Steam, o terminal e, assumindo que você usa os diretórios padrões, utilize os seguintes comandos neste:
+- Agora basta rodar o jogo dessa forma: abra o Steam, o terminal e, assumindo que você usa os diretórios padrões, utilize os seguintes comandos neste:
 
 ```sh
 $ cd ~/.steam/steam/steamapps/common/Half-Life
