@@ -595,6 +595,7 @@ Arquivos:
 - game/shared/entities/weapons/CGauss.cpp.
 
 Commits:
+- [Consertos no gerenciamento de nomes](https://github.com/xalalau/H3LEnhanced/commit/c6a792a3c9a13fa6c8345bfcb779d7750afd1d78);
 - [Primeiros passos](https://github.com/xalalau/H3LEnhanced/commit/07e58c635a52e8aca9d2a5695682b3281adef8d2).
 </p></details>
 
