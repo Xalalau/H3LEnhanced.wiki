@@ -26,7 +26,7 @@ Acerca da usabilidade, as bibliotecas já estão funcionais. Vocês podem nos en
 
 Sintam-se à vontade para destruir e obliterar!
 
-Contudo, caso vocês achem bugs do HL1 ou H3LEnhanced, [os reportem aqui](https://github.com/SamVanheer/HLEnhanced/issues), por favor. No repositório original os consertos de vocês serão redistribuídos por todos os forks, inclusive o nosso!
+Contudo, caso vocês achem bugs do HL1 ou HLEnhanced, [os reportem aqui](https://github.com/SamVanheer/HLEnhanced/issues), por favor. No repositório original os consertos de vocês serão redistribuídos por todos os forks, inclusive o nosso!
 
 É isso aí...
 
