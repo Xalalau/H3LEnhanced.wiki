@@ -305,11 +305,13 @@ Commits:
 <br/><i>Depois de te perseguir nas redes sociais, o homem do gás agora vai te perseguir no Hu3-Life.</i>
 
 Arquivos:
+- game/server/entities/NPCs/CMonsterMaker.cpp;
 - game/server/entities/NPCs/CButano.cpp;
 - game/server/entities/NPCs/CButano.h;
 - game/server/entities/NPCs/CMakeLists.txt.
 
 Commits:
+- [Diversos avanços](https://github.com/xalalau/H3LEnhanced/commit/cc2597776eb81487ea16fe5be64f65f758eb4cc4);
 - [Limpeza e pequenas melhorias](https://github.com/xalalau/H3LEnhanced/commit/141a4fe9aee18e5f515b937ee1b1cfe890d82c97);
 - [Commit inicial](https://github.com/xalalau/H3LEnhanced/commit/4b49ee2881e7b7d63f664ed0c91904bd1699ddbf).
 </p></details>
