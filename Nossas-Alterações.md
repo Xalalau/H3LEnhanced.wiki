@@ -691,6 +691,6 @@ Commits:
 - [Estrutura do cvar_t alterada](https://github.com/xalalau/H3LEnhanced/commit/783a2e03c08bfd0c9b951010eef32559d676f0f1);
 - [Função ExplodeModel() reintegrada no jogo](https://github.com/xalalau/H3LEnhanced/commit/56b53a5022566d679f7cbbb5c98c6ca73d81a3f1);
 - [Jogo preparado para processar sangue negativo](https://github.com/xalalau/H3LEnhanced/commit/4e826eeabea7c3104af6a3a648ebbe5c5a826a63);
-- [Pasta base alterada](https://github.com/xalalau/H3LEnhanced/commit/15049376b54b030f70b9c881fa5a95757559e0ac);
+- [Pasta base do mod alterada](https://github.com/xalalau/H3LEnhanced/commit/15049376b54b030f70b9c881fa5a95757559e0ac);
 - ["sv_maxspeed 0" agora também impede o jogador de pular](https://github.com/xalalau/H3LEnhanced/commit/5f3876eded8f20b791a6cec2dd86538b52f5a7a7);
 - [Nova mensagem cagada de desconexão no terminal](https://github.com/xalalau/H3LEnhanced/commit/99dce89b4b549ed2f33cf3568203153a819bea3c).
