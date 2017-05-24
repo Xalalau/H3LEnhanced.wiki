@@ -236,7 +236,7 @@ Arquivos:
 - game/server/entities/CPointCounter.h.
 
 Commits:
-- [Implementação](https://github.com/xalalau/H3LEnhanced/commit/160fbae5296c71e83f9a85f247c93d580bcbfffa).
+- [Implementação](https://github.com/xalalau/H3LEnhanced/commit/b1ef14ef3d5b40ea360653649f4eea8ff7840c9b) [[+](https://github.com/xalalau/H3LEnhanced/commit/160fbae5296c71e83f9a85f247c93d580bcbfffa)].
 </p></details>
 
 <!-- ################# -->
