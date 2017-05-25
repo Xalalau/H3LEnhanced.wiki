@@ -325,10 +325,8 @@ Arquivos:
 - game/server/entities/NPCs/CMakeLists.txt.
 
 Commits:
-- [Sons, Explosões e mais](https://github.com/xalalau/H3LEnhanced/commit/1383f0e57bea6bf9f7b36925e7940e7e4dcbf563);
-- [Diversos avanços](https://github.com/xalalau/H3LEnhanced/commit/cc2597776eb81487ea16fe5be64f65f758eb4cc4);
-- [Limpeza e pequenas melhorias](https://github.com/xalalau/H3LEnhanced/commit/141a4fe9aee18e5f515b937ee1b1cfe890d82c97);
-- [Commit inicial](https://github.com/xalalau/H3LEnhanced/commit/4b49ee2881e7b7d63f664ed0c91904bd1699ddbf).
+
+- [Implementação](https://github.com/xalalau/H3LEnhanced/commit/4b49ee2881e7b7d63f664ed0c91904bd1699ddbf) [[+](https://github.com/xalalau/H3LEnhanced/commit/1383f0e57bea6bf9f7b36925e7940e7e4dcbf563)] [[+](https://github.com/xalalau/H3LEnhanced/commit/a8e766a73fc10d89ca5245a09b094cded6b297fb)]
 </p></details>
 
 <!-- ################# -->
