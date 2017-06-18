@@ -325,7 +325,8 @@ Arquivos:
 - game/server/entities/NPCs/CMakeLists.txt.
 
 Commits:
-- [Modificações na função de Spawn](https://github.com/xalalau/H3LEnhanced/commit/4222d8b1378d24b098598632cd3f8e2eaa9ff958);
+- [Readicionada aleatoriedade no spawn](https://github.com/xalalau/H3LEnhanced/commit/df4c247d61419d4f5ae34dc4eb376f3ce4ee5939);
+- [Conserto na função de spawn (agora sempre funciona)](https://github.com/xalalau/H3LEnhanced/commit/4222d8b1378d24b098598632cd3f8e2eaa9ff958);
 - [Implementação](https://github.com/xalalau/H3LEnhanced/commit/4b49ee2881e7b7d63f664ed0c91904bd1699ddbf) [[+](https://github.com/xalalau/H3LEnhanced/commit/1383f0e57bea6bf9f7b36925e7940e7e4dcbf563)] [[+](https://github.com/xalalau/H3LEnhanced/commit/a8e766a73fc10d89ca5245a09b094cded6b297fb)].
 </p></details>
 
