@@ -254,6 +254,20 @@ Commits:
 - [Implementação](https://github.com/xalalau/H3LEnhanced/commit/acfc54b35f39244bd1f9aaa6a199d76fe9a91b56).
 </p></details>
 
+<!-- ################# -->
+<details>
+<summary>trigger_weapon_condition</summary><p>
+<br/><i>Detecta se algum jogador possui arma ativa. Se sim, executa uma entidade, se não, executa outra.</i>
+
+Arquivos:
+- game/server/entities/triggers/CMakeLists.txt;
+- game/server/entities/triggers/CTriggerWeaponCondition.cpp;
+- game/server/entities/triggers/CTriggerWeaponCondition.h.
+
+Commits:
+- [Implementação](https://github.com/xalalau/H3LEnhanced/commit/14f2afe89ddd71836db3b5f7eb5e01b86884fb27).
+</p></details>
+
 <!-- ############################################################ -->
 ### Monstros
 
