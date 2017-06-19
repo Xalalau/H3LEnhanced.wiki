@@ -49,7 +49,7 @@ Commits:
 <!-- ################# -->
 <details>
 <summary>weapon_crowbar</summary><p>
-<br/><i>Arma Banana - Dê bananadas nos seus inimigos até que eles morram. Você pode arremessá-las também, caso queira.</i>
+<br/><i>Arma Banana - Não basta dar bananadas nos seus inimigos até que eles morram, temos que poder arremessá-las também!</i>
 
 Arquivos:
 - game/shared/entities/weapons/CCrowbar.cpp;
