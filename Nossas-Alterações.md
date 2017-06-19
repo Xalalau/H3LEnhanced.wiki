@@ -79,28 +79,6 @@ Commits:
 - [Alteração](https://github.com/xalalau/H3LEnhanced/commit/15049376b54b030f70b9c881fa5a95757559e0ac).
 </p></details>
 
-
-<!-- ############################################################ -->
-<!-- ############################################################ -->
-
-## Comandos de console
-
-<!-- ################# -->
-<details>
-<summary>Adicionado comando mp_hu3_strip</summary><p>
-<br/><i>Esse comando remove as armas e a armadura do jogador.</i>
-
-Arquivos:
-- game/server/Server.cpp;
-- game/server/Server.h;
-- game/server/entities/player/CBasePlayer.server.game.cpp.
-
-Commits:
-- [Conserto para compilar no Linux](https://github.com/xalalau/H3LEnhanced/commit/c07e658f13f3d71fbf99c74860e8bac7352a053a).
-- [Implementação](https://github.com/xalalau/H3LEnhanced/commit/d5bd20d91ead384f98ae7240de2033bed5dde587).
-</p></details>
-
-
 <!-- ############################################################ -->
 <!-- ############################################################ -->
 
@@ -642,6 +620,21 @@ Commits:
 <!-- ############################################################ -->
 <!-- ############################################################ -->
 ## Miscelânea
+
+<!-- ################# -->
+<details>
+<summary>Adicionado comando mp_hu3_strip</summary><p>
+<br/><i>Esse comando remove as armas e a armadura do jogador.</i>
+
+Arquivos:
+- game/server/Server.cpp;
+- game/server/Server.h;
+- game/server/entities/player/CBasePlayer.server.game.cpp.
+
+Commits:
+- [Conserto para compilar no Linux](https://github.com/xalalau/H3LEnhanced/commit/c07e658f13f3d71fbf99c74860e8bac7352a053a).
+- [Implementação](https://github.com/xalalau/H3LEnhanced/commit/d5bd20d91ead384f98ae7240de2033bed5dde587).
+</p></details>
 
 <!-- ################# -->
 <details>
