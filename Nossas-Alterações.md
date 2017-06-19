@@ -57,6 +57,18 @@ Commits:
 
 <!-- ################# -->
 <details>
+<summary>Função ExplodeModel() reintegrada no jogo</summary><p>
+<br/><i>Essa função joga pedaços de concreto, prédios ou sei lá muito toscamente para todos os lados e depois eles somem.</i>
+
+Arquivos:
+- game/server/Weapons.cpp.
+
+Commits:
+- [Alteração](https://github.com/xalalau/H3LEnhanced/commit/56b53a5022566d679f7cbbb5c98c6ca73d81a3f1).
+</p></details>
+
+<!-- ################# -->
+<details>
 <summary>Jogo preparado para processar sangue negativo</summary><p>
 <br/><i>Temos que processar entradas de sangue negativas agora que possuímos a Unidade SUS de Parede.</i>
 
@@ -78,6 +90,34 @@ Arquivos:
 Commits:
 - [Alteração](https://github.com/xalalau/H3LEnhanced/commit/15049376b54b030f70b9c881fa5a95757559e0ac).
 </p></details>
+
+<!-- ################# -->
+<details>
+<summary>Nova função para printar mensagens facilmente</summary><p>
+<br/><i>Pequena função que facilita a impressão de mensagens de console, chat ou tela.</i>
+
+Arquivos:
+- game/client/ui/hud/CHudTextMessage.cpp;
+- game/client/ui/hud/CHudTextMessage.h;
+
+Commits:
+- [Reorganização](https://github.com/xalalau/H3LEnhanced/commit/18a1ea29741c90c31783b6dab2234c80ffe13b8f);
+- [Consertos](https://github.com/xalalau/H3LEnhanced/commit/39277bbf41107cbc29d56cd87167e489f54b36ed);
+- [Implementação](https://github.com/xalalau/H3LEnhanced/commit/af116de782c88cff27d914843b70ae8cf23de4f4).
+</p></details>
+
+<!-- ################# -->
+<details>
+<summary>NPCs agora podem ficar imortais com a flag "Godmode"</summary><p>
+<br/><i>Para fazer um monstro imortal nós usávamos nossa entidade monster_generic_god, mas aí fizemos essa flag e ficou melhor.</i>
+
+Arquivos:
+- game/server/entities/NPCs/CTalkMonster.cpp.
+
+Commits:
+- [Alteração](https://github.com/xalalau/H3LEnhanced/commit/0e9b02e9ad79cbbea02174f567dd2815b3262afd) [[+](https://github.com/xalalau/H3LEnhanced/commit/b3547180b37f77fa88f4f7ecbd833889bc4244ac)].
+</p></details>
+
 
 <!-- ############################################################ -->
 <!-- ############################################################ -->
@@ -666,18 +706,6 @@ Commits:
 
 <!-- ################# -->
 <details>
-<summary>Função ExplodeModel() reintegrada no jogo</summary><p>
-<br/><i>Essa função joga pedaços de concreto, prédios ou sei lá muito toscamente para todos os lados e depois eles somem.</i>
-
-Arquivos:
-- game/server/Weapons.cpp.
-
-Commits:
-- [Alteração](https://github.com/xalalau/H3LEnhanced/commit/56b53a5022566d679f7cbbb5c98c6ca73d81a3f1).
-</p></details>
-
-<!-- ################# -->
-<details>
 <summary>HUD do hu3-suit</summary><p>
 <br/><i>O visor do hu3-suit jamais poderia ser igual ao do hev-suit!</i>
 
@@ -717,33 +745,6 @@ Arquivos:
 Commits:
 - [Consertos no gerenciamento de nomes](https://github.com/xalalau/H3LEnhanced/commit/bc22d60048c3aa1152ec8b5504fcfc3a814da34d);
 - [Suporte inicial](https://github.com/xalalau/H3LEnhanced/commit/07e58c635a52e8aca9d2a5695682b3281adef8d2).
-</p></details>
-
-<!-- ################# -->
-<details>
-<summary>Nova função para printar mensagens facilmente</summary><p>
-<br/><i>Pequena função que facilita a impressão de mensagens de console, chat ou tela.</i>
-
-Arquivos:
-- game/client/ui/hud/CHudTextMessage.cpp;
-- game/client/ui/hud/CHudTextMessage.h;
-
-Commits:
-- [Reorganização](https://github.com/xalalau/H3LEnhanced/commit/18a1ea29741c90c31783b6dab2234c80ffe13b8f);
-- [Consertos](https://github.com/xalalau/H3LEnhanced/commit/39277bbf41107cbc29d56cd87167e489f54b36ed);
-- [Implementação](https://github.com/xalalau/H3LEnhanced/commit/af116de782c88cff27d914843b70ae8cf23de4f4).
-</p></details>
-
-<!-- ################# -->
-<details>
-<summary>NPCs agora podem ficar imortais com a flag "Godmode"</summary><p>
-<br/><i>Para fazer um monstro imortal nós usávamos nossa entidade monster_generic_god, mas aí fizemos essa flag e ficou melhor.</i>
-
-Arquivos:
-- game/server/entities/NPCs/CTalkMonster.cpp.
-
-Commits:
-- [Alteração](https://github.com/xalalau/H3LEnhanced/commit/0e9b02e9ad79cbbea02174f567dd2815b3262afd) [[+](https://github.com/xalalau/H3LEnhanced/commit/b3547180b37f77fa88f4f7ecbd833889bc4244ac)].
 </p></details>
 
 <!-- ################# -->
