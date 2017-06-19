@@ -18,7 +18,7 @@ Commits:
 
 # ![lupa](http://i.imgur.com/rzWQeHm.png) Modificações do Hu3-Life
 
-Este documento objetiva deixar o desenvolvimento mais claro com uma segunda forma de observar os commits do projeto.
+Este documento é uma segunda forma de observar os commits do projeto, isso ajuda muito na sua compreensão.
 
 No geral, estamos agrupando alfabeticamente as modificações sob títulos como "NPCs", "Comandos", "Armas", etc., todos precedidos do caractere "▶", onde as seguintes informações podem ser vistas mediante clique com o mouse: uma breve descrição, uma lista com os arquivos alterados, outra com os commits em ordem do mais novo para o mais antigo e mais quaisquer série de dados que consideremos relevantes. 
 
