@@ -601,8 +601,7 @@ Arquivos:
 
 Commits:
 - [Conserto de crash devido a mudanças no HUD](https://github.com/xalalau/H3LEnhanced/commit/1232e6cbaf2a81125666500be44a418b4ee21f81);
-- [Nova mensagem de reload na terceira pessoa](https://github.com/xalalau/H3LEnhanced/commit/4b2308f19047966cd8ea74c1d6ed4e5af113f4f0);
-- [Consertos no posicionamento do menu de armas](https://github.com/xalalau/H3LEnhanced/commit/4b2308f19047966cd8ea74c1d6ed4e5af113f4f0);
+- [Consertos no posicionamento do menu de armas e nova mensagem de reload na terceira pessoa](https://github.com/xalalau/H3LEnhanced/commit/4b2308f19047966cd8ea74c1d6ed4e5af113f4f0);
 - [Aviso de arma recarregando durante a terceira pessoa](https://github.com/xalalau/H3LEnhanced/commit/1ec0909a3d2797bfefcc4569733a0c5d4204f905);
 - [Implementação](https://github.com/xalalau/H3LEnhanced/commit/2e1a5f83f0427501b156d76a5b95ad9f2181411c).
 </p></details>
