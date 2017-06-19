@@ -265,7 +265,7 @@ Arquivos:
 - game/server/entities/triggers/CTriggerWeaponCondition.h.
 
 Commits:
-- [Implementação](https://github.com/xalalau/H3LEnhanced/commit/14f2afe89ddd71836db3b5f7eb5e01b86884fb27) [[+](https://github.com/xalalau/H3LEnhanced/commit/14f2afe89ddd71836db3b5f7eb5e01b86884fb27)].
+- [Implementação](https://github.com/xalalau/H3LEnhanced/commit/14f2afe89ddd71836db3b5f7eb5e01b86884fb27) [[+](https://github.com/xalalau/H3LEnhanced/commit/2f3f3256fd56e4a7c7edfae89a28380d5f381cf2)].
 </p></details>
 
 <!-- ############################################################ -->
