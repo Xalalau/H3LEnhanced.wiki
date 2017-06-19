@@ -18,18 +18,94 @@ Commits:
 
 # ![lupa](http://i.imgur.com/rzWQeHm.png) Modificações do Hu3-Life
 
-Este documento é uma segunda forma de observar os commits do projeto; ele objetiva deixar claro o desenvolvimento.
+Este documento objetiva deixar o desenvolvimento mais claro com uma segunda forma de observar os commits do projeto.
 
 No geral, estamos agrupando alfabeticamente as modificações sob títulos como "NPCs", "Comandos", "Armas", etc, todos precedidos do caractere "▶". Neles nós escrevemos uma breve descrição, listamos os arquivos alterados, os commits em ordem do mais novo para o mais antigo e colocamos em série quaisquer outros dados que possam vir a ser relevantes.
 
-Quando há mudanças pequenas e dispersas nós estamos nos detendo a listá-las em ordem alfabética no final dessa página até que fique claro onde que podemos encaixá-las.
+Quando há mudanças pequenas e dispersas nós estamos nos detendo a listá-las em ordem alfabética, sem grande detalhamento, no final dessa página até que fique claro aonde que podemos encaixá-las.
 
 Fique à vontade para ler e explorar essa hu3ragem!
+
+
+<!-- ############################################################ -->
+<!-- ############################################################ -->
+## Adaptações auxiliares
+
+<!-- ################# -->
+<details>
+<summary>A recarga de armadura estava hardcoded²</summary><p>
+<br/><i>Havia um arquivo que simplesmente reescrevia o valor da armadura ao invés de usar a variável global...</i>
+
+Arquivos:
+- game/server/entities/items/CRecharge.cpp.
+
+Commits:
+- [Alteração](https://github.com/xalalau/H3LEnhanced/commit/119f53f1173a8217b7438e9366edae0068cbba02).
+</p></details>
+
+<!-- ################# -->
+<details>
+<summary>Estrutura do cvar_t alterada</summary><p>
+<br/><i>Como nós precisamos mudar certos comandos de console diretamente por dentro do código, a variável que guarda o nome dos comandos voltou a ser de tipo "char*" ao invés de "const char*".</i>
+
+Arquivos:
+- common/cvardef.h.
+
+Commits:
+- [Alteração](https://github.com/xalalau/H3LEnhanced/commit/783a2e03c08bfd0c9b951010eef32559d676f0f1);
+</p></details>
+
+<!-- ################# -->
+<details>
+<summary>Jogo preparado para processar sangue negativo</summary><p>
+<br/><i>Temos que processar entradas de sangue negativas agora que possuímos a Unidade SUS de Parede.</i>
+
+Arquivos:
+- game/server/entities/CBaseEntity.server.cpp.
+
+Commits:
+- [Alteração](https://github.com/xalalau/H3LEnhanced/commit/4e826eeabea7c3104af6a3a648ebbe5c5a826a63).
+</p></details>
+
+<!-- ################# -->
+<details>
+<summary>Pasta base do mod alterada</summary><p>
+<br/><i>Isso aqui não é HLEnhanced, é H3LEnhanced que vira Hu3-Life!</i>
+
+Arquivos:
+- CMakeLists.txt.
+
+Commits:
+- [Alteração](https://github.com/xalalau/H3LEnhanced/commit/15049376b54b030f70b9c881fa5a95757559e0ac).
+</p></details>
+
+
+<!-- ############################################################ -->
+<!-- ############################################################ -->
+
+## Comandos de console
+
+<!-- ################# -->
+<details>
+<summary>Adicionado comando mp_hu3_strip</summary><p>
+<br/><i>Esse comando remove as armas e a armadura do jogador.</i>
+
+Arquivos:
+- game/server/Server.cpp;
+- game/server/Server.h;
+- game/server/entities/player/CBasePlayer.server.game.cpp.
+
+Commits:
+- [Conserto para compilar no Linux](https://github.com/xalalau/H3LEnhanced/commit/c07e658f13f3d71fbf99c74860e8bac7352a053a).
+- [Implementação](https://github.com/xalalau/H3LEnhanced/commit/d5bd20d91ead384f98ae7240de2033bed5dde587).
+</p></details>
+
 
 <!-- ############################################################ -->
 <!-- ############################################################ -->
 
 ## Entidades
+
 
 <!-- ############################################################ -->
 ### Armas
@@ -540,6 +616,18 @@ Commits:
 
 <!-- ################# -->
 <details>
+<summary>"sv_maxspeed 0" agora também impede o jogador de pular</summary><p>
+<br/><i>Isso foi necessário porque o comando "sv_maxspeed 0" é prático para travar a posição do jogador no mapa mas causava problemas com trens por ainda permitir o pulo.</i>
+
+Arquivos:
+- game/client/input/input.cpp.
+
+Commits:
+- [Alteração](https://github.com/xalalau/H3LEnhanced/commit/5f3876eded8f20b791a6cec2dd86538b52f5a7a7).
+</p></details>
+
+<!-- ################# -->
+<details>
 <summary>Wall jumping</summary><p>
 <br/><i>Ao pular contra paredes e começar a escorregar por elas, o player pode, antes de tocar no chão, apertar os botões movimentação para direções diferentes e tornar a pular. Isso possibilita escalar becos e pontos altos do mapa.</i>
 
@@ -550,23 +638,21 @@ Commits:
 - [Implementação](https://github.com/xalalau/H3LEnhanced/commit/75e087e3d290b917a54ee1415f0db318bd9ed3a8)
 </p></details>
 
+
 <!-- ############################################################ -->
 <!-- ############################################################ -->
 ## Miscelânea
 
 <!-- ################# -->
 <details>
-<summary>Adicionado comando mp_hu3_strip</summary><p>
-<br/><i>Esse comando remove as armas e a armadura do jogador.</i>
+<summary>Aliens espirram sangue amarelo</summary><p>
+<br/><i>Nós sempre gostamos dos filetes de sangue que saíam do Nihilanth quando o acertávamos, então estendemos isso para todos os inimigos.</i>
 
 Arquivos:
-- game/server/Server.cpp;
-- game/server/Server.h;
-- game/server/entities/player/CBasePlayer.server.game.cpp.
+- game/server/Weapons.cpp;
 
 Commits:
-- [Conserto para compilar no Linux](https://github.com/xalalau/H3LEnhanced/commit/c07e658f13f3d71fbf99c74860e8bac7352a053a).
-- [Implementação](https://github.com/xalalau/H3LEnhanced/commit/d5bd20d91ead384f98ae7240de2033bed5dde587).
+- [Alteração](https://github.com/xalalau/H3LEnhanced/commit/61e4677e86452e9739e3f7c454dc126b82862e8b).
 </p></details>
 
 <!-- ################# -->
@@ -583,6 +669,18 @@ Commits:
 - [Limite de mensagens aumentado de 5 para 8](https://github.com/xalalau/H3LEnhanced/commit/47b00cad43fb36747461e06f7697ae64b7961d73);
 - [Reposicionado na tela](https://github.com/xalalau/H3LEnhanced/commit/eff978f86738c6acbb9dd865d70d418311034e98);
 - [Removido limite de tempo contra spam](https://github.com/xalalau/H3LEnhanced/commit/eee94f3c3d8b790c40b75e62a339d0bf14f868e4).
+</p></details>
+
+<!-- ################# -->
+<details>
+<summary>Função ExplodeModel() reintegrada no jogo</summary><p>
+<br/><i>Essa função joga pedaços de concreto, prédios ou sei lá muito toscamente para todos os lados e depois eles somem.</i>
+
+Arquivos:
+- game/server/Weapons.cpp.
+
+Commits:
+- [Alteração](https://github.com/xalalau/H3LEnhanced/commit/56b53a5022566d679f7cbbb5c98c6ca73d81a3f1).
 </p></details>
 
 <!-- ################# -->
@@ -641,6 +739,18 @@ Commits:
 - [Reorganização](https://github.com/xalalau/H3LEnhanced/commit/18a1ea29741c90c31783b6dab2234c80ffe13b8f);
 - [Consertos](https://github.com/xalalau/H3LEnhanced/commit/39277bbf41107cbc29d56cd87167e489f54b36ed);
 - [Implementação](https://github.com/xalalau/H3LEnhanced/commit/af116de782c88cff27d914843b70ae8cf23de4f4).
+</p></details>
+
+<!-- ################# -->
+<details>
+<summary>NPCs agora podem ficar imortais com a flag "Godmode"</summary><p>
+<br/><i>Para fazer um monstro imortal nós usávamos nossa entidade monster_generic_god, mas aí fizemos essa flag e ficou melhor.</i>
+
+Arquivos:
+- game/server/entities/NPCs/CTalkMonster.cpp.
+
+Commits:
+- [Alteração](https://github.com/xalalau/H3LEnhanced/commit/0e9b02e9ad79cbbea02174f567dd2815b3262afd) [[+](https://github.com/xalalau/H3LEnhanced/commit/b3547180b37f77fa88f4f7ecbd833889bc4244ac)].
 </p></details>
 
 <!-- ################# -->
@@ -708,16 +818,16 @@ Commits:
 - [Implementação](https://github.com/xalalau/H3LEnhanced/commit/168d1d0dbbf454d16d7087a9f7dbe2e5452338f0).
 </p></details>
 
+<!-- ################# -->
+<details>
+<summary>Traduções para Português brasileiro</summary><p>
+<br/><i>Infelizmente muitas frases importantes estão escritas em Inglês no meio do código fonte... Nós não vamos conseguir traduzir todas ela, mas com certeza estamos avacalhando aqui também!</i>
 
-<!-- ############################################################ -->
-<!-- ############################################################ -->
-## Commits avulsos
-- [Agora os aliens espirram sangue amarelo](https://github.com/xalalau/H3LEnhanced/commit/61e4677e86452e9739e3f7c454dc126b82862e8b);
-- [A recarga de armadura estava hardcoded²](https://github.com/xalalau/H3LEnhanced/commit/119f53f1173a8217b7438e9366edae0068cbba02);
-- [Estrutura do cvar_t alterada](https://github.com/xalalau/H3LEnhanced/commit/783a2e03c08bfd0c9b951010eef32559d676f0f1);
-- [Função ExplodeModel() reintegrada no jogo](https://github.com/xalalau/H3LEnhanced/commit/56b53a5022566d679f7cbbb5c98c6ca73d81a3f1);
-- [Jogo preparado para processar sangue negativo](https://github.com/xalalau/H3LEnhanced/commit/4e826eeabea7c3104af6a3a648ebbe5c5a826a63);
-- [Pasta base do mod alterada](https://github.com/xalalau/H3LEnhanced/commit/15049376b54b030f70b9c881fa5a95757559e0ac);
-- ["sv_maxspeed 0" agora também impede o jogador de pular](https://github.com/xalalau/H3LEnhanced/commit/5f3876eded8f20b791a6cec2dd86538b52f5a7a7);
-- [Nova mensagem idiota quando o jogador desconecta](https://github.com/xalalau/H3LEnhanced/commit/99dce89b4b549ed2f33cf3568203153a819bea3c) [[+](https://github.com/xalalau/H3LEnhanced/commit/632e48cafa4e857a8dadf0a05e1baf855c7cf0b9)];
-- [NPCs agora podem ficar imortais com a flag "Godmode"](https://github.com/xalalau/H3LEnhanced/commit/0e9b02e9ad79cbbea02174f567dd2815b3262afd) [[+](https://github.com/xalalau/H3LEnhanced/commit/b3547180b37f77fa88f4f7ecbd833889bc4244ac)].
+Arquivos:
+- game/server/CServerGameInterface.cpp.
+
+Commits:
+- [Nova mensagem idiota quando o jogador desconecta](https://github.com/xalalau/H3LEnhanced/commit/99dce89b4b549ed2f33cf3568203153a819bea3c) [[+](https://github.com/xalalau/H3LEnhanced/commit/632e48cafa4e857a8dadf0a05e1baf855c7cf0b9)].
+</p></details>
+
+
