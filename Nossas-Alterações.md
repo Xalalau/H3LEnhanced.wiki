@@ -344,13 +344,13 @@ Arquivos:
 - game/server/entities/items/CWallHealth.cpp.
 
 Commits:
-- [Implementação](https://github.com/xalalau/H3LEnhanced/commit/b18ceee9bccd4c4c6e21cd2292751b56465a8a78).
+- [Agora tira 7 de vida por pulso](https://github.com/xalalau/H3LEnhanced/commit/b18ceee9bccd4c4c6e21cd2292751b56465a8a78).
 </p></details>
 
 <!-- ################# -->
 <details>
 <summary>func_parent</summary><p>
-<br/><i>Uma função feita por nós. Ela é capaz de arrastar consigo até 16 outras entidades ao se mover.</i>
+<br/><i>Fizemos essa entidade para que ao se mover ela arraste consigo até 16 outras entidades. Ex: parede de espinhos mortal.</i>
 
 Arquivos:
 - game/server/entities/CMakeLists.txt;
@@ -689,7 +689,7 @@ Arquivos:
 - game/client/input/inputw32.cpp.
 
 Commits:
-- [Implementação](https://github.com/xalalau/H3LEnhanced/commit/6216c84d4603a03bfb4ad02114a701414fa8710f).
+- [Alterações](https://github.com/xalalau/H3LEnhanced/commit/6216c84d4603a03bfb4ad02114a701414fa8710f).
 </p></details>
 
 <!-- ################# -->
@@ -703,7 +703,7 @@ Arquivos:
 - game/server/entities/effects/CGib.cpp.
 
 Commits:
-- [Implementação](https://github.com/xalalau/H3LEnhanced/commit/7da64efd5156602762e19c40e36aaab72b96e39e).
+- [Alterações](https://github.com/xalalau/H3LEnhanced/commit/7da64efd5156602762e19c40e36aaab72b96e39e).
 </p></details>
 
 <!-- ################# -->
@@ -715,7 +715,7 @@ Arquivos:
 - game/server/entities/NPCs/CBaseMonster.combat.cpp.
 
 Commits:
-- [Implementação](https://github.com/xalalau/H3LEnhanced/commit/708cda9aee301fcac9d33fec10bfb6b5f0901367).
+- [Alterações](https://github.com/xalalau/H3LEnhanced/commit/708cda9aee301fcac9d33fec10bfb6b5f0901367).
 </p></details>
 
 <!-- ################# -->
@@ -727,7 +727,7 @@ Arquivos:
 - game/client/input/input.cpp.
 
 Commits:
-- [Alteração](https://github.com/xalalau/H3LEnhanced/commit/5f3876eded8f20b791a6cec2dd86538b52f5a7a7).
+- [Alterações](https://github.com/xalalau/H3LEnhanced/commit/5f3876eded8f20b791a6cec2dd86538b52f5a7a7).
 </p></details>
 
 <!-- ################# -->
@@ -791,7 +791,7 @@ Arquivos:
 
 Commits:
 - [Conserto de crash devido a mudanças no HUD](https://github.com/xalalau/H3LEnhanced/commit/1232e6cbaf2a81125666500be44a418b4ee21f81);
-- [Consertos no posicionamento do menu de armas e nova mensagem de reload na terceira pessoa](https://github.com/xalalau/H3LEnhanced/commit/4b2308f19047966cd8ea74c1d6ed4e5af113f4f0);
+- [Menu de armas corretamente posicionado e nova mensagem de reload na terceira pessoa](https://github.com/xalalau/H3LEnhanced/commit/4b2308f19047966cd8ea74c1d6ed4e5af113f4f0);
 - [Aviso de arma recarregando durante a terceira pessoa](https://github.com/xalalau/H3LEnhanced/commit/1ec0909a3d2797bfefcc4569733a0c5d4204f905);
 - [Implementação](https://github.com/xalalau/H3LEnhanced/commit/2e1a5f83f0427501b156d76a5b95ad9f2181411c).
 </p></details>
