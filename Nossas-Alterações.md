@@ -119,6 +119,94 @@ Commits:
 
 <!-- ############################################################ -->
 <!-- ############################################################ -->
+## Comandos de console
+
+<!-- ################# -->
+<details>
+<summary>cam_hu3 / cam_hu3_alternar</summary><p>
+<br/><i>Torna a terceira pessoa utilizável "consertando" o modo como ela age e adicionando uma mira que dá noção de profundidade. Implementamos três modos diferentes no total: (1) Terceira pessoa normal: consta da câmera atrás do jogador o seguindo com suavidade; (2) Terceira pessoa com câmera solta: o jogador pode movimentar a câmera ao redor de seu corpo enquanto está parado; (3) Terceira pessoa com jogador solto: a câmera permanece presa na posição e jogador pode mover seu corpo, mas ela torna a o seguir assim que ele sai do lugar. </i>
+
+Arquivos:
+- game/client/ui/hud/CHudAmmo.cpp;
+- game/client/ev_hldm.cpp;
+- game/server/entities/weapons/CHu3XSpot.h
+- game/server/entities/weapons/CHu3XSpot.cpp;
+- game/client/input/input.cpp;
+- game/client/renderer/in_camera.cpp;
+- game/client/ui/hud/CHudAmmo.cpp;
+- game/client/ui/hud/CHudAmmo.h;
+- game/shared/entities/player/CBasePlayer.h;
+- game/shared/entities/weapons/CBasePlayerWeapon.shared.cpp;
+- game/shared/entities/weapons/CBarnacleGrapple.cpp;
+- game/shared/entities/weapons/CBarnacleGrapple.h;
+- game/shared/entities/weapons/CCrossbow.cpp;
+- game/shared/entities/weapons/CCrossbow.h;
+- game/shared/entities/weapons/CDisplacer.cpp;
+- game/shared/entities/weapons/CDisplacer.h;
+- game/shared/entities/weapons/CEgon.cpp;
+- game/shared/entities/weapons/CEgon.h;
+- game/shared/entities/weapons/CGauss.cpp;
+- game/shared/entities/weapons/CGauss.h;
+- game/shared/entities/weapons/CGlock.cpp;
+- game/shared/entities/weapons/CGlock.h;
+- game/shared/entities/weapons/CHornetG;un.cpp;
+- game/shared/entities/weapons/CHornetGun.h;
+- game/shared/entities/weapons/CM249.cpp;
+- game/shared/entities/weapons/CM249.h;
+- game/shared/entities/weapons/CMP5.cpp;
+- game/shared/entities/weapons/CMP5.h;
+- game/shared/entities/weapons/CPython.cpp;
+- game/shared/entities/weapons/CPython.h;
+- game/shared/entities/weapons/CShockRifle.cpp;
+- game/shared/entities/weapons/CShockRifle.h;
+- game/shared/entities/weapons/CShotgun.cpp;
+- game/shared/entities/weapons/CShotgun.h;
+- game/shared/entities/weapons/CSniperRifle.cpp;
+- game/shared/entities/weapons/CSniperRifle.h;
+- game/shared/entities/weapons/CSporeLauncher.cpp;
+- game/shared/entities/weapons/CSporeLauncher.h.
+
+Pré-configurações necessárias:
+- cam_idealyaw 0
+- cam_idealpitch 13
+
+Como usar:
+- cam_hu3 = alterna entre primeira pessoa (0) e modos de terceira pessoa (1, 2 e 3);
+- cam_hu3_alternar = incrementa o valor do comando cam_hu3. Ao passar de 3, volta para 0.
+
+Commits:
+- [Mira refeita na forma antiga](https://github.com/xalalau/H3LEnhanced/commit/e5d77b8cd07ded1934588c909372b4795a1e240e);
+- [Nova mensagem de reload](https://github.com/xalalau/H3LEnhanced/commit/4b2308f19047966cd8ea74c1d6ed4e5af113f4f0);
+- [Aviso de arma recarregando durante a terceira pessoa](https://github.com/xalalau/H3LEnhanced/commit/1ec0909a3d2797bfefcc4569733a0c5d4204f905);
+- [Consertos no respawn](https://github.com/xalalau/H3LEnhanced/commit/f9e7d83dbebfdecfb4e5f9713c8a3a66a4874c83);
+- [Suporte estendido para armas necessárias](https://github.com/xalalau/H3LEnhanced/commit/7dbcb3ba7b17f90b85571ad81359a7428aedb145);
+- [UpdateSpot() reposicionado](https://github.com/xalalau/H3LEnhanced/commit/8f1e753e7c5ed418b54661aa3ece325fed555a94);
+- [Fortes atualizações](https://github.com/xalalau/H3LEnhanced/commit/91b01842539cc49a90fce80bac420df22313c0a0);
+- [Mira de terceira pessoa da AK47](https://github.com/xalalau/H3LEnhanced/commit/934c0d5db7e896370350a842182c7c87a0f2171b);
+- [Implementação](https://github.com/xalalau/H3LEnhanced/commit/168d1d0dbbf454d16d7087a9f7dbe2e5452338f0).
+</p></details>
+
+<!-- ################# -->
+<details>
+<summary>mp_hu3_strip</summary><p>
+<br/><i>Em alguns momentos nós não podemos deixar o jogador ser mortalmente perigoso.</i>
+
+Arquivos:
+- game/server/Server.cpp;
+- game/server/Server.h;
+- game/server/entities/player/CBasePlayer.server.game.cpp.
+
+Como usar:
+- mp_hu3_strip = remove todas as armas e itens de todos os jogadores (1) e automaticamente se desliga (0).
+
+Commits:
+- [Conserto para compilar no Linux](https://github.com/xalalau/H3LEnhanced/commit/c07e658f13f3d71fbf99c74860e8bac7352a053a).
+- [Implementação](https://github.com/xalalau/H3LEnhanced/commit/d5bd20d91ead384f98ae7240de2033bed5dde587).
+</p></details>
+
+
+<!-- ############################################################ -->
+<!-- ############################################################ -->
 
 ## Entidades
 
@@ -661,21 +749,6 @@ Commits:
 
 <!-- ################# -->
 <details>
-<summary>Adicionado comando mp_hu3_strip</summary><p>
-<br/><i>Esse comando remove as armas e a armadura do jogador.</i>
-
-Arquivos:
-- game/server/Server.cpp;
-- game/server/Server.h;
-- game/server/entities/player/CBasePlayer.server.game.cpp.
-
-Commits:
-- [Conserto para compilar no Linux](https://github.com/xalalau/H3LEnhanced/commit/c07e658f13f3d71fbf99c74860e8bac7352a053a).
-- [Implementação](https://github.com/xalalau/H3LEnhanced/commit/d5bd20d91ead384f98ae7240de2033bed5dde587).
-</p></details>
-
-<!-- ################# -->
-<details>
 <summary>Aliens espirram sangue amarelo</summary><p>
 <br/><i>Nós sempre gostamos dos filetes de sangue que saíam do Nihilanth quando o acertávamos, então estendemos isso para todos os inimigos.</i>
 
@@ -743,71 +816,6 @@ Arquivos:
 Commits:
 - [Consertos no gerenciamento de nomes](https://github.com/xalalau/H3LEnhanced/commit/bc22d60048c3aa1152ec8b5504fcfc3a814da34d);
 - [Suporte inicial](https://github.com/xalalau/H3LEnhanced/commit/07e58c635a52e8aca9d2a5695682b3281adef8d2).
-</p></details>
-
-<!-- ################# -->
-<details>
-<summary>Sistema de câmeras e miras da terceira pessoa</summary><p>
-<br/><i>Torna a terceira pessoa utilizável "consertando" o modo como ela age e adicionando uma mira que dá noção de profundidade. Implementamos três modos diferentes no total: (1) Terceira pessoa normal: consta da câmera atrás do jogador o seguindo com suavidade; (2) Terceira pessoa com câmera solta: o jogador pode movimentar a câmera ao redor de seu corpo enquanto está parado; (3) Terceira pessoa com jogador solto: a câmera permanece presa na posição e jogador pode mover seu corpo, mas ela torna a o seguir assim que ele sai do lugar. </i>
-
-Arquivos:
-- game/client/ui/hud/CHudAmmo.cpp;
-- game/client/ev_hldm.cpp;
-- game/server/entities/weapons/CHu3XSpot.h
-- game/server/entities/weapons/CHu3XSpot.cpp;
-- game/client/input/input.cpp;
-- game/client/renderer/in_camera.cpp;
-- game/client/ui/hud/CHudAmmo.cpp;
-- game/client/ui/hud/CHudAmmo.h;
-- game/shared/entities/player/CBasePlayer.h;
-- game/shared/entities/weapons/CBasePlayerWeapon.shared.cpp;
-- game/shared/entities/weapons/CBarnacleGrapple.cpp;
-- game/shared/entities/weapons/CBarnacleGrapple.h;
-- game/shared/entities/weapons/CCrossbow.cpp;
-- game/shared/entities/weapons/CCrossbow.h;
-- game/shared/entities/weapons/CDisplacer.cpp;
-- game/shared/entities/weapons/CDisplacer.h;
-- game/shared/entities/weapons/CEgon.cpp;
-- game/shared/entities/weapons/CEgon.h;
-- game/shared/entities/weapons/CGauss.cpp;
-- game/shared/entities/weapons/CGauss.h;
-- game/shared/entities/weapons/CGlock.cpp;
-- game/shared/entities/weapons/CGlock.h;
-- game/shared/entities/weapons/CHornetG;un.cpp;
-- game/shared/entities/weapons/CHornetGun.h;
-- game/shared/entities/weapons/CM249.cpp;
-- game/shared/entities/weapons/CM249.h;
-- game/shared/entities/weapons/CMP5.cpp;
-- game/shared/entities/weapons/CMP5.h;
-- game/shared/entities/weapons/CPython.cpp;
-- game/shared/entities/weapons/CPython.h;
-- game/shared/entities/weapons/CShockRifle.cpp;
-- game/shared/entities/weapons/CShockRifle.h;
-- game/shared/entities/weapons/CShotgun.cpp;
-- game/shared/entities/weapons/CShotgun.h;
-- game/shared/entities/weapons/CSniperRifle.cpp;
-- game/shared/entities/weapons/CSniperRifle.h;
-- game/shared/entities/weapons/CSporeLauncher.cpp;
-- game/shared/entities/weapons/CSporeLauncher.h.
-
-Comandos necessários:
-- cam_idealyaw 0
-- cam_idealpitch 13
-
-Comandos adicionados:
-- cam_hu3 = alterna entre primeira pessoa (0) e modos de terceira pessoa (1, 2 e 3);
-- cam_hu3_alternar = incrementa o valor do comando cam_hu3. Ao passar de 3, volta para 0.
-
-Commits:
-- [Mira refeita na forma antiga](https://github.com/xalalau/H3LEnhanced/commit/e5d77b8cd07ded1934588c909372b4795a1e240e);
-- [Nova mensagem de reload](https://github.com/xalalau/H3LEnhanced/commit/4b2308f19047966cd8ea74c1d6ed4e5af113f4f0);
-- [Aviso de arma recarregando durante a terceira pessoa](https://github.com/xalalau/H3LEnhanced/commit/1ec0909a3d2797bfefcc4569733a0c5d4204f905);
-- [Consertos no respawn](https://github.com/xalalau/H3LEnhanced/commit/f9e7d83dbebfdecfb4e5f9713c8a3a66a4874c83);
-- [Suporte estendido para armas necessárias](https://github.com/xalalau/H3LEnhanced/commit/7dbcb3ba7b17f90b85571ad81359a7428aedb145);
-- [UpdateSpot() reposicionado](https://github.com/xalalau/H3LEnhanced/commit/8f1e753e7c5ed418b54661aa3ece325fed555a94);
-- [Fortes atualizações](https://github.com/xalalau/H3LEnhanced/commit/91b01842539cc49a90fce80bac420df22313c0a0);
-- [Mira de terceira pessoa da AK47](https://github.com/xalalau/H3LEnhanced/commit/934c0d5db7e896370350a842182c7c87a0f2171b);
-- [Implementação](https://github.com/xalalau/H3LEnhanced/commit/168d1d0dbbf454d16d7087a9f7dbe2e5452338f0).
 </p></details>
 
 <!-- ################# -->
