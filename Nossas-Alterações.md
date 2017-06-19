@@ -257,7 +257,7 @@ Commits:
 <!-- ################# -->
 <details>
 <summary>trigger_weapon_condition</summary><p>
-<br/><i>Detecta se algum jogador possui arma ativa. Se sim, executa uma entidade, se não, executa outra.</i>
+<br/><i>Detecta se algum jogador esta armado. Se sim, executa uma primeira entidade apontada, se não, executa uma segunda.</i>
 
 Arquivos:
 - game/server/entities/triggers/CMakeLists.txt;
@@ -265,7 +265,7 @@ Arquivos:
 - game/server/entities/triggers/CTriggerWeaponCondition.h.
 
 Commits:
-- [Implementação](https://github.com/xalalau/H3LEnhanced/commit/14f2afe89ddd71836db3b5f7eb5e01b86884fb27).
+- [Implementação](https://github.com/xalalau/H3LEnhanced/commit/14f2afe89ddd71836db3b5f7eb5e01b86884fb27) [[+](https://github.com/xalalau/H3LEnhanced/commit/14f2afe89ddd71836db3b5f7eb5e01b86884fb27)].
 </p></details>
 
 <!-- ############################################################ -->
