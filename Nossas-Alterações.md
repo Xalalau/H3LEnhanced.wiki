@@ -824,4 +824,6 @@ Commits:
 - [Nova mensagem idiota quando o jogador desconecta](https://github.com/xalalau/H3LEnhanced/commit/99dce89b4b549ed2f33cf3568203153a819bea3c) [[+](https://github.com/xalalau/H3LEnhanced/commit/632e48cafa4e857a8dadf0a05e1baf855c7cf0b9)].
 </p></details>
 
+<br/>
+<b>NOTA</b>: Clique nos itens para expandi-los!
 
