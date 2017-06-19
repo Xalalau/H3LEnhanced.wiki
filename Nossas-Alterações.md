@@ -122,7 +122,7 @@ Arquivos:
 - game/shared/entities/weapons/CTripmine.cpp.
 
 Commits:
-- [Modificações](https://github.com/xalalau/H3LEnhanced/commit/7f4d8f89d7a3e12da554a9abd5e9aa9220e26d10).
+- [Modificações penianas](https://github.com/xalalau/H3LEnhanced/commit/7f4d8f89d7a3e12da554a9abd5e9aa9220e26d10).
 </p></details>
 
 <!-- ############################################################ -->
