@@ -625,7 +625,7 @@ Arquivos:
 
 Commits:
 - [Consertos no gerenciamento de nomes](https://github.com/xalalau/H3LEnhanced/commit/bc22d60048c3aa1152ec8b5504fcfc3a814da34d);
-- [Primeiros passos](https://github.com/xalalau/H3LEnhanced/commit/07e58c635a52e8aca9d2a5695682b3281adef8d2).
+- [Suporte inicial](https://github.com/xalalau/H3LEnhanced/commit/07e58c635a52e8aca9d2a5695682b3281adef8d2).
 </p></details>
 
 <!-- ################# -->
