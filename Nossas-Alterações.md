@@ -515,7 +515,7 @@ Commits:
 <!-- ################# -->
 <details>
 <summary>Física de tripas cagadas e sangrentas</summary><p>
-<br/><i>As tripas voas enlouquecidamente do mapa cagando tudo de sangue. Elas começam a sumir quando atingem a velocidade máxima.</i>
+<br/><i>As tripas voam enlouquecidamente do mapa cagando tudo de sangue. Elas começam a sumir quando atingem a velocidade máxima.</i>
 
 Arquivos:
 - game/server/entities/CBaseEntity.combat.cpp;
