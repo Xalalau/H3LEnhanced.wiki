@@ -64,7 +64,7 @@ Para depurar os erros no código através da interface do Visual Studio 2015, si
 
 [![Opções](http://i.imgur.com/naei2VR.png)](http://i.imgur.com/naei2VR.png)
 
-- Na aba "Debugging", acerte "commands", "commands arguments" e "working directory" de forma parecida com a imagem seguinte. "hlenhanced" é o nome da pasta onde está o mod;
+- Na aba "Debugging", acerte "commands", "commands arguments" e "working directory" de forma parecida com a imagem seguinte. "hlenhanced" é o nome da pasta onde estava o mod, atualmente utilize "Hu3-Life";
 
 [![Janela de propriedades](http://i.imgur.com/oFaRh6o.png)](http://i.imgur.com/oFaRh6o.png)
 
@@ -78,7 +78,7 @@ Para depurar os erros no código através da interface do Visual Studio 2015, si
 
 ## Compilando no Linux
 
-Nesses passos nós estamos usando o Linux Mint 18.1 64 bits, que é um derivado do Ubuntu. Vamos de terminal.
+Nesses passos nós estávamos utilizando o Linux Mint 18.1 64 bits, que é um derivado do Ubuntu. Fomos de terminal.
 
 1) Primeiramente, você poderá baixar o projeto de forma rápida com esse comando:
 ```sh
@@ -102,9 +102,9 @@ $ sudo apt install gcc-multilib g++-multilib
 $ sudo apt install cmake-qt-gui
 $ cmake-qt-gui --version
 ````
-O output do segundo comando não pode ser inferior a 3.1.6, como especificado no início dessa página. Caso isso ocorra, baixe e use a versão atualizada [daqui](https://cmake.org/) (Basta extrair o zip em qualquer pasta. A interface fica em "bin", é o arquivo com "gui" no nome).
+O output do segundo comando não pode ser inferior a 3.1.6, como especificado no início desta página. Caso isso ocorra, baixe e use a versão atualizada [daqui](https://cmake.org/) (Basta extrair o zip em qualquer pasta. A interface fica em "bin", é o arquivo com "gui" no nome).
 
-5) Agora com o CMake aberto, apertando "Configure" ao final de cada passo, edite as informações da seguinte forma:
+5) Agora com o CMake aberto, vamos fazer cada passo seguinte apertando "Configure" ao terminá-los:
 - Digite as pastas do mod e do projeto;
 - Marque "*Unix Makefiles*" em "*specify the generator for this project:*";
 - Nesse ponto várias opções aparecerão vermelhas para você, não se assuste. Insira em "*STEAM_COMMON*" a pasta "*common*" do Steam contendo o HL1;
@@ -127,7 +127,7 @@ $ make
 ## Depurando no Linux
 
 - Para que a sua compilação gere arquivos em modo depuração de erros, siga os mesmos passos da seção acima mas escrevendo "*Debug*" em "*CMAKE_BUIL_TYPE*";
-- Agora basta rodar o jogo dessa forma: abra o Steam, o terminal e, assumindo que você usa os diretórios padrões, utilize os seguintes comandos neste:
+- Agora basta rodar o jogo dessa forma: abra o Steam e, assumindo que você usa os diretórios padrões, utilize os seguintes comandos em um terminal do sistema:
 
 ```sh
 $ cd ~/.steam/steam/steamapps/common/Half-Life
