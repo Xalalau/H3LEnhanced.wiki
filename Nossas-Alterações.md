@@ -228,7 +228,7 @@ Commits:
 <!-- ################# -->
 <details>
 <summary>point_counter</summary><p>
-<br/><i>Uma entidade que realiza um trigger após a contagem definida cada vez que for ativada.</i>
+<br/><i>Incrementa um número inteiro até que ele atinja certo valor e então ativa outra entidade selecionada.</i>
 
 Arquivos:
 - game/server/entities/CMakeLists.txt;
