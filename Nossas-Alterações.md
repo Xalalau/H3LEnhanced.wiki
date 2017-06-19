@@ -20,9 +20,7 @@ Commits:
 
 Este documento objetiva deixar o desenvolvimento mais claro com uma segunda forma de observar os commits do projeto.
 
-No geral, estamos agrupando alfabeticamente as modificações sob títulos como "NPCs", "Comandos", "Armas", etc, todos precedidos do caractere "▶". Neles nós escrevemos uma breve descrição, listamos os arquivos alterados, os commits em ordem do mais novo para o mais antigo e colocamos em série quaisquer outros dados que possam vir a ser relevantes.
-
-Quando há mudanças pequenas e dispersas nós estamos nos detendo a listá-las em ordem alfabética, sem grande detalhamento, no final dessa página até que fique claro aonde que podemos encaixá-las.
+No geral, estamos agrupando alfabeticamente as modificações sob títulos como "NPCs", "Comandos", "Armas", etc., todos precedidos do caractere "▶", onde as seguintes informações podem ser vistas mediante clique com o mouse: uma breve descrição, uma lista com os arquivos alterados, outra com os commits em ordem do mais novo para o mais antigo e mais quaisquer série de dados que consideremos relevantes. 
 
 Fique à vontade para ler e explorar essa hu3ragem!
 
@@ -823,7 +821,5 @@ Arquivos:
 Commits:
 - [Nova mensagem idiota quando o jogador desconecta](https://github.com/xalalau/H3LEnhanced/commit/99dce89b4b549ed2f33cf3568203153a819bea3c) [[+](https://github.com/xalalau/H3LEnhanced/commit/632e48cafa4e857a8dadf0a05e1baf855c7cf0b9)].
 </p></details>
-
 <br/>
-<b>NOTA</b>: Clique nos itens para expandi-los!
-
+<br/>
