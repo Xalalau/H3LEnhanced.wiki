@@ -27,7 +27,11 @@ Fique à vontade para ler e explorar essa hu3ragem!
 
 <!-- ############################################################ -->
 <!-- ############################################################ -->
-## Adaptações auxiliares
+## Alterações auxiliares
+
+
+<!-- ############################################################ -->
+### Geral
 
 <!-- ################# -->
 <details>
@@ -51,18 +55,6 @@ Arquivos:
 
 Commits:
 - [Alteração](https://github.com/xalalau/H3LEnhanced/commit/783a2e03c08bfd0c9b951010eef32559d676f0f1);
-</p></details>
-
-<!-- ################# -->
-<details>
-<summary>Função ExplodeModel() reintegrada no jogo</summary><p>
-<br/><i>Essa função joga pedaços de concreto, prédios ou sei lá muito toscamente para todos os lados e depois eles somem.</i>
-
-Arquivos:
-- game/server/Weapons.cpp.
-
-Commits:
-- [Alteração](https://github.com/xalalau/H3LEnhanced/commit/56b53a5022566d679f7cbbb5c98c6ca73d81a3f1).
 </p></details>
 
 <!-- ################# -->
@@ -91,8 +83,53 @@ Commits:
 
 <!-- ################# -->
 <details>
-<summary>Nova função para printar mensagens facilmente</summary><p>
-<br/><i>Pequena função que facilita a impressão de mensagens de console, chat ou tela.</i>
+<summary>NPCs agora podem ficar imortais com a flag "Godmode"</summary><p>
+<br/><i>Para fazer um monstro imortal nós usávamos nossa entidade monster_generic_god, mas aí fizemos essa flag e ficou melhor.</i>
+
+Arquivos:
+- game/server/entities/NPCs/CTalkMonster.cpp.
+
+Commits:
+- [Alteração](https://github.com/xalalau/H3LEnhanced/commit/0e9b02e9ad79cbbea02174f567dd2815b3262afd) [[+](https://github.com/xalalau/H3LEnhanced/commit/b3547180b37f77fa88f4f7ecbd833889bc4244ac)].
+</p></details>
+
+
+<!-- ############################################################ -->
+### Funções
+
+<!-- ################# -->
+<details>
+<summary>bool CBasePlayer::HasAnyAmmo()</summary><p>
+<br/><i>Verifica se o jogador possui alguma munição no geral, ou seja, em qualquer arma.</i>
+
+Retorno:
+- true = possui alguma munição;
+- false = não possui munição nenhuma;
+
+Arquivos:
+- game/shared/entities/player/CBasePlayer.shared.cpp;
+- game/shared/entities/player/CBasePlayer.h.
+
+Commits:
+- [Implementação](https://github.com/xalalau/H3LEnhanced/commit/b273f370057942a20ccedcf9cceb84de023bdd2e#diff-19c33420229bf2060966b0b17ab84ce2R421).
+</p></details>
+
+<!-- ################# -->
+<details>
+<summary>void ExplodeModel( const Vector &vecOrigin, float speed, int model, int count )</summary><p>
+<br/><i>Joga pedaços de concreto, prédios, muito toscamente para todos os lados e depois some com eles.</i>
+
+Arquivos:
+- game/server/Weapons.cpp.
+
+Commits:
+- [Alteração](https://github.com/xalalau/H3LEnhanced/commit/56b53a5022566d679f7cbbb5c98c6ca73d81a3f1).
+</p></details>
+
+<!-- ################# -->
+<details>
+<summary>void hu3_mensagem( char string[], int opcao)</summary><p>
+<br/><i>Facilita a impressão de mensagens de console, de chat ou no meio da tela.</i>
 
 Arquivos:
 - game/client/ui/hud/CHudTextMessage.cpp;
@@ -102,18 +139,6 @@ Commits:
 - [Reorganização](https://github.com/xalalau/H3LEnhanced/commit/18a1ea29741c90c31783b6dab2234c80ffe13b8f);
 - [Consertos](https://github.com/xalalau/H3LEnhanced/commit/39277bbf41107cbc29d56cd87167e489f54b36ed);
 - [Implementação](https://github.com/xalalau/H3LEnhanced/commit/af116de782c88cff27d914843b70ae8cf23de4f4).
-</p></details>
-
-<!-- ################# -->
-<details>
-<summary>NPCs agora podem ficar imortais com a flag "Godmode"</summary><p>
-<br/><i>Para fazer um monstro imortal nós usávamos nossa entidade monster_generic_god, mas aí fizemos essa flag e ficou melhor.</i>
-
-Arquivos:
-- game/server/entities/NPCs/CTalkMonster.cpp.
-
-Commits:
-- [Alteração](https://github.com/xalalau/H3LEnhanced/commit/0e9b02e9ad79cbbea02174f567dd2815b3262afd) [[+](https://github.com/xalalau/H3LEnhanced/commit/b3547180b37f77fa88f4f7ecbd833889bc4244ac)].
 </p></details>
 
 
