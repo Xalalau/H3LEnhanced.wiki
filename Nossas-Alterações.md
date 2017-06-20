@@ -117,7 +117,7 @@ Commits:
 <!-- ################# -->
 <details>
 <summary>void ExplodeModel( const Vector &vecOrigin, float speed, int model, int count )</summary><p>
-<br/><i>Joga pedaços de concreto, prédios, muito toscamente para todos os lados e depois some com eles.</i>
+<br/><i>Essa função é dita nova mas na verdade foi reaproveitada, estava escondida no jogo. Ela simplesmente joga pedaços bugados de escombros muito toscamente para todos os lados e depois some com eles.</i>
 
 Arquivos:
 - game/server/Weapons.cpp.
