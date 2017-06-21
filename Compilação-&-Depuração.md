@@ -22,7 +22,7 @@ Nós seguimos e recomendamos as instruções do repositório original: [https://
 
 1) Baixe e instale [Visual Studio 2015 Community Edition](https://www.visualstudio.com/downloads/) (ou superior) no modo avançado marcando a opção de C++;
 
-![[VC++](http://i.imgur.com/0ClYwb0.jpg)](http://i.imgur.com/0ClYwb0.jpg)
+[![VC++](http://i.imgur.com/0ClYwb0.jpg)](http://i.imgur.com/0ClYwb0.jpg)
 
 2) Abra o CMake. Vamos deixá-lo parecido com isso (no final do processo):
 
