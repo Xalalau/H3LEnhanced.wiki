@@ -22,15 +22,15 @@ Nós seguimos e recomendamos as instruções do repositório original: [https://
 
 1) Baixe e instale [Visual Studio 2015 Community Edition](https://www.visualstudio.com/downloads/) (ou superior) no modo avançado marcando a opção de C++;
 
-![VC++](http://i.imgur.com/0ClYwb0.jpg)
+![[VC++](http://i.imgur.com/0ClYwb0.jpg)](http://i.imgur.com/0ClYwb0.jpg)
 
 2) Abra o CMake. Vamos deixá-lo parecido com isso (no final do processo):
 
-![CMake windows](http://i.imgur.com/UJjFrwF.png)
+[![CMake windows](http://i.imgur.com/UJjFrwF.png)](http://i.imgur.com/UJjFrwF.png)
 
 - Digite o diretório do mod e indique a pasta do projeto. Aperte "Configure". Vai aparecer uma mensagem. Caso você esteja usando o VS 2015, Selecione "Visual Studio 14 2015" em "specify the generator for this project:", se não, marque a opção adequada para você e aperte Finish;
 
-![Compilers](http://i.imgur.com/zZeIUmV.png)
+[![Compilers](http://i.imgur.com/zZeIUmV.png)](http://i.imgur.com/zZeIUmV.png)
 
 - Nesse ponto vários campos aparecerão vermelhos, mas não se assuste. Insira em "*STEAM_COMMON*" a sua pasta "common" do Steam onde está localizada a instalação do HL1 e aperte "Configure" novamente;
 - Marque "*USE_OPFOR*", "*USE_ANGELSCRIPT*" e "*USE_AS_SQL"* e aperte "Configure" (Obs: para evitar crashs no jogo não ative o USE_AS_SQL); 
@@ -38,7 +38,7 @@ Nós seguimos e recomendamos as instruções do repositório original: [https://
 
 3) Acesse a pasta do projeto e abra o arquivo de extensão ".sln";
 
-![Pasta](http://i.imgur.com/pCbFKbz.png)
+[![Pasta](http://i.imgur.com/pCbFKbz.png)](http://i.imgur.com/pCbFKbz.png)
 
 4) Agora a programação e o domínio da IDE são com você.
 
@@ -121,13 +121,13 @@ O output do segundo comando não pode ser inferior a 3.1.6, como especificado no
 
 Sua janela deve estar parecida com essa: 
 
-![CMake Linux](http://i.imgur.com/vzvVhfL.png)
+[![CMake Linux](http://i.imgur.com/vzvVhfL.png)](http://i.imgur.com/vzvVhfL.png)
 
 Aperte "Generate".
 
 7) Por fim, abra o CodeBlocks para editar os arquivos e depois de um Build no projeto.
 
-![IDE](http://i.imgur.com/CLF9gGA.png)
+[![IDE](http://i.imgur.com/CLF9gGA.png)](http://i.imgur.com/CLF9gGA.png)
 
 As bibliotecas irão direto para a pasta do Hu3-Life.
 
