@@ -78,7 +78,7 @@ Para depurar os erros no código através da interface do Visual Studio 2015, si
 
 ## Compilando no Linux
 
-Nesses passos nós estávamos utilizando o Linux Mint 18.1 64 bits, que é um derivado do Ubuntu. Fomos de terminal.
+Nesses passos nós começamos utilizando o Linux Mint 18.1 x86_64 e depois fomos para o Lubuntu 17.04 x86_64, que são derivados do Ubuntu. Iremos usar terminal, CMake e CodeBlocks.
 
 1) Primeiramente, você poderá baixar o projeto de forma rápida com esse comando:
 ```sh
@@ -92,42 +92,49 @@ $ g++ --version
 ````
 Caso eles estejam antigos, você terá que atualizá-los.
 
-3) Instale os pacotes gcc-multilib e g++-multilib para compatibilidade com 32 bits:
+3) Instale os pacotes gcc-multilib e g++-multilib para compatibilidade com 32 bis pacotes gcc-multilib e g++-multilib para compatibilidade com 32 bitsts:
 ```sh
 $ sudo apt install gcc-multilib g++-multilib
 ````
 
-4) Assim como no Windows, esse projeto também é gerado por CMake. Apesar de poder estar desatualizada, você pode instalar a versão com interface pelo terminal. Rode esses comandos:
+4) Instale o [CodeBlocks](http://www.codeblocks.org/downloads/26):
+```sh
+$ sudo add-apt-repository ppa:damien-moore/codeblocks-stable
+$ sudo apt-get update
+$ sudo apt-get install codeblocks codeblocks-contrib
+````
+
+5) Assim como no Windows, esse projeto também é gerado por CMake. Apesar de poder estar desatualizada, você pode instalar a sua versão com interface pelo terminal. Rode esses comandos:
 ```sh
 $ sudo apt install cmake-qt-gui
 $ cmake-qt-gui --version
 ````
 O output do segundo comando não pode ser inferior a 3.1.6, como especificado no início desta página. Caso isso ocorra, baixe e use a versão atualizada [daqui](https://cmake.org/) (Basta extrair o zip em qualquer pasta. A interface fica em "bin", é o arquivo com "gui" no nome).
 
-5) Agora com o CMake aberto, vamos fazer cada passo seguinte apertando "Configure" ao terminá-los:
+6) Agora, com o CMake aberto, vamos fazer cada passo seguinte apertando "Configure" ao terminá-los:
 - Digite as pastas do mod e do projeto;
-- Marque "*Unix Makefiles*" em "*specify the generator for this project:*";
+- Marque "*CodeBlocks - Unix Makefiles*" em "*specify the generator for this project:*";
 - Nesse ponto várias opções aparecerão vermelhas para você, não se assuste. Insira em "*STEAM_COMMON*" a pasta "*common*" do Steam contendo o HL1;
 - Selecione "*USE_OPFOR*", "*USE_ANGELSCRIPT*" e "*USE_AS_SQL"* (Obs: para evitar crashs no jogo não ative o USE_AS_SQL);
+- Em "*SDL2*" aponte o arquivo "*libSDL2-2.0.so.0*" do H3LEnhanced;
 - Marque "*Advanced*" e escreva "*Release*" em "*CMAKE_BUIL_TYPE*" e "*-m32*" em "*CMAKE_CXX_FLAGS*" e "*CMAKE_C_FLAGS*".
 
 Sua janela deve estar parecida com essa: 
 
-![CMake Linux](http://i.imgur.com/Vtw0cRP.png)
+![CMake Linux](http://i.imgur.com/vzvVhfL.png)
 
 Aperte "Generate".
 
-5) Por fim, use a IDE de sua preferência para editar os arquivos do H3LEnhanced e tenha um terminal aberto na pasta do projeto. O comando "make" vai gerar as bibliotecas.
+7) Por fim, abra o CodeBlocks para editar os arquivos e depois de um Build no projeto.
 
-```sh
-$ cd ~/H3LEnhanced
-$ make
-````
+![IDE](http://i.imgur.com/CLF9gGA.png)
+
+As bibliotecas irão direto para a pasta do Hu3-Life.
 
 ## Depurando no Linux
 
 - Para que a sua compilação gere arquivos em modo depuração de erros, siga os mesmos passos da seção acima mas escrevendo "*Debug*" em "*CMAKE_BUIL_TYPE*";
-- Agora basta rodar o jogo dessa forma: abra o Steam e, assumindo que você usa os diretórios padrões, utilize os seguintes comandos em um terminal do sistema:
+- Agora preferimos rodar o jogo dessa forma: abra o Steam e, assumindo que você usa os diretórios padrões, utilize os seguintes comandos em um terminal do sistema:
 
 ```sh
 $ cd ~/.steam/steam/steamapps/common/Half-Life
@@ -136,4 +143,4 @@ $ ~/.steam/bin32/steam-runtime/run.sh gdb --args ~/.steam/steam/steamapps/common
 (gdb) quit
 ````
 
-- Se ocorrem crashs o adb vai informar o arquivo e a função onde os erros estão presentes. Para manipulações mais elaboradas deste a fim de corrigir erros menos trágicos que travamentos, procure por tutoriais na internet.
+- Se ocorrerem crashs o adb vai informar qual foi o arquivo e a função onde os erros estão presentes. Para manipulações mais elaboradas deste a fim de corrigir erros menos trágicos que travamentos, procure por tutoriais na internet.
