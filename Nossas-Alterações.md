@@ -362,6 +362,18 @@ Commits:
 
 <!-- ################# -->
 <details>
+<summary>func_friction </summary><p>
+<br/><i>Altera o atrito do jogador.</i>
+
+Arquivos:
+- game/server/entities/triggers/CFrictionModifier.cpp;
+
+Commits:
+- [Desativada no modo cooperativo devido a bugs](https://github.com/xalalau/H3LEnhanced/commit/1799194c13de4945241e41d9772f34d3314c1571).
+</p></details>
+
+<!-- ################# -->
+<details>
 <summary>func_healthcharger</summary><p>
 <br/><i>Unidade de Parede do SUS - O governo não cuida de você só na vida real, ele cuida de você no Hu3-Life também! Ao usar essa entidade, o player perde 7 de vida por pulso!</i>
 
@@ -502,6 +514,7 @@ Arquivos:
 - game/server/entities/NPCs/CBarnacle.h.
 
 Commits:
+- [Ignora jogadores com godmod](https://github.com/xalalau/H3LEnhanced/commit/410bdf14ef1bda93d7d31db93cdeac5397b20200);
 - [Sangue alterado de 25 para 1](https://github.com/xalalau/H3LEnhanced/commit/62c52cefa2a2c48d4c345a2818259cf572ecb4b5);
 - [Velocidade de puxada aumentada](https://github.com/xalalau/H3LEnhanced/commit/fb62eecd5141e3fcd433abe0dafe96a591dd30c6).
 </p></details>
@@ -730,6 +743,7 @@ Arquivos:
 - game/server/entities/effects/CGib.cpp.
 
 Commits:
+- [Menos tripas no modo cooperativo](https://github.com/xalalau/H3LEnhanced/commit/01aa69d5ce02e02b04aef56947331e19f7b9eb47);
 - [Alterações](https://github.com/xalalau/H3LEnhanced/commit/7da64efd5156602762e19c40e36aaab72b96e39e).
 </p></details>
 
@@ -829,18 +843,27 @@ Commits:
 <br/><i>Jogar sozinho não é bom o suficiente.</i>
 
 Arquivos:
+- game/server/Server.cpp;
 - game/server/entities/player/CBasePlayer.server.cpp;
 - game/server/entities/player/CBasePlayer.server.game.cpp;
 - game/server/entities/player/CBasePlayer.weapons.cpp;
 - game/server/entities/triggers/CChangeLevel.cpp;
 - game/server/gamerules/CGameRules.cpp;
+- game/server/gamerules/CGameRules.h;
+- game/server/gamerules/CMakeLists.txt;
+- game/server/gamerules/CHalfLifeCoop.cpp;
+- game/server/gamerules/CHalfLifeCoop.h;
 - game/server/gamerules/CHu3LifeCoop.cpp;
 - game/server/gamerules/CHu3LifeCoop.h;
 - game/server/gamerules/CMakeLists.txt;
-- game/shared/entities/player/CBasePlayer.h;
-- game/shared/entities/weapons/CGauss.cpp.
+- game/server/gamerules/GameRules.cpp;
+- game/server/gamerules/GameRules.h;
+- game/shared/entities/player/CBasePlayer.h.
 
 Commits:
+- [Segunda grande atualização](https://github.com/xalalau/H3LEnhanced/commit/bde1b2691d61da3c651d82c8eb84b8638ac60c5b);
+- [func_friction desativada devido a bugs](https://github.com/xalalau/H3LEnhanced/commit/1799194c13de4945241e41d9772f34d3314c1571);
+- [Menos tripas para evitar "Reliable channel overflowed"](https://github.com/xalalau/H3LEnhanced/commit/01aa69d5ce02e02b04aef56947331e19f7b9eb47);
 - [Consertos no gerenciamento de nomes](https://github.com/xalalau/H3LEnhanced/commit/bc22d60048c3aa1152ec8b5504fcfc3a814da34d);
 - [Suporte inicial](https://github.com/xalalau/H3LEnhanced/commit/07e58c635a52e8aca9d2a5695682b3281adef8d2).
 </p></details>
