@@ -16,6 +16,7 @@ Commits:
 </p></details>
 -->
 
+
 # ![lupa](http://i.imgur.com/rzWQeHm.png) Modificações do Hu3-Life
 
 Este documento é uma segunda forma de observar os commits do projeto, isso ajuda muito na sua compreensão.
@@ -574,6 +575,20 @@ Arquivos:
 
 Commits:
 - [Implementação](https://github.com/xalalau/H3LEnhanced/commit/f28aae86e32d3222dd2a8ffb61f8a73c44a87153).
+</p></details>
+
+<!-- ################# -->
+<details>
+<summary>monster_peacock</summary><p>
+<br/><i>Pavões do Acre com sede de sangue. Eles voam.</i>
+
+Arquivos:
+- game/server/entities/NPCs/CMakeLists.txt;
+- game/server/entities/NPCs/CPeacock.cpp;
+- game/server/entities/NPCs/CPeacock.h.
+
+Commits:
+- [Implementação](https://github.com/xalalau/H3LEnhanced/commit/494138b48fe7d89f720b9f035ceaa8bed65a0c81).
 </p></details>
 
 <!-- ################# -->
