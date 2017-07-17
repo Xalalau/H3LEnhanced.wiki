@@ -876,6 +876,7 @@ Arquivos:
 - game/shared/entities/player/CBasePlayer.h.
 
 Commits:
+- [Melhores nomes no modo cooperativo](https://github.com/xalalau/H3LEnhanced/commit/11c24f6aa03057dec3aab538517e62fd47a57a40);
 - [Segunda grande atualização](https://github.com/xalalau/H3LEnhanced/commit/bde1b2691d61da3c651d82c8eb84b8638ac60c5b);
 - [func_friction desativada devido a bugs](https://github.com/xalalau/H3LEnhanced/commit/1799194c13de4945241e41d9772f34d3314c1571);
 - [Menos tripas para evitar "Reliable channel overflowed"](https://github.com/xalalau/H3LEnhanced/commit/01aa69d5ce02e02b04aef56947331e19f7b9eb47);
