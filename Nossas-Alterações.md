@@ -579,6 +579,18 @@ Commits:
 
 <!-- ################# -->
 <details>
+<summary>monster_houndeye</summary><p>
+<br/><i>Bicho Banana Hu3 - Animal da fauna acreana.</i>
+
+Arquivos:
+- game/server/entities/NPCs/CHoundeye.cpp.
+
+Commits:
+- [Solta anéis verdes ao invés de azuis](https://github.com/xalalau/H3LEnhanced/commit/919758c4edaea7c29280277d85311e75514369c2).
+</p></details>
+
+<!-- ################# -->
+<details>
 <summary>monster_peacock</summary><p>
 <br/><i>Pavões do Acre com sede de sangue. Eles voam.</i>
 
@@ -608,18 +620,6 @@ Commits:
 
 <!-- ################# -->
 <details>
-<summary>monster_houndeye</summary><p>
-<br/><i>Bicho Banana Hu3 - Animal da fauna acreana.</i>
-
-Arquivos:
-- game/server/entities/NPCs/CHoundeye.cpp.
-
-Commits:
-- [Solta anéis verdes ao invés de azuis](https://github.com/xalalau/H3LEnhanced/commit/919758c4edaea7c29280277d85311e75514369c2).
-</p></details>
-
-<!-- ################# -->
-<details>
 <summary>monster_pedestre_*</summary><p>
 <br/><i>monster_pedestre_1 ao 3 - Nossos cidadãos do morro.</i>
 
@@ -637,6 +637,20 @@ Commits:
 - [Conserto: flag gag não estava cortando respostas](https://github.com/xalalau/H3LEnhanced/commit/bc7dbfba70b10a2385c31073639b82e2ac338d65);
 - [Conserto nas variáveis](https://github.com/xalalau/H3LEnhanced/commit/c0470d3d4dda45f25e95309a47752e20fc2fdfd9);
 - [Implementação](https://github.com/xalalau/H3LEnhanced/commit/bbdc345e9afd810a2ded1655972eb2d8eba83ab8).
+</p></details>
+
+<!-- ################# -->
+<details>
+<summary>monster_planta</summary><p>
+<br/><i>Planta Carnívora da Receita Federal</i>
+
+Arquivos:
+- game/server/entities/NPCs/CMakeLists.txt;
+- game/server/entities/NPCs/CPlant.cpp;
+- game/server/entities/NPCs/CPlant.h.
+
+Commits:
+- [Implementação](https://github.com/xalalau/H3LEnhanced/commit/9d54d284269e1b67a3bc8853374937761d1b6f2b).
 </p></details>
 
 <!-- ################# -->
