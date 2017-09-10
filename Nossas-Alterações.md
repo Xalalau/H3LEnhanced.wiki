@@ -309,6 +309,22 @@ Commits:
 
 <!-- ################# -->
 <details>
+<summary>weapon_knife</summary><p>
+<br/><i>Latinha da Pichação profissional.</i>
+
+Arquivos:
+- game/client/ui/hud/CHudAmmo.cpp;
+- game/client/ui/hud/CHudAmmo.h;
+- game/server/Decals.cpp;
+- game/shared/entities/weapons/CKnife.cpp;
+- game/shared/entities/weapons/CKnife.h.
+
+Commits:
+- [Implementação](https://github.com/xalalau/H3LEnhanced/commit/7b58bd542e1134c1ff8bf22694b0d49999b1baf3).
+</p></details>
+
+<!-- ################# -->
+<details>
 <summary>weapon_satchel</summary><p>
 <br/><i>Churrasqueira Controle Remoto - Aperta o número 1, liga.</i>
 
