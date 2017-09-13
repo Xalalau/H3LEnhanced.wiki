@@ -5,20 +5,22 @@ Antes de qualquer coisa, note que o H3LEnhanced NÃO É o Hu3-Life intero, ele �
 ## Download
 
 ### [H3LEnhanced-Mod.zip](https://www.dropbox.com/s/jt3zwsw1969qssm/H3LEnhanced-Mod.zip?dl=0)
-- É o [mod oficial do HLEnhanced](https://github.com/SamVanheer/HLEnhanced-Game), onde:
-  - Incluímos o sample.wad;
-  - Incluímos alguns dos nossos arquivos de configuração do Hu3-Life;
-  - Incluímos os mapas hl_c00, hl_c01_a1 e hl_c01_a2 do Sven Coop para testar o coop;
-  - Incluímos alguns sprites;
-  - Alteramos o nome da pasta para "Hu3-Life" (isso facilita na programação); e
-  - Alguns arquivos já estão corretamente renomeados.
-- Quase não atualizamos.
+- É o [mod oficial do HLEnhanced](https://github.com/SamVanheer/HLEnhanced-Game), onde incluímos:
+  - o sample.wad;
+  - nosso decals.wad;
+  - alguns dos nossos arquivos de configuração do Hu3-Life;
+  - os mapas hl_c00, hl_c01_a1 e hl_c01_a2 do Sven Coop para testar o coop;
+  - alguns sprites;
+  - alguns sons de armas;
+  - o pasta renomeada para "Hu3-Life" (isso facilita na programação); e
+  - outros arquivos corretamente renomeados.
+- Quase não atualizamos, não é necessário.
 
 ### [Client.*](https://www.dropbox.com/sh/b2hytbqn7h4p5aa/AACGXXyLMHJlzEryGOjHEPsJa?dl=0) e [hl.*](https://www.dropbox.com/sh/0a8b4cmslcwk9xk/AACBQFQQUtnZl_UHqKMxFpwfa?dl=0)
 - São as bibliotecas do Mod, o código do HL1, onde:
   - Incluímos as nossas alterações, todas [listadas aqui](https://github.com/xalalau/H3LEnhanced/wiki/Nossas-Altera%C3%A7%C3%B5es).
 - Os ".dll" são para Windows e os ".so" para Linux.
-- Estamos sempre os atualizando no Dropbox;
+- Sempre estamos os atualizando no Dropbox;
 
 
 
@@ -26,14 +28,14 @@ Antes de qualquer coisa, note que o H3LEnhanced NÃO É o Hu3-Life intero, ele �
 
 1) Tenha o Half-Life 1 comprado e instalado no Steam;
 2) Descompacte o H3LEnhanced-Mod.zip dentro da pasta ".../steamapps/common/Half-Life";
-3) Coloque o client.dll dentro de ".../Half-Life/Hu3-Life/cl_dlls";
-4) Coloque o hl.dll dentro de ".../Half-Life/Hu3-Life/dlls";
+3) Coloque o client.* dentro de ".../Half-Life/Hu3-Life/cl_dlls";
+4) Coloque o hl.* dentro de ".../Half-Life/Hu3-Life/dlls";
 5) Reinicie o Steam;
 6) O mod estará listado na biblioteca e pronto para uso.
 
 ## Atualizando
 
-Os arquivos client.* e hl.* no link do Dropbox são atualizados sempre que terminarmos de enviar commits, portanto mantenha-se alerta às nossas atividades e renove-os no seu PC quando puder.
+Os arquivos client.* e hl.* no link do Dropbox são atualizados sempre que terminarmos de enviar commits, portanto mantenha-se alerta às nossas atividades e renove-os no seu PC quando puder. Não deixe de mudar o H3LEnhanced-Mod.zip de vez em quando também.
 
 ## Colabore
 
