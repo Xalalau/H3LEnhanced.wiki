@@ -1,6 +1,8 @@
-### H3LEnhanced-Mod
+### Introdução
 
-Antes de qualquer coisa, note que o _H3LEnhanced-mod.zip_ **NÃO É** o Hu3-Life intero! Ele é apenas uma base mínima de testes para o código presente neste repositório; objetiva tornar a produção mais leve e democrática.
+Nessa página você encontra separadamente o _H3LEnhanced-mod.zip_, que é uma base mínima contendo o material necessário para rodar as nossas modificações, e os arquivos de _Client.*_ e _hl.*_, que são as nossas bibliotecas alteradas (normalmente contendo os últimos commits). Esses asteriscos significam "dll" no caso do Windows e "so" no do Linux.
+
+Nosso objetivo aqui é tornar a produção mais leve e democrática.
 
 ## Download
 
@@ -17,9 +19,10 @@ Antes de qualquer coisa, note que o _H3LEnhanced-mod.zip_ **NÃO É** o Hu3-Life
 - Quase não atualizamos, não é necessário.
 
 ### [Client.*](https://www.dropbox.com/sh/b2hytbqn7h4p5aa/AACGXXyLMHJlzEryGOjHEPsJa?dl=0) e [hl.*](https://www.dropbox.com/sh/0a8b4cmslcwk9xk/AACBQFQQUtnZl_UHqKMxFpwfa?dl=0)
-- São as bibliotecas do Mod, o código do HL1, onde:
-  - Incluímos as nossas alterações, todas [listadas aqui](https://github.com/xalalau/H3LEnhanced/wiki/Nossas-Altera%C3%A7%C3%B5es).
-- Os ".dll" são para Windows e os ".so" para Linux.
+- São as bibliotecas do HLEnhanced, onde:
+  - incluímos as nossas alterações, todas [listadas aqui](https://github.com/xalalau/H3LEnhanced/wiki/Nossas-
+Altera%C3%A7%C3%B5es).
+  - não estamos usando as últimas alterações oficiais devido a instabilidades.
 - Sempre estamos os atualizando no Dropbox;
 
 
