@@ -1,6 +1,6 @@
 ### H3LEnhanced-Mod
 
-Antes de qualquer coisa, note que o H3LEnhanced NÃO É o Hu3-Life intero, ele é apenas o seu núcleo! O objetivo desse submod é fazer testes no código fonte de forma mais leve e democrática.
+Antes de qualquer coisa, note que o _H3LEnhanced-mod.zip_ **NÃO É** o Hu3-Life intero! Ele é apenas uma base mínima de testes para o código presente neste repositório; objetiva tornar a produção mais leve e democrática.
 
 ## Download
 
