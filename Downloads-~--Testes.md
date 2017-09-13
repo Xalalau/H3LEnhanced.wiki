@@ -20,9 +20,8 @@ Nosso objetivo aqui é tornar a produção mais leve e democrática.
 
 ### [Client.*](https://www.dropbox.com/sh/b2hytbqn7h4p5aa/AACGXXyLMHJlzEryGOjHEPsJa?dl=0) e [hl.*](https://www.dropbox.com/sh/0a8b4cmslcwk9xk/AACBQFQQUtnZl_UHqKMxFpwfa?dl=0)
 - São as bibliotecas do HLEnhanced, onde:
-  - incluímos as nossas alterações, todas [listadas aqui](https://github.com/xalalau/H3LEnhanced/wiki/Nossas-
-Altera%C3%A7%C3%B5es).
-  - não estamos usando as últimas alterações oficiais devido a instabilidades.
+  - incluímos as nossas alterações, todas [listadas aqui](https://github.com/xalalau/H3LEnhanced/wiki/Nossas-Altera%C3%A7%C3%B5es);
+  - não usamos as últimas novidades oficiais devido a instabilidades.
 - Sempre estamos os atualizando no Dropbox;
 
 
