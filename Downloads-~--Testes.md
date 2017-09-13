@@ -22,7 +22,7 @@ Nosso objetivo aqui é tornar a produção mais leve e democrática.
 - São as bibliotecas do HLEnhanced, onde:
   - incluímos as nossas alterações, todas [listadas aqui](https://github.com/xalalau/H3LEnhanced/wiki/Nossas-Altera%C3%A7%C3%B5es);
   - não usamos as últimas novidades oficiais devido a instabilidades.
-- Sempre estamos os atualizando no Dropbox;
+- Sempre estamos os atualizando no Dropbox.
 
 
 
