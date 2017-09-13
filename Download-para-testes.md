@@ -35,8 +35,8 @@ Antes de qualquer coisa, note que o H3LEnhanced NÃO É o Hu3-Life intero, ele �
 
 ## Atualizando
 
-Os arquivos client.* e hl.* no link do Dropbox são atualizados sempre que terminarmos de enviar commits, portanto mantenha-se alerta às nossas atividades e renove-os no seu PC quando puder. Não deixe de mudar o H3LEnhanced-Mod.zip de vez em quando também.
+Os arquivos client.* e hl.* costumam ser atualizados quando terminarmos de enviar uma série de commits que consideramos mais estáveis, portanto mantenha-se alerta às nossas atividades e renove-os no seu PC quando puder. Não deixe de mudar o H3LEnhanced-Mod.zip de vez em quando também.
 
 ## Colabore
 
-Uma das razões de estarmos disponibilizando todo esse material é para que as pessoas possam testar as modificações e nos ajudar a melhorá-las. Sinta-se à vontade para clonar o repositório, fazer edições, compilar, nos enviar mudanças... E lembre-se de que a festa de verdade ainda não é aqui!
+Uma das razões de estarmos disponibilizando todo esse material é para que as pessoas possam testar as nossas modificações e nos ajudar a melhorá-las. Sinta-se à vontade para clonar o repositório, fazer edições, compilar, nos enviar mudanças... E lembre-se de que a festa de verdade ainda não é aqui!
