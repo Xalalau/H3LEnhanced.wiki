@@ -320,6 +320,7 @@ Arquivos:
 - game/shared/entities/weapons/CKnife.h.
 
 Commits:
+- [Melhorias](https://github.com/xalalau/H3LEnhanced/commit/511bdde32a7882970c03ccc66c2d9468ba6e0858);
 - [Finalização](https://github.com/xalalau/H3LEnhanced/commit/ba70c487789aacbda12a8ecc4023788803768345);
 - [Implementação](https://github.com/xalalau/H3LEnhanced/commit/7b58bd542e1134c1ff8bf22694b0d49999b1baf3).
 </p></details>
