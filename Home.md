@@ -28,8 +28,6 @@ Sintam-se à vontade para destruir e obliterar!
 
 Contudo, caso vocês achem bugs do HL1 ou HLEnhanced, [os reportem aqui](https://github.com/SamVanheer/HLEnhanced/issues), por favor. No repositório original os consertos de vocês serão redistribuídos por todos os forks, inclusive o nosso!
 
-É isso aí...
-
-Façam bom uso!
+É isso aí... Conheçam mais sobre o mod no [Facebook](https://www.facebook.com/hu3lifeoficial/), [Moddb](http://www.moddb.com/mods/hu3-life) e [Steam](https://steamcommunity.com/groups/Hu3-Life).
 
 E agradecemos muito aos que decidirem colaborar! (= nome nos créditos)
