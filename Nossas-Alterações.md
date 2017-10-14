@@ -328,6 +328,18 @@ Commits:
 
 <!-- ################# -->
 <details>
+<summary>weapon_pipewrench</summary><p>
+<br/><i>Vassoura nos lembra Feminismo e Exército Brasileiro.</i>
+
+Arquivos:
+- game/shared/entities/weapons/CPipewrench.cpp;
+
+Commits:
+- [Modificações](https://github.com/xalalau/H3LEnhanced/commit/4f1f8df10c08baa98f97a0e442575991258aa6e7).
+</p></details>
+
+<!-- ################# -->
+<details>
 <summary>weapon_satchel</summary><p>
 <br/><i>Churrasqueira Controle Remoto - Aperta o número 1, liga.</i>
 
