@@ -329,7 +329,7 @@ Commits:
 <!-- ################# -->
 <details>
 <summary>weapon_pipewrench</summary><p>
-<br/><i>Vassoura nos lembra Feminismo e Exército Brasileiro.</i>
+<br/><i>Vassouras nos lembram Feminismo e Exército Brasileiro.</i>
 
 Arquivos:
 - game/shared/entities/weapons/CPipewrench.cpp;
