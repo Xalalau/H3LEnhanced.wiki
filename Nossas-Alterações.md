@@ -895,6 +895,7 @@ Arquivos:
 - game/client/ui/hud/CHudSayText.cpp.
 
 Commits:
+- [Movido para local mais adequado](https://github.com/xalalau/H3LEnhanced/commit/037687382c8921121a248b9565a22c17ccd4e38d);
 - [Suporte para impressões coloridas](https://github.com/xalalau/H3LEnhanced/commit/ff77ff3262b151f2d0fbc602b7ff9f653636b050);
 - [Limite de mensagens aumentado de 5 para 8](https://github.com/xalalau/H3LEnhanced/commit/47b00cad43fb36747461e06f7697ae64b7961d73);
 - [Reposicionado na tela](https://github.com/xalalau/H3LEnhanced/commit/eff978f86738c6acbb9dd865d70d418311034e98);
