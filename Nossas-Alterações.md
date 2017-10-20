@@ -870,24 +870,39 @@ Suporte para impressão com mais cores:
 2 modos estão disponíveis:
 
 -- Mensagens de função:
+
 ---- Aparecem apenas para o jogador atual e não mostram o nome deste;
+
 ---- São geradas por funções dentro do código do jogo.
+
 -- Mensagens de chat:
+
 ---- Aparecem para todos os jogadores e exibem o nome do jogador que escreveu a mensagem;
+
 ---- Podem se comportar como mensagens de função (isso é útil para uso em certos comandos do Hu3);
+
 ---- São geradas pela escrita dos jogadores no chat do jogo.
 
 A cor eh controlada pela adição de caracteres especiais no final das mensagens:
+
 -- |b
+
 ---- Deixa a mensagem azul (Blue)
+
 -- |r
+
 ---- Deixa a mensagem vermelha (Red)
+
 -- |g
+
 ---- Deixa a mensagem verde (Green)
+
 -- |y
+
 ---- Deixa a mensagem cinza (graY) (foda-se)
 
 ** Se esses caracteres forem omitidos, a cor fica amarela;
+
 ** Se a letra apos o "|" estiver maiúscula, a mensagem de chat sai no modo função.</i>
 
 Arquivos:
