@@ -863,7 +863,32 @@ Commits:
 <!-- ################# -->
 <details>
 <summary>Chat dos jogadores</summary><p>
-<br/><i>O local certo para praticar spam.</i>
+<br/><i>O local certo para praticar spam!
+
+Suporte para impressão com mais cores:
+
+2 modos estão disponíveis:
+
+-- Mensagens de função:
+---- Aparecem apenas para o jogador atual e não mostram o nome deste;
+---- São geradas por funções dentro do código do jogo.
+-- Mensagens de chat:
+---- Aparecem para todos os jogadores e exibem o nome do jogador que escreveu a mensagem;
+---- Podem se comportar como mensagens de função (isso é útil para uso em certos comandos do Hu3);
+---- São geradas pela escrita dos jogadores no chat do jogo.
+
+A cor eh controlada pela adição de caracteres especiais no final das mensagens:
+-- |b
+---- Deixa a mensagem azul (Blue)
+-- |r
+---- Deixa a mensagem vermelha (Red)
+-- |g
+---- Deixa a mensagem verde (Green)
+-- |y
+---- Deixa a mensagem cinza (graY) (foda-se)
+
+** Se esses caracteres forem omitidos, a cor fica amarela;
+** Se a letra apos o "|" estiver maiúscula, a mensagem de chat sai no modo função.</i>
 
 Arquivos:
 - game/server/client.cpp;
@@ -871,6 +896,7 @@ Arquivos:
 - game/client/ui/hud/CHudSayText.cpp.
 
 Commits:
+- [Suporte para impressões coloridas](https://github.com/xalalau/H3LEnhanced/commit/ff77ff3262b151f2d0fbc602b7ff9f653636b050);
 - [Limite de mensagens aumentado de 5 para 8](https://github.com/xalalau/H3LEnhanced/commit/47b00cad43fb36747461e06f7697ae64b7961d73);
 - [Reposicionado na tela](https://github.com/xalalau/H3LEnhanced/commit/eff978f86738c6acbb9dd865d70d418311034e98);
 - [Removido limite de tempo contra spam](https://github.com/xalalau/H3LEnhanced/commit/eee94f3c3d8b790c40b75e62a339d0bf14f868e4).
