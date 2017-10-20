@@ -18,13 +18,13 @@ Commits:
 
 
 # ![lupa](http://i.imgur.com/rzWQeHm.png) Modificações do Hu3-Life
-
+<div style="padding-left:10px">
 Este documento é uma segunda forma de observar os commits do projeto, isso ajuda muito na sua compreensão.
 
 No geral, estamos agrupando alfabeticamente as modificações sob títulos como "NPCs", "Comandos", "Armas", etc., todos precedidos do caractere "▶", onde as seguintes informações podem ser vistas mediante clique com o mouse: uma breve descrição, uma lista com os arquivos alterados, outra com os commits em ordem do mais novo para o mais antigo e mais quaisquer série de dados que consideremos relevantes. 
 
 Fique à vontade para ler e explorar essa hu3ragem!
-
+</div>
 
 <!-- ############################################################ -->
 <!-- ############################################################ -->
@@ -82,21 +82,11 @@ Commits:
 - [Alteração](https://github.com/xalalau/H3LEnhanced/commit/15049376b54b030f70b9c881fa5a95757559e0ac).
 </p></details>
 
-<!-- ################# -->
-<details>
-<summary>NPCs agora podem ficar imortais com a flag "Godmode"</summary><p>
-<br/><i>Para fazer um monstro imortal nós usávamos nossa entidade monster_generic_god, mas aí fizemos essa flag e ficou melhor.</i>
-
-Arquivos:
-- game/server/entities/NPCs/CTalkMonster.cpp.
-
-Commits:
-- [Alteração](https://github.com/xalalau/H3LEnhanced/commit/0e9b02e9ad79cbbea02174f567dd2815b3262afd) [[+](https://github.com/xalalau/H3LEnhanced/commit/b3547180b37f77fa88f4f7ecbd833889bc4244ac)].
-</p></details>
-
-
 <!-- ############################################################ -->
-### Novas funções
+### Funções 
+
+<!-- ############################---------------------------- -->
+#### Shared
 
 <!-- ################# -->
 <details>
@@ -115,6 +105,9 @@ Commits:
 - [Implementação](https://github.com/xalalau/H3LEnhanced/commit/b273f370057942a20ccedcf9cceb84de023bdd2e#diff-19c33420229bf2060966b0b17ab84ce2R421).
 </p></details>
 
+<!-- ############################---------------------------- -->
+#### Server
+
 <!-- ################# -->
 <details>
 <summary>void ExplodeModel( const Vector &vecOrigin, float speed, int model, int count )</summary><p>
@@ -126,6 +119,9 @@ Arquivos:
 Commits:
 - [Alteração](https://github.com/xalalau/H3LEnhanced/commit/56b53a5022566d679f7cbbb5c98c6ca73d81a3f1).
 </p></details>
+
+<!-- ############################---------------------------- -->
+#### Client
 
 <!-- ################# -->
 <details>
@@ -141,7 +137,6 @@ Commits:
 - [Consertos](https://github.com/xalalau/H3LEnhanced/commit/39277bbf41107cbc29d56cd87167e489f54b36ed);
 - [Implementação](https://github.com/xalalau/H3LEnhanced/commit/af116de782c88cff27d914843b70ae8cf23de4f4).
 </p></details>
-
 
 <!-- ############################################################ -->
 <!-- ############################################################ -->
@@ -230,12 +225,21 @@ Commits:
 - [Implementação](https://github.com/xalalau/H3LEnhanced/commit/d5bd20d91ead384f98ae7240de2033bed5dde587).
 </p></details>
 
+<!-- ################# -->
+<details>
+<summary>sv_maxspeed</summary><p>
+<br/><i>É um comando do próprio jogo mas que foi modificado para quando estiver valendo 0 também evitar que os jogadores pulem. Precisamos disso para evitar problemas no primeiro mapa do trem (c0a0).</i>
+
+Arquivos:
+- game/client/input/input.cpp.
+
+Commits:
+- [Alterações](https://github.com/xalalau/H3LEnhanced/commit/5f3876eded8f20b791a6cec2dd86538b52f5a7a7).
+</p></details>
 
 <!-- ############################################################ -->
 <!-- ############################################################ -->
-
 ## Entidades
-
 
 <!-- ############################################################ -->
 ### Armas
@@ -776,6 +780,33 @@ Commits:
 - [Modificações](https://github.com/xalalau/H3LEnhanced/commit/7f4d8f89d7a3e12da554a9abd5e9aa9220e26d10).
 </p></details>
 
+<!-- ############################---------------------------- -->
+#### Melhorias gerais nos monstros
+
+<!-- ################# -->
+<details>
+<summary>Aliens espirram sangue amarelo</summary><p>
+<br/><i>Nós sempre gostamos dos filetes de sangue que saíam do Nihilanth quando o acertávamos, então estendemos isso para todos os inimigos.</i>
+
+Arquivos:
+- game/server/Weapons.cpp;
+
+Commits:
+- [Alteração](https://github.com/xalalau/H3LEnhanced/commit/61e4677e86452e9739e3f7c454dc126b82862e8b).
+</p></details>
+
+<!-- ################# -->
+<details>
+<summary>NPCs agora podem ficar imortais com a flag "Godmode"</summary><p>
+<br/><i>Para fazer um monstro imortal nós usávamos nossa entidade monster_generic_god, mas aí fizemos essa flag e ficou melhor.</i>
+
+Arquivos:
+- game/server/entities/NPCs/CTalkMonster.cpp.
+
+Commits:
+- [Alteração](https://github.com/xalalau/H3LEnhanced/commit/0e9b02e9ad79cbbea02174f567dd2815b3262afd) [[+](https://github.com/xalalau/H3LEnhanced/commit/b3547180b37f77fa88f4f7ecbd833889bc4244ac)].
+</p></details>
+
 <!-- ############################################################ -->
 <!-- ############################################################ -->
 ## Física
@@ -821,18 +852,6 @@ Commits:
 
 <!-- ################# -->
 <details>
-<summary>"sv_maxspeed 0" agora também impede o jogador de pular</summary><p>
-<br/><i>Isso foi necessário porque o comando "sv_maxspeed 0" é prático para travar a posição do jogador no mapa mas causava problemas com trens por ainda permitir o pulo.</i>
-
-Arquivos:
-- game/client/input/input.cpp.
-
-Commits:
-- [Alterações](https://github.com/xalalau/H3LEnhanced/commit/5f3876eded8f20b791a6cec2dd86538b52f5a7a7).
-</p></details>
-
-<!-- ################# -->
-<details>
 <summary>Wall jumping</summary><p>
 <br/><i>Ao pular contra paredes e começar a escorregar por elas, o player pode, antes de tocar no chão, apertar os botões movimentação para direções diferentes e tornar a pular. Isso possibilita escalar becos e pontos altos do mapa.</i>
 
@@ -843,22 +862,9 @@ Commits:
 - [Implementação](https://github.com/xalalau/H3LEnhanced/commit/75e087e3d290b917a54ee1415f0db318bd9ed3a8)
 </p></details>
 
-
 <!-- ############################################################ -->
 <!-- ############################################################ -->
-## Miscelânea
-
-<!-- ################# -->
-<details>
-<summary>Aliens espirram sangue amarelo</summary><p>
-<br/><i>Nós sempre gostamos dos filetes de sangue que saíam do Nihilanth quando o acertávamos, então estendemos isso para todos os inimigos.</i>
-
-Arquivos:
-- game/server/Weapons.cpp;
-
-Commits:
-- [Alteração](https://github.com/xalalau/H3LEnhanced/commit/61e4677e86452e9739e3f7c454dc126b82862e8b).
-</p></details>
+## Interface
 
 <!-- ################# -->
 <details>
@@ -925,8 +931,24 @@ Commits:
 
 <!-- ################# -->
 <details>
+<summary>Traduções para Português brasileiro</summary><p>
+<br/><i>Infelizmente muitas frases importantes estão escritas em Inglês no meio do código fonte... Nós não vamos conseguir traduzir todas ela, mas com certeza estamos avacalhando aqui também!</i>
+
+Arquivos:
+- game/server/CServerGameInterface.cpp.
+
+Commits:
+- [Nova mensagem idiota quando o jogador desconecta](https://github.com/xalalau/H3LEnhanced/commit/99dce89b4b549ed2f33cf3568203153a819bea3c) [[+](https://github.com/xalalau/H3LEnhanced/commit/632e48cafa4e857a8dadf0a05e1baf855c7cf0b9)].
+</p></details>
+
+<!-- ############################################################ -->
+<!-- ############################################################ -->
+## Sistemas
+
+<!-- ################# -->
+<details>
 <summary>Modo Cooperativo</summary><p>
-<br/><i>Jogar sozinho não é bom o suficiente.</i>
+<br/><i>Jogar sozinho não é bom o suficiente e depender do Sven Coop é dor de cabeça, então fomos em frente e programamos o nosso modo cooperativo.</i>
 
 Arquivos:
 - game/server/Server.cpp;
@@ -955,16 +977,5 @@ Commits:
 - [Suporte inicial](https://github.com/xalalau/H3LEnhanced/commit/07e58c635a52e8aca9d2a5695682b3281adef8d2).
 </p></details>
 
-<!-- ################# -->
-<details>
-<summary>Traduções para Português brasileiro</summary><p>
-<br/><i>Infelizmente muitas frases importantes estão escritas em Inglês no meio do código fonte... Nós não vamos conseguir traduzir todas ela, mas com certeza estamos avacalhando aqui também!</i>
-
-Arquivos:
-- game/server/CServerGameInterface.cpp.
-
-Commits:
-- [Nova mensagem idiota quando o jogador desconecta](https://github.com/xalalau/H3LEnhanced/commit/99dce89b4b549ed2f33cf3568203153a819bea3c) [[+](https://github.com/xalalau/H3LEnhanced/commit/632e48cafa4e857a8dadf0a05e1baf855c7cf0b9)].
-</p></details>
 <br/>
 <br/>
