@@ -882,8 +882,8 @@ Suporte para impressão com mais cores:
 -- Mensagens de chat:
 ---- Aparecem para todos os jogadores e exibem o nome do jogador que escreveu a mensagem;
 ---- Podem se comportar como mensagens de função (isso é útil para uso em certos comandos do Hu3);
----- São geradas pela escrita dos jogadores no chat do jogo.
-A cor eh controlada pela adição de caracteres especiais no final das mensagens:
+---- São geradas pela escrita dos jogadores no chat do jogo ou pelo uso do comando "say" no console.
+A cor é controlada pela adição de caracteres especiais no final das mensagens:
 -- |b
 ---- Deixa a mensagem azul (Blue)
 -- |r
