@@ -130,7 +130,7 @@ Commits:
 <!-- ################# -->
 <details>
 <summary>void hu3_mensagem( char string[], int opcao)</summary><p>
-<br/><i>Facilita a impressão de mensagens de console, de chat ou no meio da tela.</i>
+<br/><i>Facilita a impressão de mensagens de console pelo clientside, de chat ou no meio da tela.</i>
 
 Arquivos:
 - game/client/ui/hud/CHudTextMessage.cpp;
