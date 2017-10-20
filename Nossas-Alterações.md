@@ -883,7 +883,9 @@ Suporte para impressão com mais cores:
 ---- Aparecem para todos os jogadores e exibem o nome do jogador que escreveu a mensagem;
 ---- Podem se comportar como mensagens de função (isso é útil para uso em certos comandos do Hu3);
 ---- São geradas pela escrita dos jogadores no chat do jogo ou pelo uso do comando "say" no console.
+
 A cor é controlada pela adição de caracteres especiais no final das mensagens:
+
 -- |b
 ---- Deixa a mensagem azul (Blue)
 -- |r
@@ -892,6 +894,7 @@ A cor é controlada pela adição de caracteres especiais no final das mensagens
 ---- Deixa a mensagem verde (Green)
 -- |y
 ---- Deixa a mensagem cinza (graY) (foda-se)
+
 ** Se esses caracteres forem omitidos, a cor fica amarela;
 ** Se a letra apos o "|" estiver maiúscula, a mensagem de chat sai no modo função.</pre></i>
 
