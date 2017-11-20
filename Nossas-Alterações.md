@@ -277,7 +277,7 @@ Commits:
 <!-- ################# -->
 <details>
 <summary>weapon_eagle</summary><p>
-<br/><i>Uma arma extremamente interessante no jogo! Ela funciona muito bem (como a gente quer...)!</i>
+<br/><i>A "Touros", uma arma extremamente interessante no jogo! Ela funciona muito bem (como a gente quer...)!</i>
 
 Arquivos:
 - game/server/entities/weapons/CFlyingTouros.cpp;
