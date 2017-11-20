@@ -276,6 +276,22 @@ Commits:
 
 <!-- ################# -->
 <details>
+<summary>weapon_eagle</summary><p>
+<br/><i>Uma arma extremamente interessante no jogo! Ela funciona muito bem (como a gente quer...)!</i>
+
+Arquivos:
+- game/server/entities/weapons/CFlyingTouros.cpp;
+- game/server/entities/weapons/CFlyingTouros.h;
+- game/server/entities/weapons/CMakeLists.txt;
+- game/shared/entities/weapons/CDesertEagle.cpp;
+- game/shared/entities/weapons/CDesertEagle.h.
+
+Commits:
+- [Implementação](https://github.com/xalalau/H3LEnhanced/commit/2dc7ef2bc8bd840150b93db0367c16fb8992994d).
+</p></details>
+
+<!-- ################# -->
+<details>
 <summary>weapon_gauss</summary><p>
 <br/><i>Cajado Maçom Supremo - Uma relíquia mágica da maçonaria com grande poder de destruição.</i>
 
