@@ -289,6 +289,9 @@ Arquivos:
 - game/shared/entities/weapons/CDesertEagle.cpp;
 - game/shared/entities/weapons/CDesertEagle.h.
 
+Comando:
+hu3_touros_gambiarra_qualidade = repassa a qualidade da arma (de 1 a 9) do server para o cliente. Não produz efeitos se usado manualmente.
+
 Commits:
 - [Grandes melhorias](https://github.com/xalalau/H3LEnhanced/commit/81ff2fd82f4e910f3e4631f7155efc8b4058c755);
 - [Implementação inicial](https://github.com/xalalau/H3LEnhanced/commit/2dc7ef2bc8bd840150b93db0367c16fb8992994d).
