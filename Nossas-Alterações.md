@@ -277,9 +277,12 @@ Commits:
 <!-- ################# -->
 <details>
 <summary>weapon_eagle</summary><p>
-<br/><i>A "Touros", uma arma extremamente interessante no jogo! Ela funciona muito bem (como a gente quer...)!</i>
+<br/><i>A "Touros", uma arma extremamente interessante! Ela funciona muito bem (como a gente quer...)!</i>
 
 Arquivos:
+- game/server/entities/weapons/CFlyingTourosSecondary.cpp;
+- game/server/entities/weapons/CFlyingTourosSecondary.h;
+- game/server/entities/weapons/CWeaponBox.cpp;
 - game/server/entities/weapons/CFlyingTouros.cpp;
 - game/server/entities/weapons/CFlyingTouros.h;
 - game/server/entities/weapons/CMakeLists.txt;
@@ -287,7 +290,8 @@ Arquivos:
 - game/shared/entities/weapons/CDesertEagle.h.
 
 Commits:
-- [Implementação](https://github.com/xalalau/H3LEnhanced/commit/2dc7ef2bc8bd840150b93db0367c16fb8992994d).
+- [Grandes melhorias](https://github.com/xalalau/H3LEnhanced/commit/81ff2fd82f4e910f3e4631f7155efc8b4058c755);
+- [Implementação inicial](https://github.com/xalalau/H3LEnhanced/commit/2dc7ef2bc8bd840150b93db0367c16fb8992994d).
 </p></details>
 
 <!-- ################# -->
