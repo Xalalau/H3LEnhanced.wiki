@@ -290,12 +290,9 @@ Arquivos:
 - game/shared/entities/weapons/CDesertEagle.h.
 
 Comandos (auxiliares, sem efeitos se usados manualmente):
-
-hu3_touros_qualidade_inicial =  Sincronida da qualidade inicial;
-
-hu3_touros_municao_inicial = Sincronida da municao primaria inicial;
-
-hu3_touros_municao_sync = Sincronida da municao primaria continuamente.
+- hu3_touros_qualidade_inicial =  Sincronida da qualidade inicial;
+- hu3_touros_municao_inicial = Sincronida da municao primaria inicial;
+- hu3_touros_municao_sync = Sincronida da municao primaria continuamente.
 
 Commits:
 - [Finalizando](https://github.com/xalalau/H3LEnhanced/commit/5c77dae116cefa88c343f3f5a971fb82e5216369);
