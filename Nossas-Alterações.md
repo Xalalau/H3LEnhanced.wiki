@@ -936,7 +936,8 @@ A cor é controlada pela adição de caracteres especiais no final das mensagens
 ---- Deixa a mensagem cinza (graY) (foda-se)
 
 ** Se esses caracteres forem omitidos, a cor fica amarela;
-** Se a letra apos o "|" estiver maiúscula, a mensagem de chat sai no modo função.</pre></i>
+** Se a letra após o "|" estiver maiúscula, a mensagem de chat sai no modo função.</pre></i>
+** Não é possível usar a cor amarela nas mensagens de função.
 
 Arquivos:
 - game/server/client.cpp;
