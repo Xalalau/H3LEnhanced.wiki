@@ -67,6 +67,7 @@ Arquivos:
 - game/server/entities/CBaseEntity.server.cpp.
 
 Commits:
+- [Limpezas e consertos devido merges](https://github.com/xalalau/H3LEnhanced/commit/ae5c9a2a0949ad6621155c4f6ebe37ff976af27f#diff-0e3949ab507bd9b8b0f67fe5df0e2c10);
 - [Alteração](https://github.com/xalalau/H3LEnhanced/commit/4e826eeabea7c3104af6a3a648ebbe5c5a826a63).
 </p></details>
 
@@ -133,6 +134,7 @@ Arquivos:
 - game/client/ui/hud/CHudTextMessage.h;
 
 Commits:
+- [Limpezas e consertos devido merges](https://github.com/xalalau/H3LEnhanced/commit/ae5c9a2a0949ad6621155c4f6ebe37ff976af27f#diff-0e3949ab507bd9b8b0f67fe5df0e2c10);
 - [Reorganização](https://github.com/xalalau/H3LEnhanced/commit/18a1ea29741c90c31783b6dab2234c80ffe13b8f);
 - [Consertos](https://github.com/xalalau/H3LEnhanced/commit/39277bbf41107cbc29d56cd87167e489f54b36ed);
 - [Implementação](https://github.com/xalalau/H3LEnhanced/commit/af116de782c88cff27d914843b70ae8cf23de4f4).
@@ -196,6 +198,7 @@ Como usar:
 - cam_hu3_alternar = incrementa o valor do comando cam_hu3. Ao passar de 3, volta para 0.
 
 Commits:
+- [Limpezas e consertos devido merges](https://github.com/xalalau/H3LEnhanced/commit/ae5c9a2a0949ad6621155c4f6ebe37ff976af27f#diff-0e3949ab507bd9b8b0f67fe5df0e2c10);
 - [Mira refeita na forma antiga](https://github.com/xalalau/H3LEnhanced/commit/e5d77b8cd07ded1934588c909372b4795a1e240e);
 - [Nova mensagem de reload](https://github.com/xalalau/H3LEnhanced/commit/4b2308f19047966cd8ea74c1d6ed4e5af113f4f0);
 - [Aviso de arma recarregando durante a terceira pessoa](https://github.com/xalalau/H3LEnhanced/commit/1ec0909a3d2797bfefcc4569733a0c5d4204f905);
@@ -268,6 +271,7 @@ Arquivos:
 - game/server/entities/weapons/CFlyingCrowbar.h.
 
 Commits:
+- [Limpezas e consertos devido merges](https://github.com/xalalau/H3LEnhanced/commit/ae5c9a2a0949ad6621155c4f6ebe37ff976af27f#diff-0e3949ab507bd9b8b0f67fe5df0e2c10);
 - [Arquivos do tiro secundário movidos](https://github.com/xalalau/H3LEnhanced/commit/726f832a5907cffeaba6296e60247633597f5615);
 - [Arquivos do tiro secundário adicionados no CMake](https://github.com/xalalau/H3LEnhanced/commit/5731cbb3ce7b46022d49877f55869913f4dd35f0);
 - [Restante do código do tiro secundário (estava faltando)](https://github.com/xalalau/H3LEnhanced/commit/4ed36b3186f99ae7cedfda7e7568d55b2bbcc6d4);
@@ -295,6 +299,7 @@ Comandos (auxiliares, sem efeitos se usados manualmente):
 - hu3_touros_municao_sync = Sincronida da municao primaria continuamente.
 
 Commits:
+- [Limpezas e consertos devido merges](https://github.com/xalalau/H3LEnhanced/commit/ae5c9a2a0949ad6621155c4f6ebe37ff976af27f#diff-0e3949ab507bd9b8b0f67fe5df0e2c10);
 - [Finalizando](https://github.com/xalalau/H3LEnhanced/commit/5c77dae116cefa88c343f3f5a971fb82e5216369);
 - [Grandes melhorias](https://github.com/xalalau/H3LEnhanced/commit/81ff2fd82f4e910f3e4631f7155efc8b4058c755);
 - [Implementação inicial](https://github.com/xalalau/H3LEnhanced/commit/2dc7ef2bc8bd840150b93db0367c16fb8992994d).
@@ -544,6 +549,7 @@ Arquivos:
 - game/server/entities/triggers/CTriggerWeaponCondition.h.
 
 Commits:
+- [Limpezas e consertos devido merges](https://github.com/xalalau/H3LEnhanced/commit/ae5c9a2a0949ad6621155c4f6ebe37ff976af27f#diff-0e3949ab507bd9b8b0f67fe5df0e2c10);
 - [Boas melhorias na forma do código](https://github.com/xalalau/H3LEnhanced/commit/b273f370057942a20ccedcf9cceb84de023bdd2e);
 - [Adicionada uma terceira verificação](https://github.com/xalalau/H3LEnhanced/commit/bfb0ef3c794c75eeaa32b004773d574924d87e32);
 - [Implementação](https://github.com/xalalau/H3LEnhanced/commit/14f2afe89ddd71836db3b5f7eb5e01b86884fb27) [[+](https://github.com/xalalau/H3LEnhanced/commit/2f3f3256fd56e4a7c7edfae89a28380d5f381cf2)].
@@ -621,6 +627,7 @@ Arquivos:
 - game/server/entities/NPCs/CMakeLists.txt.
 
 Commits:
+- [Limpezas e consertos devido merges](https://github.com/xalalau/H3LEnhanced/commit/ae5c9a2a0949ad6621155c4f6ebe37ff976af27f#diff-0e3949ab507bd9b8b0f67fe5df0e2c10);
 - [Readicionada aleatoriedade no spawn](https://github.com/xalalau/H3LEnhanced/commit/df4c247d61419d4f5ae34dc4eb376f3ce4ee5939);
 - [Conserto na função de spawn (agora sempre funciona)](https://github.com/xalalau/H3LEnhanced/commit/4222d8b1378d24b098598632cd3f8e2eaa9ff958);
 - [Implementação](https://github.com/xalalau/H3LEnhanced/commit/4b49ee2881e7b7d63f664ed0c91904bd1699ddbf) [[+](https://github.com/xalalau/H3LEnhanced/commit/1383f0e57bea6bf9f7b36925e7940e7e4dcbf563)] [[+](https://github.com/xalalau/H3LEnhanced/commit/a8e766a73fc10d89ca5245a09b094cded6b297fb)].
@@ -661,6 +668,7 @@ Arquivos:
 - game/server/entities/NPCs/CPeacock.h.
 
 Commits:
+- [Limpezas e consertos devido merges](https://github.com/xalalau/H3LEnhanced/commit/ae5c9a2a0949ad6621155c4f6ebe37ff976af27f#diff-0e3949ab507bd9b8b0f67fe5df0e2c10) [+](https://github.com/xalalau/H3LEnhanced/commit/225737aa656462ef4f6e54d934e4879b21574a41);
 - [Implementação](https://github.com/xalalau/H3LEnhanced/commit/494138b48fe7d89f720b9f035ceaa8bed65a0c81).
 </p></details>
 
@@ -694,6 +702,7 @@ Arquivos:
 - game/server/entities/NPCs/CPedestrian3.h.
 
 Commits:
+- [Limpezas e consertos devido merges](https://github.com/xalalau/H3LEnhanced/commit/ae5c9a2a0949ad6621155c4f6ebe37ff976af27f#diff-0e3949ab507bd9b8b0f67fe5df0e2c10) [+](https://github.com/xalalau/H3LEnhanced/commit/225737aa656462ef4f6e54d934e4879b21574a41);
 - [Conserto: Função StartTask não estava dando override](https://github.com/xalalau/H3LEnhanced/commit/cf079b5127297e5ee53c4c71ddc2b9f7457aaabb);
 - [Conserto: flag gag não estava cortando respostas](https://github.com/xalalau/H3LEnhanced/commit/bc7dbfba70b10a2385c31073639b82e2ac338d65);
 - [Conserto nas variáveis](https://github.com/xalalau/H3LEnhanced/commit/c0470d3d4dda45f25e95309a47752e20fc2fdfd9);
@@ -731,6 +740,7 @@ Arquivos:
 - game/server/entities/NPCs/CMakeLists.txt.
 
 Commits:
+- [Limpezas e consertos devido merges](https://github.com/xalalau/H3LEnhanced/commit/ae5c9a2a0949ad6621155c4f6ebe37ff976af27f#diff-0e3949ab507bd9b8b0f67fe5df0e2c10) [+](https://github.com/xalalau/H3LEnhanced/commit/225737aa656462ef4f6e54d934e4879b21574a41);
 - [Conserto: Função StartTask não estava dando override](https://github.com/xalalau/H3LEnhanced/commit/cf079b5127297e5ee53c4c71ddc2b9f7457aaabb);
 - [Conserto: flag gag não estava cortando respostas](https://github.com/xalalau/H3LEnhanced/commit/bc7dbfba70b10a2385c31073639b82e2ac338d65);
 - [Conserto nas variáveis](https://github.com/xalalau/H3LEnhanced/commit/c0470d3d4dda45f25e95309a47752e20fc2fdfd9);
@@ -999,7 +1009,8 @@ Arquivos:
 - game/shared/entities/player/CBasePlayer.h.
 
 Commits:
-- [Melhores nomes no modo cooperativo](https://github.com/xalalau/H3LEnhanced/commit/11c24f6aa03057dec3aab538517e62fd47a57a40);
+- [Limpezas e consertos devido merges](https://github.com/xalalau/H3LEnhanced/commit/ae5c9a2a0949ad6621155c4f6ebe37ff976af27f#diff-0e3949ab507bd9b8b0f67fe5df0e2c10);
+- [Melhores nomes](https://github.com/xalalau/H3LEnhanced/commit/11c24f6aa03057dec3aab538517e62fd47a57a40);
 - [Segunda grande atualização](https://github.com/xalalau/H3LEnhanced/commit/bde1b2691d61da3c651d82c8eb84b8638ac60c5b);
 - [func_friction desativada devido a bugs](https://github.com/xalalau/H3LEnhanced/commit/1799194c13de4945241e41d9772f34d3314c1571);
 - [Menos tripas para evitar "Reliable channel overflowed"](https://github.com/xalalau/H3LEnhanced/commit/01aa69d5ce02e02b04aef56947331e19f7b9eb47);
