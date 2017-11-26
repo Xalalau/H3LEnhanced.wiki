@@ -299,6 +299,7 @@ Comandos (auxiliares, sem efeitos se usados manualmente):
 - hu3_touros_municao_sync = Sincronida da municao primaria continuamente.
 
 Commits:
+- [Dispersão de balas consertada](https://github.com/xalalau/H3LEnhanced/commit/bdcce5d9698c7140e22308026ed8384ad9b97903);
 - [Limpezas e consertos devido merges](https://github.com/xalalau/H3LEnhanced/commit/ae5c9a2a0949ad6621155c4f6ebe37ff976af27f#diff-0e3949ab507bd9b8b0f67fe5df0e2c10);
 - [Finalizando](https://github.com/xalalau/H3LEnhanced/commit/5c77dae116cefa88c343f3f5a971fb82e5216369);
 - [Grandes melhorias](https://github.com/xalalau/H3LEnhanced/commit/81ff2fd82f4e910f3e4631f7155efc8b4058c755);
@@ -355,6 +356,7 @@ Arquivos:
 - game/shared/entities/weapons/CKnife.h.
 
 Commits:
+- [Melhorias nos tempos de animação](https://github.com/xalalau/H3LEnhanced/commit/44c5608591c06eebf0cbcb984e206930eb5c046c);
 - [Refinamentos](https://github.com/xalalau/H3LEnhanced/commit/477e379af208e1a005c177b7e24c31e2a24b609c);
 - [Melhorias](https://github.com/xalalau/H3LEnhanced/commit/511bdde32a7882970c03ccc66c2d9468ba6e0858);
 - [Finalização](https://github.com/xalalau/H3LEnhanced/commit/ba70c487789aacbda12a8ecc4023788803768345);
@@ -448,6 +450,7 @@ Arquivos:
 - game/server/entities/items/CWallHealth.cpp.
 
 Commits:
+- [Conserto: estava matando jogadores com sangue múltiplo de 7](https://github.com/xalalau/H3LEnhanced/commit/28cbc26b3276a4b9692c85e5f1d3749fd6bfb172);
 - [Agora tira 7 de vida por pulso](https://github.com/xalalau/H3LEnhanced/commit/b18ceee9bccd4c4c6e21cd2292751b56465a8a78).
 </p></details>
 
@@ -597,6 +600,7 @@ Arquivos:
 - game/server/entities/NPCs/CBigMomma.h.
 
 Commits:
+- [Posição do ataque Bola de Porra ajustada](https://github.com/xalalau/H3LEnhanced/commit/17f488fddffd848054e36d412a70cd8098a1fd07);
 - [Pode soltar até 100 aliens](https://github.com/xalalau/H3LEnhanced/commit/de0c52c72e0ccfbc7f2b166a1e7cf6a39d9557ec);
 - [Dano foi adequado ao gameplay](https://github.com/xalalau/H3LEnhanced/commit/a9614dff377d9dc00485c0e94e9d916a4b46c380).
 </p></details>
@@ -668,7 +672,7 @@ Arquivos:
 - game/server/entities/NPCs/CPeacock.h.
 
 Commits:
-- [Limpezas e consertos devido merges](https://github.com/xalalau/H3LEnhanced/commit/ae5c9a2a0949ad6621155c4f6ebe37ff976af27f#diff-0e3949ab507bd9b8b0f67fe5df0e2c10) [+](https://github.com/xalalau/H3LEnhanced/commit/225737aa656462ef4f6e54d934e4879b21574a41);
+- [Limpezas e consertos devido merges](https://github.com/xalalau/H3LEnhanced/commit/ae5c9a2a0949ad6621155c4f6ebe37ff976af27f#diff-0e3949ab507bd9b8b0f67fe5df0e2c10) [[+](https://github.com/xalalau/H3LEnhanced/commit/225737aa656462ef4f6e54d934e4879b21574a41)];
 - [Implementação](https://github.com/xalalau/H3LEnhanced/commit/494138b48fe7d89f720b9f035ceaa8bed65a0c81).
 </p></details>
 
@@ -702,7 +706,7 @@ Arquivos:
 - game/server/entities/NPCs/CPedestrian3.h.
 
 Commits:
-- [Limpezas e consertos devido merges](https://github.com/xalalau/H3LEnhanced/commit/ae5c9a2a0949ad6621155c4f6ebe37ff976af27f#diff-0e3949ab507bd9b8b0f67fe5df0e2c10) [+](https://github.com/xalalau/H3LEnhanced/commit/225737aa656462ef4f6e54d934e4879b21574a41);
+- [Limpezas e consertos devido merges](https://github.com/xalalau/H3LEnhanced/commit/ae5c9a2a0949ad6621155c4f6ebe37ff976af27f#diff-0e3949ab507bd9b8b0f67fe5df0e2c10) [[+](https://github.com/xalalau/H3LEnhanced/commit/225737aa656462ef4f6e54d934e4879b21574a41)];
 - [Conserto: Função StartTask não estava dando override](https://github.com/xalalau/H3LEnhanced/commit/cf079b5127297e5ee53c4c71ddc2b9f7457aaabb);
 - [Conserto: flag gag não estava cortando respostas](https://github.com/xalalau/H3LEnhanced/commit/bc7dbfba70b10a2385c31073639b82e2ac338d65);
 - [Conserto nas variáveis](https://github.com/xalalau/H3LEnhanced/commit/c0470d3d4dda45f25e95309a47752e20fc2fdfd9);
@@ -740,7 +744,7 @@ Arquivos:
 - game/server/entities/NPCs/CMakeLists.txt.
 
 Commits:
-- [Limpezas e consertos devido merges](https://github.com/xalalau/H3LEnhanced/commit/ae5c9a2a0949ad6621155c4f6ebe37ff976af27f#diff-0e3949ab507bd9b8b0f67fe5df0e2c10) [+](https://github.com/xalalau/H3LEnhanced/commit/225737aa656462ef4f6e54d934e4879b21574a41);
+- [Limpezas e consertos devido merges](https://github.com/xalalau/H3LEnhanced/commit/ae5c9a2a0949ad6621155c4f6ebe37ff976af27f#diff-0e3949ab507bd9b8b0f67fe5df0e2c10) [[+](https://github.com/xalalau/H3LEnhanced/commit/225737aa656462ef4f6e54d934e4879b21574a41)];
 - [Conserto: Função StartTask não estava dando override](https://github.com/xalalau/H3LEnhanced/commit/cf079b5127297e5ee53c4c71ddc2b9f7457aaabb);
 - [Conserto: flag gag não estava cortando respostas](https://github.com/xalalau/H3LEnhanced/commit/bc7dbfba70b10a2385c31073639b82e2ac338d65);
 - [Conserto nas variáveis](https://github.com/xalalau/H3LEnhanced/commit/c0470d3d4dda45f25e95309a47752e20fc2fdfd9);
