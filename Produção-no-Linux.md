@@ -44,7 +44,7 @@ $ g++ --version
 ````
 Caso eles estejam antigos, você terá que atualizá-los.
 
-3) Instale os pacotes gcc-multilib e g++-multilib para compatibilidade com 32 bis pacotes gcc-multilib e g++-multilib para compatibilidade com 32 bitsts:
+3) Instale os pacotes gcc-multilib e g++-multilib para compatibilidade com 32 bis:
 ```sh
 $ sudo apt install gcc-multilib g++-multilib
 ````
