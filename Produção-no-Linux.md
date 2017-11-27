@@ -10,7 +10,8 @@ Além disso também há a necessidade de refazer esse tutorial para o uso da IDE
 
 Assim que estiver tudo correto eu atualizo o texto, até porque sou usuário do Linux Mint e é muito mais fácil para mim seguir esse caminho.
 
-- Xalalau
+Atenciosamente,
+Xalalau
 
 ## Instruções originais
 
