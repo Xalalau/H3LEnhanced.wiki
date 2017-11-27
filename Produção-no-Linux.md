@@ -1,4 +1,4 @@
-# Compilação & Depuração do client.so e do hl.so
+# Compilando e depurando o client.so e o hl.so
 
 Aprenda a compilar e depurar as bibliotecas para fazer suas próprias modificações.
 
