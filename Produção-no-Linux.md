@@ -6,7 +6,11 @@ Aprenda a compilar e depurar as bibliotecas para fazer suas próprias modificaç
 
 A compilação no Linux está quebrada por hora.
 
-Além disso, apesar de correto, também há a necessidade de refazer o tutorial deste para um que providencia mais produtividade e conforto.
+Além disso também há a necessidade de refazer esse tutorial para o uso da IDE VS Code, que providencia bem mais produtividade e conforto.
+
+Assim que estiver tudo correto eu atualizo o texto, até porque sou usuário do Linux Mint e é muito mais fácil para mim seguir esse caminho.
+
+- Xalalau
 
 ## Instruções originais
 
