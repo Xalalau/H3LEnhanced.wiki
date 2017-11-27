@@ -2,6 +2,10 @@
 
 Aprenda a compilar e depurar as bibliotecas para fazer suas próprias modificações.
 
+## Aviso 27/11/2017
+
+A compilação no Linux está quebrada por hora. E apesar de correto, também há a necessidade de refazer o tutorial deste para um que providencia mais produtividade e conforto.
+
 ## Instruções originais
 
 Nós seguimos e recomendamos as instruções do repositório original: [https://github.com/SamVanheer/HLEnhanced/wiki/Compiling](https://github.com/SamVanheer/HLEnhanced/wiki/Compiling)
