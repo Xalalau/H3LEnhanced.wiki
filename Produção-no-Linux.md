@@ -13,6 +13,7 @@ Nós seguimos e recomendamos as instruções do repositório original: [https://
 ## Requerimentos e disposições
 
 - [Half-Life 1](http://store.steampowered.com/app/70/) comprado e instalado no Steam;
+- [H3LEnhanced-Mod.zip](https://github.com/xalalau/H3LEnhanced/wiki/Downloads-~--Testes) extraído e posicionado dentro do HL1;
 - [CMake](https://cmake.org/) 3.16 ou superior instalado;
 - [Nosso repositório](https://github.com/xalalau/H3LEnhanced) em uma pasta clonado ou extraído do zip.
 
