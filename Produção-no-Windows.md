@@ -1,4 +1,4 @@
-# Compilação & Depuração do client.dll e do hl.dll no Windows
+# Compilando e depurando o client.dll e o hl.dll
 
 Aprenda a compilar e depurar as bibliotecas para fazer suas próprias modificações.
 
