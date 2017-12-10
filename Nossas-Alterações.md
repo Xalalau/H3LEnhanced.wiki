@@ -1003,7 +1003,6 @@ Arquivos:
 - game/server/entities/triggers/CChangeLevel.cpp;
 - game/server/gamerules/CGameRules.cpp;
 - game/server/gamerules/CGameRules.h;
-- game/server/gamerules/CMakeLists.txt;
 - game/server/gamerules/CHalfLifeCoop.cpp;
 - game/server/gamerules/CHalfLifeCoop.h;
 - game/server/gamerules/CHu3LifeCoop.cpp;
