@@ -997,8 +997,8 @@ Commits:
 
 Arquivos:
 - game/server/Server.cpp;
+- game/server/entities/player/CBasePlayer.frame.cpp;
 - game/server/entities/player/CBasePlayer.server.cpp;
-- game/server/entities/player/CBasePlayer.server.game.cpp;
 - game/server/entities/player/CBasePlayer.weapons.cpp;
 - game/server/entities/triggers/CChangeLevel.cpp;
 - game/server/gamerules/CGameRules.cpp;
@@ -1013,6 +1013,7 @@ Arquivos:
 - game/shared/entities/player/CBasePlayer.h.
 
 Commits:
+- [Melhorias](https://github.com/xalalau/H3LEnhanced/commit/ab05d444be49916099b20bcbad9da5aeb165910c);
 - [Limpezas e consertos devido merges](https://github.com/xalalau/H3LEnhanced/commit/ae5c9a2a0949ad6621155c4f6ebe37ff976af27f#diff-0e3949ab507bd9b8b0f67fe5df0e2c10);
 - [Melhores nomes](https://github.com/xalalau/H3LEnhanced/commit/11c24f6aa03057dec3aab538517e62fd47a57a40);
 - [Segunda grande atualização](https://github.com/xalalau/H3LEnhanced/commit/bde1b2691d61da3c651d82c8eb84b8638ac60c5b);
