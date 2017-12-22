@@ -48,6 +48,17 @@ Commits:
 
 <!-- ################# -->
 <details>
+<summary>Consertos no Half-Life 1</summary><p>
+<br/><i>Bugs do próprio jogo. Corrigimos ou contornamos...</i>
+
+Commits:
+- [Problema na impressão dos créditos iniciais contornado](https://github.com/xalalau/H3LEnhanced/commit/4c0e5a737ee6594e8d82a73a71f048268740eb13);
+- [DelayedUse não estava passando uma variável corretamente](https://github.com/xalalau/H3LEnhanced/commit/9547db612622b058698ab39cac628ab4c5ed65fd).
+- [Conserto na movimentação do jogador](https://github.com/xalalau/H3LEnhanced/commit/6216c84d4603a03bfb4ad02114a701414fa8710f);
+</p></details>
+
+<!-- ################# -->
+<details>
 <summary>Estrutura do cvar_t alterada</summary><p>
 <br/><i>Como nós precisamos mudar certos comandos de console diretamente por dentro do código, a variável que guarda o nome dos comandos voltou a ser de tipo "char*" ao invés de "const char*".</i>
 
@@ -417,18 +428,6 @@ Commits:
 
 <!-- ################# -->
 <details>
-<summary>DelayedUse</summary><p>
-<br/><i>Tivemos que corrigir um erro nessa entidade. Ela não estava passando uma variável corretamente.</i>
-
-Arquivos:
-- game/server/entities/CBaseDelay.cpp.
-
-Commits:
-- [Alterações](https://github.com/xalalau/H3LEnhanced/commit/9547db612622b058698ab39cac628ab4c5ed65fd).
-</p></details>
-
-<!-- ################# -->
-<details>
 <summary>foodshooter</summary><p>
 <br/><i>Espalha comidas brasileiras pelo ambiente.</i>
 
@@ -512,7 +511,18 @@ Commits:
 <!-- ################# -->
 <details>
 <summary>point_cmd</summary><p>
-<br/><i>Entidade que altera o valor de um comando de console ao ser chamada.</i>
+<br/><i>Executa comandos de console de acordo com um target escolhido e depois se destrói. É ativada por outra entidade (via target).
+
+Parâmetros:
+
+<pre>
+command: comando a ser executado
+
+hu3target: escolher uma das seguintes opções, que faz o comando rodar...:
+"clients" = em cada jogador;
+"server" = no servidor;
+"random client" = em um jogador qualquer.
+</pre></i>
 
 Arquivos:
 - game/server/entities/CMakeLists.txt;
@@ -520,6 +530,7 @@ Arquivos:
 - game/server/entities/CPointCMD.h.
 
 Commits:
+- [Entidade refeita](https://github.com/xalalau/H3LEnhanced/commit/5c1c33804782be1d442ba1f33b7b216c20b368b9);
 - [Conserto para compilar no Linux](https://github.com/xalalau/H3LEnhanced/commit/3d70d5c273b20099e396662a08f38fd6aa8bee65);
 - [Implementação](https://github.com/xalalau/H3LEnhanced/commit/f264c451589194faf4628f38fef2c8ad91198e93).
 </p></details>
@@ -541,7 +552,19 @@ Commits:
 <!-- ################# -->
 <details>
 <summary>trigger_cmd</summary><p>
-<br/><i>Entidade que altera o valor de um comando de console ao jogador entrar em contato com ela.</i>
+<br/><i>Executa comandos de console de acordo com um target escolhido e depois se destrói. É ativada quando o jogador entra em contato com ela.
+
+Parâmetros:
+
+<pre>
+command: comando a ser executado
+
+hu3target: escolher uma das seguintes opções, que faz o comando rodar...:
+"clients" = em cada jogador;
+"server" = no servidor;
+"activator" = no jogador que ativou o trigger;
+"random client" = em um jogador qualquer.
+</pre></i>
 
 Arquivos:
 - game/server/entities/triggers/CMakeLists.txt;
@@ -549,6 +572,7 @@ Arquivos:
 - game/server/entities/triggers/CTriggerCMD.h.
 
 Commits:
+- [Entidade refeita](https://github.com/xalalau/H3LEnhanced/commit/5c1c33804782be1d442ba1f33b7b216c20b368b9);
 - [Conserto para compilar no Linux](https://github.com/xalalau/H3LEnhanced/commit/3d70d5c273b20099e396662a08f38fd6aa8bee65);
 - [Implementação](https://github.com/xalalau/H3LEnhanced/commit/acfc54b35f39244bd1f9aaa6a199d76fe9a91b56).
 </p></details>
@@ -874,18 +898,6 @@ Commits:
 <!-- ############################################################ -->
 <!-- ############################################################ -->
 ## Física
-
-<!-- ################# -->
-<details>
-<summary>Conserto na movimentação do jogador</summary><p>
-<br/><i>Esse é um problema que perturba modders da goldsource desde sempre... Os jogadores ficam com a visão (controlada pelo mouse) limitada a um tipo de cone de 45º fixo para frente.</i>
-
-Arquivos:
-- game/client/input/inputw32.cpp.
-
-Commits:
-- [Alterações](https://github.com/xalalau/H3LEnhanced/commit/6216c84d4603a03bfb4ad02114a701414fa8710f).
-</p></details>
 
 <!-- ################# -->
 <details>
