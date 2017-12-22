@@ -417,6 +417,18 @@ Commits:
 
 <!-- ################# -->
 <details>
+<summary>DelayedUse</summary><p>
+<br/><i>Tivemos que corrigir um erro nessa entidade. Ela não estava passando uma variável corretamente.</i>
+
+Arquivos:
+- game/server/entities/CBaseDelay.cpp.
+
+Commits:
+- [Alterações](https://github.com/xalalau/H3LEnhanced/commit/9547db612622b058698ab39cac628ab4c5ed65fd).
+</p></details>
+
+<!-- ################# -->
+<details>
 <summary>foodshooter</summary><p>
 <br/><i>Espalha comidas brasileiras pelo ambiente.</i>
 
