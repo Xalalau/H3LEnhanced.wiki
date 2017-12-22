@@ -655,7 +655,7 @@ Commits:
 <br/><i>Ratazanas crocantes.</i>
 
 Arquivos:
-- game/server/entities/NPCs/CRoach.cpp;
+- game/server/entities/NPCs/CRoach.cpp.
 
 Commits:
 - [Modificada para o modo cooperativo](https://github.com/xalalau/H3LEnhanced/commit/772d22d70902f82cbbed0b0b7f15a6084c293def).
@@ -1021,6 +1021,7 @@ Commits:
 
 Arquivos:
 - game/server/Server.cpp;
+- game/server/entities/NPCs/CRoach.cpp;
 - game/server/entities/player/CBasePlayer.frame.cpp;
 - game/server/entities/player/CBasePlayer.server.cpp;
 - game/server/entities/player/CBasePlayer.weapons.cpp;
