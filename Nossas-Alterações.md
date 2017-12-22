@@ -651,6 +651,18 @@ Commits:
 
 <!-- ################# -->
 <details>
+<summary>monster_cockroach</summary><p>
+<br/><i>Ratazanas crocantes.</i>
+
+Arquivos:
+- game/server/entities/NPCs/CRoach.cpp;
+
+Commits:
+- [Modificada para o modo cooperativo](https://github.com/xalalau/H3LEnhanced/commit/772d22d70902f82cbbed0b0b7f15a6084c293def).
+</p></details>
+
+<!-- ################# -->
+<details>
 <summary>monster_generic_god</summary><p>
 <br/><i>Essa função é um atalho fácil para criarmos monstros com sangue estupidamente alto, praticamente imortais.</i>
 
