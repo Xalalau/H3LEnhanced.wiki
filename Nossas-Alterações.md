@@ -1033,6 +1033,7 @@ Commits:
 
 Arquivos:
 - game/server/Server.cpp;
+- game/server/entities/CWorld.cpp;
 - game/server/entities/NPCs/CRoach.cpp;
 - game/server/entities/player/CBasePlayer.frame.cpp;
 - game/server/entities/player/CBasePlayer.server.cpp;
@@ -1050,6 +1051,7 @@ Arquivos:
 - game/shared/entities/player/CBasePlayer.h.
 
 Commits:
+- [Avanços no changelevel](https://github.com/xalalau/H3LEnhanced/commit/45b22f61a4aca0eecd25f0e980ed9536f182f238);
 - [Crash no c1a2 contornado](https://github.com/xalalau/H3LEnhanced/commit/772d22d70902f82cbbed0b0b7f15a6084c293def);
 - [Melhorias e avanços](https://github.com/xalalau/H3LEnhanced/commit/ab05d444be49916099b20bcbad9da5aeb165910c);
 - [Limpezas e consertos devido merges](https://github.com/xalalau/H3LEnhanced/commit/ae5c9a2a0949ad6621155c4f6ebe37ff976af27f#diff-0e3949ab507bd9b8b0f67fe5df0e2c10);
