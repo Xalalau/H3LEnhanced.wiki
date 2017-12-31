@@ -1051,6 +1051,7 @@ Arquivos:
 - game/shared/entities/player/CBasePlayer.h.
 
 Commits:
+- [Conserto de regressão no changelevel do SP](https://github.com/xalalau/H3LEnhanced/commit/2d0e6dcea4571c8d7f22ea5e90e61c13efa07519);
 - [Avanços no changelevel](https://github.com/xalalau/H3LEnhanced/commit/45b22f61a4aca0eecd25f0e980ed9536f182f238);
 - [Crash no c1a2 contornado](https://github.com/xalalau/H3LEnhanced/commit/772d22d70902f82cbbed0b0b7f15a6084c293def);
 - [Melhorias e avanços](https://github.com/xalalau/H3LEnhanced/commit/ab05d444be49916099b20bcbad9da5aeb165910c);
