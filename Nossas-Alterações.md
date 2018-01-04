@@ -91,6 +91,7 @@ Arquivos:
 - CMakeLists.txt.
 
 Commits:
+- [Pasta alterada de novo](https://github.com/xalalau/H3LEnhanced/commit/6943c70d411cf01b18cda8a9c40f33c073aa35bc);
 - [Alteração](https://github.com/xalalau/H3LEnhanced/commit/15049376b54b030f70b9c881fa5a95757559e0ac).
 </p></details>
 
