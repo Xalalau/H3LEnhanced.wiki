@@ -1,3 +1,7 @@
+AGUARDEM!! Estamos reformulando profundamente nossa estrutura dessa área.
+
+-------------------
+
 ### Introdução
 
 Nessa página você encontra separadamente o _H3LEnhanced-mod.zip_, que é uma base mínima contendo o material necessário para rodar as nossas modificações, e os arquivos de _Client.*_ e _hl.*_, que são as nossas bibliotecas alteradas (normalmente contendo os últimos commits). Esses asteriscos significam "dll" no caso do Windows e "so" no do Linux.
