@@ -680,6 +680,7 @@ Arquivos:
 - game/server/entities/NPCs/CMakeLists.txt.
 
 Commits:
+- [Conserto na contagem de NPCs mortos](https://github.com/xalalau/H3LEnhanced/commit/acd8c7be04461afe7510d564f4273393912c1460);
 - [Limpezas e consertos devido merges](https://github.com/xalalau/H3LEnhanced/commit/ae5c9a2a0949ad6621155c4f6ebe37ff976af27f#diff-0e3949ab507bd9b8b0f67fe5df0e2c10);
 - [Readicionada aleatoriedade no spawn](https://github.com/xalalau/H3LEnhanced/commit/df4c247d61419d4f5ae34dc4eb376f3ce4ee5939);
 - [Conserto na função de spawn (agora sempre funciona)](https://github.com/xalalau/H3LEnhanced/commit/4222d8b1378d24b098598632cd3f8e2eaa9ff958);
