@@ -496,6 +496,18 @@ Commits:
 
 <!-- ################# -->
 <details>
+<summary>monstermaker</summary><p>
+<br/><i>Função da Valve de criar monstros.</i>
+
+Arquivos:
+- game/server/entities/NPCs/CMonsterMaker.cpp.
+
+Commits:
+- [Conserto na contagem de NPCs mortos](https://github.com/xalalau/H3LEnhanced/commit/acd8c7be04461afe7510d564f4273393912c1460).
+</p></details>
+
+<!-- ################# -->
+<details>
 <summary>item_suit</summary><p>
 <br/><i>Vulgo Hu3-Suit: o melhor uniforme de futebol interdimensional que existe!</i>
 
