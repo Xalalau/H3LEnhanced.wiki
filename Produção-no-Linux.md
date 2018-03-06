@@ -4,7 +4,7 @@ Aprenda a compilar e depurar as bibliotecas para fazer suas próprias modificaç
 
 ## Aviso 27/11/2017
 
-A compilação no Linux está quebrada por hora (meu sistema é baseado no Ubuntu 16.04).
+A compilação no Linux está quebrada por hora (meu sistema é o Linux Mint 18, baseado no Ubuntu 16.04).
 
 Além disso também há a necessidade de refazer esse tutorial para o uso da IDE VS Code, que providencia bem mais produtividade e conforto.
 
