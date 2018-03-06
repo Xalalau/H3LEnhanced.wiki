@@ -8,7 +8,7 @@ A compilação no Linux está quebrada por hora (meu sistema é baseado no Ubunt
 
 Além disso também há a necessidade de refazer esse tutorial para o uso da IDE VS Code, que providencia bem mais produtividade e conforto.
 
-Assim que estiver tudo correto eu atualizo o texto, até porque sou usuário do Linux Mint e é muito mais fácil para mim seguir esse caminho.
+Assim que estiver tudo correto eu atualizo o texto, até porque por ser usuário do Linux Mint esse caminho é bem fácil para mim.
 
 Atenciosamente,
 Xalalau
