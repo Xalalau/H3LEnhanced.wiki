@@ -1080,7 +1080,7 @@ Ajeitando o posicionamento de um trem:
    1) Um delay de +- 10 segundos é indicado para garantir que os jogadores vão spawnar a tempo de aproveitar o nível;
    2) A nossa entidade "point_cmd" pode ser usada no final do percurso para trocar de nível.
 
-Ordem de (re)spawn:
+Ordem de (re)spawn dos jogadores:
 
 1) tenta dar (re)spawn dentro de algum trem que tenha sido ajeitado para o coop;
 2) tenta dar (re)spawn em um info_player_coop;
