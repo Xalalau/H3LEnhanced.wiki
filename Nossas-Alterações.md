@@ -484,6 +484,20 @@ Commits:
 
 <!-- ################# -->
 <details>
+<summary>info_player_coop</summary><p>
+<br/><i>Um dos nossos spawns especiais para o modo cooperativo.</i>
+
+Arquivos:
+- game/server/entities/spawnpoints/CInfoPlayerCoop.cpp;
+- game/server/entities/spawnpoints/CInfoPlayerCoop.h;
+- game/server/entities/spawnpoints/CMakeLists.txt.
+
+Commits:
+- [Implementação](https://github.com/xalalau/H3LEnhanced/commit/2dc83305257f2d25edb35abaf3e495e947235482).
+</p></details>
+
+<!-- ################# -->
+<details>
 <summary>item_sodacan</summary><p>
 <br/><i>No Hu3-Life os refrigerantes fazem muito bem.</i>
 
@@ -1045,26 +1059,75 @@ Commits:
 <summary>Modo Cooperativo</summary><p>
 <br/><i>Jogar sozinho não é bom o suficiente e depender do Sven Coop é dor de cabeça, então fomos em frente e programamos o nosso modo cooperativo.</i>
 
-Arquivos:
-- game/server/Server.cpp;
-- game/server/entities/CWorld.cpp;
-- game/server/entities/NPCs/CRoach.cpp;
-- game/server/entities/player/CBasePlayer.frame.cpp;
-- game/server/entities/player/CBasePlayer.server.cpp;
-- game/server/entities/player/CBasePlayer.weapons.cpp;
-- game/server/entities/triggers/CChangeLevel.cpp;
-- game/server/gamerules/CGameRules.cpp;
-- game/server/gamerules/CGameRules.h;
-- game/server/gamerules/CHalfLifeCoop.cpp;
-- game/server/gamerules/CHalfLifeCoop.h;
-- game/server/gamerules/CHu3LifeCoop.cpp;
-- game/server/gamerules/CHu3LifeCoop.h;
-- game/server/gamerules/CMakeLists.txt;
-- game/server/gamerules/GameRules.cpp;
-- game/server/gamerules/GameRules.h;
-- game/shared/entities/player/CBasePlayer.h.
+Lista explicada de modificações que ficaram espalhadas pelo projeto:
+
+- game/shared/entities/CBaseEntity.shared.cpp:
+- game/shared/entities/CBaseEntity.shared.h:
+- -- Adicionado keyvalue "coop" para podermos armazenar estados especiais do modo cooperativo.
+- game/server/Server.cpp: 
+- -- Monstros permitidos por padrão no multiplayer.
+- game/server/entities/player/CBasePlayer.frame.cpp:
+- -- Executo as alterações no nome dos jogadores;
+- -- Restauro estados de godmode e noclip.
+- game/server/entities/player/CBasePlayer.weapons.cpp:
+- -- Processo sangue negativo (devido a bugs);
+- -- Retorno a entidade criada em GiveNamedItem() para poder lidar com ela.
+- game/shared/entities/player/CBasePlayer.h:
+- -- Declaracao de GiveNamedItem() modificada.
+- game/server/entities/triggers/CChangeLevel.cpp:
+- -- ChangeLevelNow() foi:
+- --- Conectada com a função ChangeLevelCoop();
+- --- Adaptada para prender os jogadores que entram em posição valida de changelevel.
+- -- InTransitionVolume() foi adaptada para usar o trigger_changelevel e validar vários jogadores.
+-  game/server/gamerules/CGameRules.*:
+- -- Uso vazio e generalizado do changelevel do modo coop.
+- game/server/gamerules/CHu3LifeCoop.*:
+- -- Guarda as variaveis do modo coop que precisam ser acessadas e modificadas em diversos arquivos.
+- game/server/gamerules/GameRules.*:
+- -- Seleção do modo coop modificada para suportar nossos códigos.
+- game/shared/entities/NPCs/CRoach.cpp:
+- -- Uma chamada de GetLightLevel() estava crashando o modo coop e foi bloqueada.
+- game/shared/entities/CWorld.cpp:
+- -- precache do sprite do changelevel.
+- game/server/gamerules/CHalfLifeMultiplay.cpp:
+-  game/server/gamerules/CHalfLifeTeamplay.cpp:
+- -- Adicionada tag "only_in_coop" para o keyvalue "coop".
+- game/server/entities/plats/CFuncTrackTrain.cpp:
+- game/server/entities/plats/CFuncTrackTrain.h:
+- -- Corrigi a posição de spawn dos trens;
+- -- Adicionei deplay no inicio do movimento.
+- game/server/CGlobalState.cpp:
+- -- Desativei o keyvalue "globalname"
+
+Possibilidades de uso do keyvalue "coop" em entidades:
+
+- "remove_in_coop" = Remove a entidade no modo cooperativo
+- "only_in_coop" = Só aceita a entidade no modo cooperativo
+- "disable_physics" = Deixa a entidade com transparência e efeitos físicos sem modificar o seu funcionamento
+
+Ajeitando o posicionamento de um trem:
+
+1) O trem deve ter nome "train" e ser um "func_tracktrain"; 
+2) Nessas condições, no modo coop, ele tentara se posicionar na entidade de nome indicado via comando "mp_hu3_trainspawnpoint";
+3) Se o passo 2
+   1) for bem sucedido, os jogadores também começarão a dar spawn dentro do trem;
+   2) não for bem sucedido, o trem se posicionará em local ruim como de costume do HL1 (após um changelevel) e os jogadores em grande parte podem dar spawn fora dele.
+4) Sugestões:
+   1) Um delay de +- 10 segundos é indicado para garantir que os jogadores vão spawnar a tempo de aproveitar o nível;
+   2) A nossa entidade "point_cmd" pode ser usada no final do percurso para trocar de nível.
+
+Ordem de (re)spawn:
+
+1) tenta dar (re)spawn dentro de algum trem que tenha sido ajeitado para o coop;
+2) tenta dar (re)spawn em um info_player_coop;
+3) tenta dar respawn em relação a um landmark (só é possível para jogadores pós changelevel);
+4) se nada estiver disponível, pega o ponto de spawn padrão (info_player_start).
+
 
 Commits:
+- [Consertos, (re)spawn, keyvalue coop](https://github.com/xalalau/H3LEnhanced/commit/a2af15a5cb7c3231c41f52bbb99076471b307b4b);
+- [keyvalue globalstate desativado](https://github.com/xalalau/H3LEnhanced/commit/627518181721ade6f4a3d4c5111f3078bd50a754);
+- [Suporte a func_tracktrain](https://github.com/xalalau/H3LEnhanced/commit/a938a01d96a336e5b65d04d546fe54b61212f1ec);
 - [Conserto de regressão no changelevel do SP](https://github.com/xalalau/H3LEnhanced/commit/2d0e6dcea4571c8d7f22ea5e90e61c13efa07519);
 - [Avanços no changelevel](https://github.com/xalalau/H3LEnhanced/commit/45b22f61a4aca0eecd25f0e980ed9536f182f238);
 - [Crash no c1a2 contornado](https://github.com/xalalau/H3LEnhanced/commit/772d22d70902f82cbbed0b0b7f15a6084c293def);
