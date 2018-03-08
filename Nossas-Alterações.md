@@ -1061,43 +1061,7 @@ Commits:
 
 Lista explicada de modificações que ficaram espalhadas pelo projeto:
 
-- game/shared/entities/CBaseEntity.shared.cpp:
-- game/shared/entities/CBaseEntity.shared.h:
-- -- Adicionado keyvalue "coop" para podermos armazenar estados especiais do modo cooperativo.
-- game/server/Server.cpp: 
-- -- Monstros permitidos por padrão no multiplayer.
-- game/server/entities/player/CBasePlayer.frame.cpp:
-- -- Executo as alterações no nome dos jogadores;
-- -- Restauro estados de godmode e noclip.
-- game/server/entities/player/CBasePlayer.weapons.cpp:
-- -- Processo sangue negativo (devido a bugs);
-- -- Retorno a entidade criada em GiveNamedItem() para poder lidar com ela.
-- game/shared/entities/player/CBasePlayer.h:
-- -- Declaracao de GiveNamedItem() modificada.
-- game/server/entities/triggers/CChangeLevel.cpp:
-- -- ChangeLevelNow() foi:
-- --- Conectada com a função ChangeLevelCoop();
-- --- Adaptada para prender os jogadores que entram em posição valida de changelevel.
-- -- InTransitionVolume() foi adaptada para usar o trigger_changelevel e validar vários jogadores.
--  game/server/gamerules/CGameRules.*:
-- -- Uso vazio e generalizado do changelevel do modo coop.
-- game/server/gamerules/CHu3LifeCoop.*:
-- -- Guarda as variaveis do modo coop que precisam ser acessadas e modificadas em diversos arquivos.
-- game/server/gamerules/GameRules.*:
-- -- Seleção do modo coop modificada para suportar nossos códigos.
-- game/shared/entities/NPCs/CRoach.cpp:
-- -- Uma chamada de GetLightLevel() estava crashando o modo coop e foi bloqueada.
-- game/shared/entities/CWorld.cpp:
-- -- precache do sprite do changelevel.
-- game/server/gamerules/CHalfLifeMultiplay.cpp:
--  game/server/gamerules/CHalfLifeTeamplay.cpp:
-- -- Adicionada tag "only_in_coop" para o keyvalue "coop".
-- game/server/entities/plats/CFuncTrackTrain.cpp:
-- game/server/entities/plats/CFuncTrackTrain.h:
-- -- Corrigi a posição de spawn dos trens;
-- -- Adicionei deplay no inicio do movimento.
-- game/server/CGlobalState.cpp:
-- -- Desativei o keyvalue "globalname"
+- Veja-a nos comentários no topo do arquivo [CHalfLifeCoop.cpp](https://github.com/xalalau/H3LEnhanced/blob/master/game/server/gamerules/CHalfLifeCoop.cpp).
 
 Possibilidades de uso do keyvalue "coop" em entidades:
 
