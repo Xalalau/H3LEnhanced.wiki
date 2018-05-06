@@ -5,6 +5,7 @@ Aprenda a compilar e depurar as bibliotecas para fazer suas próprias modificaç
 ## Instruções originais
 
 Nós seguimos e recomendamos as instruções do repositório original: [https://github.com/SamVanheer/HLEnhanced/wiki/Compiling](https://github.com/SamVanheer/HLEnhanced/wiki/Compiling)
+Mas siga as nossas aqui.
 
 ## Requerimentos e disposições
 
