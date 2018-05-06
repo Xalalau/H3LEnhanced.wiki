@@ -17,6 +17,8 @@ Xalalau
 
 Nós seguimos e recomendamos as instruções do repositório original: [https://github.com/SamVanheer/HLEnhanced/wiki/Compiling](https://github.com/SamVanheer/HLEnhanced/wiki/Compiling)
 
+Mas siga as nossas aqui.
+
 ## Requerimentos e disposições
 
 - [Half-Life 1](http://store.steampowered.com/app/70/) comprado e instalado no Steam;
