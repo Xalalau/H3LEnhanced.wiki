@@ -487,8 +487,8 @@ Commits:
 
 Arquivos:
 - game/server/entities/CMakeLists.txt;
-- game/server/entities/CParentDoor.cpp;
-- game/server/entities/CParentDoor.h.
+- game/server/entities/CFuncParent.cpp;
+- game/server/entities/CFuncParent.h.
 
 Commits:
 - [Limpeza e suporte a mais entidades](https://github.com/xalalau/H3LEnhanced/commit/dad1169c083894833d65519e402b1304eff0fe7f);
