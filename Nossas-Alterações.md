@@ -52,9 +52,10 @@ Commits:
 <br/><i>Bugs do próprio jogo. Corrigimos ou contornamos...</i>
 
 Commits:
+- [Arquivo renomeado para poder compilar no Linux](https://github.com/xalalau/H3LEnhanced/commit/bfeaf15f645a291d2bfa6e43ec42cd965423eae3);
 - [Problema na impressão dos créditos iniciais contornado](https://github.com/xalalau/H3LEnhanced/commit/4c0e5a737ee6594e8d82a73a71f048268740eb13);
-- [DelayedUse não estava passando uma variável corretamente](https://github.com/xalalau/H3LEnhanced/commit/9547db612622b058698ab39cac628ab4c5ed65fd).
-- [Conserto na movimentação do jogador](https://github.com/xalalau/H3LEnhanced/commit/6216c84d4603a03bfb4ad02114a701414fa8710f);
+- [DelayedUse não estava passando uma variável corretamente](https://github.com/xalalau/H3LEnhanced/commit/9547db612622b058698ab39cac628ab4c5ed65fd) [[+]](https://github.com/xalalau/H3LEnhanced/commit/9c90fd4b6fe474d292ec21a1c73c5756a4ababec);
+- [Conserto na movimentação do jogador](https://github.com/xalalau/H3LEnhanced/commit/6216c84d4603a03bfb4ad02114a701414fa8710f).
 </p></details>
 
 <!-- ################# -->
@@ -91,6 +92,7 @@ Arquivos:
 - CMakeLists.txt.
 
 Commits:
+- [Voltou a ser Hu3-Life](https://github.com/xalalau/H3LEnhanced/commit/678002393f1c7917dd27bb135cd687945bb701b8);
 - [Pasta alterada de novo](https://github.com/xalalau/H3LEnhanced/commit/6943c70d411cf01b18cda8a9c40f33c073aa35bc);
 - [Alteração](https://github.com/xalalau/H3LEnhanced/commit/15049376b54b030f70b9c881fa5a95757559e0ac).
 </p></details>
@@ -131,6 +133,18 @@ Arquivos:
 
 Commits:
 - [Alteração](https://github.com/xalalau/H3LEnhanced/commit/56b53a5022566d679f7cbbb5c98c6ca73d81a3f1).
+</p></details>
+
+<!-- ################# -->
+<details>
+<summary>int UTIL_GetRandomPLayerID()<p>
+<br/><i>Uma forma segura e global de pegar jogadores aleatoriamente</i>
+
+Arquivos:
+- game/server/util.cpp
+
+Commits:
+- [Implementação](https://github.com/xalalau/H3LEnhanced/commit/220f7ab72d23b1fac34d929a8f8db5b3cb26156b).
 </p></details>
 
 <!-- ############################---------------------------- -->
@@ -557,6 +571,8 @@ Arquivos:
 - game/server/entities/CPointCMD.h.
 
 Commits:
+- [Melhoria na seleção aleatória de jogadores](https://github.com/xalalau/H3LEnhanced/commit/220f7ab72d23b1fac34d929a8f8db5b3cb26156b);
+- [Correções](https://github.com/xalalau/H3LEnhanced/commit/895caeb6f658684bc57948f6da134384cec3bdc3) [[+]](https://github.com/xalalau/H3LEnhanced/commit/3ee03c43cb4e10f121619f8cee1572c33e4db64a); 
 - [Entidade refeita](https://github.com/xalalau/H3LEnhanced/commit/5c1c33804782be1d442ba1f33b7b216c20b368b9);
 - [Conserto para compilar no Linux](https://github.com/xalalau/H3LEnhanced/commit/3d70d5c273b20099e396662a08f38fd6aa8bee65);
 - [Implementação](https://github.com/xalalau/H3LEnhanced/commit/f264c451589194faf4628f38fef2c8ad91198e93).
@@ -573,7 +589,23 @@ Arquivos:
 - game/server/entities/CPointCounter.h.
 
 Commits:
+- [Mostrar informações no HUD e + melhorias](https://github.com/xalalau/H3LEnhanced/commit/427d99391a23cda4e8cd15005391ec62ef1fdc2a);
 - [Implementação](https://github.com/xalalau/H3LEnhanced/commit/b1ef14ef3d5b40ea360653649f4eea8ff7840c9b) [[+](https://github.com/xalalau/H3LEnhanced/commit/160fbae5296c71e83f9a85f247c93d580bcbfffa)].
+</p></details>
+
+<!-- ################# -->
+<details>
+<summary>point_timer</summary><p>
+<br/><i>Temporizador de disparo de entidades.</i>
+
+Arquivos:
+- game/server/entities/CMakeLists.txt;
+- game/server/entities/CPointTimer.cpp;
+- game/server/entities/CPointTimer.h.
+
+Commits:
+- [Mostrar informações no HUD e + melhorias](https://github.com/xalalau/H3LEnhanced/commit/427d99391a23cda4e8cd15005391ec62ef1fdc2a);
+- [Implementação](https://github.com/xalalau/H3LEnhanced/commit/678002393f1c7917dd27bb135cd687945bb701b8).
 </p></details>
 
 <!-- ################# -->
@@ -599,6 +631,8 @@ Arquivos:
 - game/server/entities/triggers/CTriggerCMD.h.
 
 Commits:
+- [Melhoria na seleção aleatória de jogadores](https://github.com/xalalau/H3LEnhanced/commit/d321a4aae71a191715ef779b86ffa2d31b6688a1);
+- [Correções](https://github.com/xalalau/H3LEnhanced/commit/895caeb6f658684bc57948f6da134384cec3bdc3) [[+]](https://github.com/xalalau/H3LEnhanced/commit/3ee03c43cb4e10f121619f8cee1572c33e4db64a); 
 - [Entidade refeita](https://github.com/xalalau/H3LEnhanced/commit/5c1c33804782be1d442ba1f33b7b216c20b368b9);
 - [Conserto para compilar no Linux](https://github.com/xalalau/H3LEnhanced/commit/3d70d5c273b20099e396662a08f38fd6aa8bee65);
 - [Implementação](https://github.com/xalalau/H3LEnhanced/commit/acfc54b35f39244bd1f9aaa6a199d76fe9a91b56).
@@ -615,6 +649,8 @@ Arquivos:
 - game/server/entities/triggers/CTriggerWeaponCondition.h.
 
 Commits:
+- [Melhorias na detecção de armas](https://github.com/xalalau/H3LEnhanced/commit/98b8b2dec38400829fe70acd6c378da43ae7b52d);
+- [Nome das variáveis reduzidos](https://github.com/xalalau/H3LEnhanced/commit/b85e8e7c97af8ad2ed6e89f0eba2fc01970963c4);
 - [Limpezas e consertos devido merges](https://github.com/xalalau/H3LEnhanced/commit/ae5c9a2a0949ad6621155c4f6ebe37ff976af27f#diff-0e3949ab507bd9b8b0f67fe5df0e2c10);
 - [Boas melhorias na forma do código](https://github.com/xalalau/H3LEnhanced/commit/b273f370057942a20ccedcf9cceb84de023bdd2e);
 - [Adicionada uma terceira verificação](https://github.com/xalalau/H3LEnhanced/commit/bfb0ef3c794c75eeaa32b004773d574924d87e32);
@@ -1089,6 +1125,7 @@ Ordem de (re)spawn dos jogadores:
 
 
 Commits:
+- [Conserto de crash durante loading de saves](https://github.com/xalalau/H3LEnhanced/commit/e8e885b1ca77cc8a0bf67c5d032905faeab6841a);
 - [Consertos, (re)spawn, keyvalue coop](https://github.com/xalalau/H3LEnhanced/commit/a2af15a5cb7c3231c41f52bbb99076471b307b4b);
 - [keyvalue globalstate desativado](https://github.com/xalalau/H3LEnhanced/commit/627518181721ade6f4a3d4c5111f3078bd50a754);
 - [Suporte a func_tracktrain](https://github.com/xalalau/H3LEnhanced/commit/a938a01d96a336e5b65d04d546fe54b61212f1ec);
