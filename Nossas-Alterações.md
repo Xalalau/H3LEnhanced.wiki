@@ -137,7 +137,7 @@ Commits:
 
 <!-- ################# -->
 <details>
-<summary>int UTIL_GetRandomPLayerID()<p>
+<summary>int UTIL_GetRandomPLayerID()</summary><p>
 <br/><i>Uma forma segura e global de pegar jogadores aleatoriamente</i>
 
 Arquivos:
