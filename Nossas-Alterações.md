@@ -325,6 +325,7 @@ Comandos (auxiliares, sem efeitos se usados manualmente):
 - hu3_touros_municao_sync = Sincronida da municao primaria continuamente.
 
 Commits:
+- [Nome consertado nos prints](https://github.com/xalalau/H3LEnhanced/commit/46a13c3043fed77daedb2813b1b9110b71d8e204);
 - [Dispersão de balas consertada](https://github.com/xalalau/H3LEnhanced/commit/bdcce5d9698c7140e22308026ed8384ad9b97903);
 - [Limpezas e consertos devido merges](https://github.com/xalalau/H3LEnhanced/commit/ae5c9a2a0949ad6621155c4f6ebe37ff976af27f#diff-0e3949ab507bd9b8b0f67fe5df0e2c10);
 - [Finalizando](https://github.com/xalalau/H3LEnhanced/commit/5c77dae116cefa88c343f3f5a971fb82e5216369);
