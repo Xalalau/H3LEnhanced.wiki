@@ -307,7 +307,7 @@ Commits:
 <!-- ################# -->
 <details>
 <summary>weapon_eagle</summary><p>
-<br/><i>A "Touros", uma arma extremamente interessante! Ela funciona muito bem (como a gente quer...)!</i>
+<br/><i>A "Cournus", antiga "Touros" - uma arma extremamente interessante! Ela funciona muito bem (como a gente quer...)!</i>
 
 Arquivos:
 - game/server/entities/weapons/CFlyingTourosSecondary.cpp;
@@ -325,6 +325,7 @@ Comandos (auxiliares, sem efeitos se usados manualmente):
 - hu3_touros_municao_sync = Sincronida da municao primaria continuamente.
 
 Commits:
+- [Ataque secundário refinado](https://github.com/xalalau/H3LEnhanced/commit/b0a7600437a15f89a4f84483fa148eb8064cde85);
 - [Nome consertado nos prints](https://github.com/xalalau/H3LEnhanced/commit/46a13c3043fed77daedb2813b1b9110b71d8e204);
 - [Dispersão de balas consertada](https://github.com/xalalau/H3LEnhanced/commit/bdcce5d9698c7140e22308026ed8384ad9b97903);
 - [Limpezas e consertos devido merges](https://github.com/xalalau/H3LEnhanced/commit/ae5c9a2a0949ad6621155c4f6ebe37ff976af27f#diff-0e3949ab507bd9b8b0f67fe5df0e2c10);
