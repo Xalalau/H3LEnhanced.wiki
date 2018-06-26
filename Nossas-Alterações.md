@@ -1099,32 +1099,24 @@ Lista explicada de modificações que ficaram espalhadas pelo projeto:
 
 - Veja-a nos comentários no topo do arquivo [CHalfLifeCoop.cpp](https://github.com/xalalau/H3LEnhanced/blob/master/game/server/gamerules/CHalfLifeCoop.cpp).
 
-Possibilidades de uso do keyvalue "coop" em entidades:
+Possibilidades de uso de comandos em entidades (pôr dentro dos arquivos .cfg dos mapas):
 
-- "remove_in_coop" = Remove a entidade no modo cooperativo
-- "only_in_coop" = Só aceita a entidade no modo cooperativo
-- "disable_physics" = Deixa a entidade com transparência e efeitos físicos sem modificar o seu funcionamento
-
-Ajeitando o posicionamento de um trem:
-
-1) O trem deve ter nome "train" e ser um "func_tracktrain"; 
-2) Nessas condições, no modo coop, ele tentara se posicionar na entidade de nome indicado via comando "mp_hu3_trainspawnpoint";
-3) Se o passo 2
-   1) for bem sucedido, os jogadores também começarão a dar spawn dentro do trem;
-   2) não for bem sucedido, o trem se posicionará em local ruim como de costume do HL1 (após um changelevel) e os jogadores em grande parte podem dar spawn fora dele.
-4) Sugestões:
-   1) Um delay de +- 10 segundos é indicado para garantir que os jogadores vão spawnar a tempo de aproveitar o nível;
-   2) A nossa entidade "point_cmd" pode ser usada no final do percurso para trocar de nível.
+- remove_in_coop "entidadeA;EntidadeB;Assimpordiante" = Remove entidades no modo cooperativo;
+- remove_in_sp "entidadeA;EntidadeB;Assimpordiante" = Remove entidades no singleplayer;
+- disable_physics "entidadeA;EntidadeB;Assimpordiante" = Deixa as entidades com transparência e efeitos físicos (sem modificar o seu funcionamento);
+- mp_hu3_trainspawnpoint "nome_de_um_trem" = Faz o modo cooperativo procurar pelo dito func_tracktrain e spawnar os jogadores dentro dele.
 
 Ordem de (re)spawn dos jogadores:
 
-1) tenta dar (re)spawn dentro de algum trem que tenha sido ajeitado para o coop;
-2) tenta dar (re)spawn em um info_player_coop;
-3) tenta dar respawn em relação a um landmark (só é possível para jogadores pós changelevel);
-4) se nada estiver disponível, pega o ponto de spawn padrão (info_player_start).
+1) Tenta dar (re)spawn dentro de algum trem que tenha sido ajeitado para o coop;
+2) Tenta dar (re)spawn em um info_player_coop;
+3) Tenta dar respawn em relação a um landmark (só é possível para jogadores pós changelevel);
+4) Se nada estiver disponível, pega o ponto de spawn padrão (info_player_start).
 
 
 Commits:
+- [Terceira grande atualização](https://github.com/xalalau/H3LEnhanced/commit/e8aa385eaf6a708d1753462aba4fb21259f2c286):
+- [Consertos no func_tracktrain foram revertidos por não serem mais necessários](https://github.com/xalalau/H3LEnhanced/commit/bae8916e15412d784fc3e16dbd418343e30c4e5a);
 - [Conserto de crash durante loading de saves](https://github.com/xalalau/H3LEnhanced/commit/e8e885b1ca77cc8a0bf67c5d032905faeab6841a);
 - [Consertos, (re)spawn, keyvalue coop](https://github.com/xalalau/H3LEnhanced/commit/a2af15a5cb7c3231c41f52bbb99076471b307b4b);
 - [keyvalue globalstate desativado](https://github.com/xalalau/H3LEnhanced/commit/627518181721ade6f4a3d4c5111f3078bd50a754);
