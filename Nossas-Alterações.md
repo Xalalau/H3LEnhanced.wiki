@@ -1117,6 +1117,8 @@ Ordem de (re)spawn dos jogadores:
 
 
 Commits:
+- [Consertos nos comandos](https://github.com/xalalau/H3LEnhanced/commit/ef56c4422f03caf33dc3ed2f5690f79458a98c87);
+- [Delay de inicialização readicionado no trem](https://github.com/xalalau/H3LEnhanced/commit/dec8f5ba95a55da341c295c8eaeadfa93bb8d7cb);
 - [Terceira grande atualização](https://github.com/xalalau/H3LEnhanced/commit/e8aa385eaf6a708d1753462aba4fb21259f2c286) [[+]](https://github.com/xalalau/H3LEnhanced/commit/19e44abad0829a4cdb4d5f115eb55de13c504da7):
 - [Consertos no func_tracktrain foram revertidos por não serem mais necessários](https://github.com/xalalau/H3LEnhanced/commit/bae8916e15412d784fc3e16dbd418343e30c4e5a);
 - [Conserto de crash durante loading de saves](https://github.com/xalalau/H3LEnhanced/commit/e8e885b1ca77cc8a0bf67c5d032905faeab6841a);
