@@ -1,4 +1,4 @@
-Esse arquivo está sendo atualizado... Faltam instruções do Xerces, rever a parte de Debug e dar merge da branch ultimate na master para que o texto reflita a realidade. Esse é um mau momento para tentar compilar o Hu3.
+Esse arquivo está sendo atualizado... Faltam instruções do Xerces, rever a parte de Debug e dar merge da branch ultimate na master para que o texto reflita a realidade e ainda crashar, porque existem bugs na parte do HUD. Esse é um mau momento para tentar compilar o Hu3.
 
 # Compilando e depurando o client.dll e o hl.dll
 
