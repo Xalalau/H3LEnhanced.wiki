@@ -1,0 +1,1 @@
+Se você deseja compilar os arquivos no Mac, terá que seguir o [guia oficial](https://github.com/SamVanheer/HLEnhanced/wiki/Compiling). Infelizmente esse Build ainda é experimental e nós não temos um mac para fazer testes.
