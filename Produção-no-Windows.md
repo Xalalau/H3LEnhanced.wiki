@@ -1,4 +1,4 @@
-Esse arquivo está sendo atualizado...
+Esse arquivo está sendo atualizado... Faltam instruções do Xerces e rever a parte de Debug.
 
 # Compilando e depurando o client.dll e o hl.dll
 
@@ -60,7 +60,7 @@ Mas siga as nossas aqui.
 </details>
 
 <details>
-<summary>Coloque a pasta "[...]\xercesc\install\cmake" em "XercesC_DIR", marque "USE_OPFOR" e aperte "Configure". Se quiser habilitar mais funcionalidades além das utilizadas no Hu3-Life, também selecione "USE_ANGELSCRIPT", "USE_AS_SQL" e "USE_VGUI2" - sabendo que a ativação do SQL causa alguns crashs de inicialização e que essas opções podem exigir alguns ajustes em passos posteriores;</summary>
+<summary>Coloque a pasta "[...]\xercesc\install\cmake" em "XercesC_DIR", marque "USE_OPFOR" e aperte "Configure". Se quiser habilitar mais funcionalidades além das utilizadas no Hu3-Life, também selecione "USE_ANGELSCRIPT" (=suporte a addons), "USE_AS_SQL" (=banco de dados // causa crashs aleatórios no início) e "USE_VGUI2" (=HUD pode ser animado);</summary>
 <a href="http://i.imgur.com/eQL1XAO.jpg"><img src="http://i.imgur.com/eQL1XAO.jpg"/></a>
 </details>
 
@@ -73,7 +73,9 @@ Ruim:
 
 Bom:
 
-<a href="http://i.imgur.com/D0Cmwhc.jpg"><img src="http://i.imgur.com/D0Cmwhc.jpg"/></a>
+<a href="http://i.imgur.com/rPnylJs.jpg"><img src="http://i.imgur.com/rPnylJs.jpg"/></a>
+
+<b>OBS:</b> se você ativou o "USE_VGUI2", no campo "vgui_DIR" coloque o arquivo "[...]\H3LEnhanced\projects_windows\source_sdk\vgui2\controls\Debug\vgui2_controls.lib". Note que ele não estará presente nessa pasta, só aparecendo após o projeto dele ser compilado. Também será necessário baixar o <a href="https://github.com/SamVanheer/HLEnhanced-Game">HLEnhanced-Game</a> e arrastar a pasta "ui" para o nosso mod.
 
 </details>
 
@@ -86,7 +88,7 @@ Bom:
 3) Acesse a pasta do projeto e abra o arquivo de extensão ".sln";
 
 <details>
-<summary>Imagem</summary>
+<summary>Pasta</summary>
 <a href="http://i.imgur.com/pCbFKbz.jpg"><img src="http://i.imgur.com/pCbFKbz.jpg"/></a>
 </details>
 .
@@ -94,9 +96,15 @@ Bom:
 4) Agora a programação e o domínio da IDE são com você.
 
 <details>
-<summary>Imagem</summary>
+<summary>Interface</summary>
 <a href="http://i.imgur.com/hdtJw7y.jpg"><img src="http://i.imgur.com/hdtJw7y.jpg"/></a>
 </details>
+
+<details>
+<summary>Se você ativou o "USE_VGUI2", compile-o antes de tudo</summary>
+<a href="http://i.imgur.com/XWF0gTE.jpg"><img src="http://i.imgur.com/XWF0gTE.jpg"/></a>
+</details>
+
 <details>
 <summary>Lembre-se de utilizar o modo "Release" para compilar e distribuir as bibliotecas.</summary>
 <a href="http://i.imgur.com/kPa5nWS.jpg"><img src="http://i.imgur.com/kPa5nWS.jpg"/></a>
