@@ -1,3 +1,5 @@
+Esse arquivo está sendo atualizado...
+
 # Compilando e depurando o client.dll e o hl.dll
 
 Aprenda a compilar e depurar as bibliotecas para fazer suas próprias modificações.
@@ -12,43 +14,93 @@ Mas siga as nossas aqui.
 
 - [Half-Life 1](http://store.steampowered.com/app/70/) comprado e instalado no Steam;
 - [Hu3-Life_GitHub](https://github.com/xalalau/H3LEnhanced/wiki/Downloads-~--Testes) extraído e posicionado dentro do HL1;
-- [CMake](https://cmake.org/) 3.16 ou superior instalado;
+- [CMake](https://cmake.org/) 3.11.4 ou superior instalado;
+- [Xerces-c](http://archive.apache.org/dist/xerces/c/3/sources/xerces-c-3.2.0.zip) versão 3.2.0;
 - [Nosso repositório](https://github.com/xalalau/H3LEnhanced) em uma pasta clonado ou extraído do zip.
 
 1) Acerca do último item logo acima, criamos uma pasta "H3LEnhanced" para armazenar o código fonte e as subpasta "...\H3LEnhanced\projects_windows" para guardar os projetos. Esta última é importante porque o Git está configurado para ignorá-la por padrão. Sugerimos que você se utilize dessa mesma estrutura.
 
-2) Se você deseja compilar os arquivos no Mac ou utilizar uma engine diferente da GoldSource, terá que esperar. No momento essas ações ainda não são completamente possíveis (15/03/17). Leia mais informações [aqui](https://github.com/SamVanheer/HLEnhanced/wiki/Compiling).
+2) Usar versões diferentes do HL ou da GoldSource (como WON, Xash3D, NGHL, "pre-SteamPipe 2013 update" ou LAN/pirata/"Non-Steam") provavelmente resultará em crashs e bugs.
 
 ## Compilando
 
-1) Baixe e instale [Visual Studio 2015 Community Edition](https://www.visualstudio.com/downloads/) (ou superior) no modo avançado marcando a opção de C++;
+1) Baixe e instale [Visual Studio Community Edition](https://www.visualstudio.com/downloads/). Se for o 2015, vá no modo avançado e marque a opção "Visual C++", mas se for o 2017, ative "Desenvolvimento para desktop com C++" e tenha certeza que a opção "Ferramentas do Visual C++ para CMake" está selecionada;
 
-[![VC++](http://i.imgur.com/0ClYwb0.jpg)](http://i.imgur.com/0ClYwb0.jpg)
+<details>
+<summary>2015</summary>
+<a href="http://i.imgur.com/0ClYwb0.jpg"><img src="http://i.imgur.com/0ClYwb0.jpg"/></a>
+</details>
 
-2) Abra o CMake. Vamos deixá-lo parecido com isso (no final do processo):
+<details>
+<summary>2017</summary>
+<a href="http://i.imgur.com/FtLcIlu.jpg"><img src="http://i.imgur.com/FtLcIlu.jpg"/></a>
+</details>
+.
 
-[![CMake windows](http://i.imgur.com/UJjFrwF.png)](http://i.imgur.com/UJjFrwF.png)
+2) Vamos usar o CMake.
 
-- Digite o diretório do mod e indique a pasta do projeto. Aperte "Configure". Vai aparecer uma mensagem. Caso você esteja usando o VS 2015, Selecione "Visual Studio 14 2015" em "specify the generator for this project:", se não, marque a opção adequada para você e aperte Finish;
+<details>
+<summary>Digite o diretório do mod, indique a pasta do projeto e aperte "Configure";</summary>
+<a href="http://i.imgur.com/XUxmneJ.jpg"><img src="http://i.imgur.com/XUxmneJ.jpg"/></a>
+</details>
 
-[![Compilers](http://i.imgur.com/zZeIUmV.png)](http://i.imgur.com/zZeIUmV.png)
+<details>
+<summary>Vai aparecer uma janela de erro;</summary>
+<a href="http://i.imgur.com/hDU332s.jpg"><img src="http://i.imgur.com/hDU332s.jpg"/></a>
+</details>
 
-- Nesse ponto vários campos aparecerão vermelhos, mas não se assuste. Insira em "*STEAM_COMMON*" a sua pasta "common" do Steam onde está localizada a instalação do HL1 e aperte "Configure" novamente;
-- Marque "*USE_OPFOR*", "*USE_ANGELSCRIPT*" e "*USE_AS_SQL"* e aperte "Configure" (Obs: para evitar crashs no jogo não ative o USE_AS_SQL); 
-- Aperte "Generate".
+<details>
+<summary>Coloque a pasta common do seu Steam no campo "STEAM_COMMON" e aperte "Configure";</summary>
+<a href="http://i.imgur.com/JaR4VC6.jpg"><img src="http://i.imgur.com/JaR4VC6.jpg"/></a>
+</details>
+
+<details>
+<summary>Vai aparecer outra janela de erro;</summary>
+<a href="http://i.imgur.com/b7yWft5.jpg"><img src="http://i.imgur.com/b7yWft5.jpg"/></a>
+</details>
+
+<details>
+<summary>Coloque a pasta "[...]\xercesc\install\cmake" em "XercesC_DIR", marque "USE_OPFOR" e aperte "Configure". Se quiser habilitar mais funcionalidades além das utilizadas no Hu3-Life, também selecione "USE_ANGELSCRIPT", "USE_AS_SQL" e "USE_VGUI2" - sabendo que a ativação do SQL causa alguns crashs de inicialização e que essas opções podem exigir alguns ajustes em passos posteriores;</summary>
+<a href="http://i.imgur.com/eQL1XAO.jpg"><img src="http://i.imgur.com/eQL1XAO.jpg"/></a>
+</details>
+
+<details>
+<summary>No estado atual do mod, o CMake não encontra o caminho dos arquivos. Conserte manualmente, de forma semelhante ao que foi feito;</summary>
+
+Ruim:
+
+<a href="http://i.imgur.com/4h3e2j3.jpg"><img src="http://i.imgur.com/4h3e2j3.jpg"/></a>
+
+Bom:
+
+<a href="http://i.imgur.com/D0Cmwhc.jpg"><img src="http://i.imgur.com/D0Cmwhc.jpg"/></a>
+
+</details>
+
+<details>
+<summary>Aperte "Generate".</summary>
+<a href="http://i.imgur.com/T1OG1zS.jpg"><img src="http://i.imgur.com/T1OG1zS.jpg"/></a>
+</details>
+.
 
 3) Acesse a pasta do projeto e abra o arquivo de extensão ".sln";
 
-[![Pasta](http://i.imgur.com/pCbFKbz.png)](http://i.imgur.com/pCbFKbz.png)
+<details>
+<summary>Imagem</summary>
+<a href="http://i.imgur.com/pCbFKbz.jpg"><img src="http://i.imgur.com/pCbFKbz.jpg"/></a>
+</details>
+.
 
 4) Agora a programação e o domínio da IDE são com você.
 
-[![Projeto aberto](http://i.imgur.com/hdtJw7y.png)](http://i.imgur.com/hdtJw7y.png)
-
-- Lembre-se de utilizar o modo "Release" para compilar e distribuir as bibliotecas.
-
-[![Release](http://i.imgur.com/kPa5nWS.png)](http://i.imgur.com/kPa5nWS.png)
-
+<details>
+<summary>Imagem</summary>
+<a href="http://i.imgur.com/hdtJw7y.jpg"><img src="http://i.imgur.com/hdtJw7y.jpg"/></a>
+</details>
+<details>
+<summary>Lembre-se de utilizar o modo "Release" para compilar e distribuir as bibliotecas.</summary>
+<a href="http://i.imgur.com/kPa5nWS.jpg"><img src="http://i.imgur.com/kPa5nWS.jpg"/></a>
+</details>
 
 ## Depurando
 
