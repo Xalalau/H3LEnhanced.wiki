@@ -7,7 +7,7 @@ Xerces-c é uma biblioteca para leitura de arquivos xml, um requisito do Hu3-Lif
 - No caso do Windows nós vamos usar o compilador do [Visual Studio Community Edition 2017](https://www.visualstudio.com/downloads/);
 - No Linux nós vamos usar o gcc-7 e g++-7.
 
-**Nota**: não tente compilar o Xerces-c em uma partição NTFS! Faça o procedimento em uma EXT4 ou semelhante.
+**Nota**: não tente compilar o Xerces-c em uma partição **NTFS**! Faça o procedimento em uma **EXT4** ou semelhante.
 
 # Compilação
 
@@ -38,7 +38,7 @@ cmake -DCMAKE_INSTALL_PREFIX="/silo_w/Hu3-Life/xercesc/Linux/install" -DCMAKE_CX
 cmake --build . --clean-first
 ```
 
-6. Instale na pasta install:
+6. Instale na pasta **install**:
 ```bash
 cmake --build . --target install
 ```
