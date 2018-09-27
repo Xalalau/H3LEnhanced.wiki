@@ -2,7 +2,7 @@
 
 # Compilando e fazendo debug
 
-Após cumprir os requisitos, escolha a sua forma preferida para lidar com o projeto. Todos os símbolos de seta são clicáveis e mostram ou escondem conteúdo.
+Após cumprir os requisitos, escolha a sua forma preferida para lidar com o projeto. Todos os símbolos de seta (⯈) são clicáveis e mostram ou escondem conteúdo.
 
 ## Requerimentos e disposições
 
