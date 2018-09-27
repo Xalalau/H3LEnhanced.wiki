@@ -9,7 +9,7 @@ Xerces-c é uma biblioteca para leitura de arquivos xml, um requisito do Hu3-Lif
 
 **Nota**: não tente compilar o Xerces-c em uma partição **NTFS**! Faça o procedimento em uma **EXT4** ou semelhante.
 
-# Compilação
+# Compilação no Linux
 
 1. Crie as pastas:
 
