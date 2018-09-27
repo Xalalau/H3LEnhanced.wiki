@@ -45,4 +45,4 @@ cmake --build . --target install
 
 7. Na pasta **install** delete as pastas **bin** e **share**, pois elas são inúteis para nós e ocupam espaço desnecessário com muitos arquivos;
 
-Pronto! As instruções de como usar essas bibliotecas no mod estão no tutorial principal de compilação e depuramento.
+Pronto! As instruções de como usar essas bibliotecas no mod estão no tutorial principal de compilação e depuramento do Hu3-Life.
