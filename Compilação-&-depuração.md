@@ -4,7 +4,14 @@
 
 Após cumprir os requisitos, escolha a sua forma preferida para lidar com o projeto. Todos os símbolos de seta (⯈) são clicáveis e mostram ou escondem conteúdo.
 
-## Requerimentos e disposições
+## Instruções originais
+
+Para mais detalhes, veja as instruções no repositório upstream:
+[https://github.com/SamVanheer/HLEnhanced/wiki/Compiling](https://github.com/SamVanheer/HLEnhanced/wiki/Compiling)
+
+Contudo, recomendamos fortemente que você siga as nossas explicações, pois elas são muito mais passo-a-passo.
+
+## Requerimentos
 
 - [Half-Life 1](http://store.steampowered.com/app/70/) comprado e instalado no Steam;
 - [Hu3-Life_GitHub](https://github.com/xalalau/H3LEnhanced/wiki/Downloads-~--Testes) extraído e posicionado dentro do HL1;
@@ -12,11 +19,7 @@ Após cumprir os requisitos, escolha a sua forma preferida para lidar com o proj
 - [Xerces-c](http://archive.apache.org/dist/xerces/c/3/sources/xerces-c-3.2.0.zip) versão 3.2.0;
 - [Nosso repositório](https://github.com/xalalau/H3LEnhanced) em uma pasta clonado ou extraído do zip.
 
-## Instruções originais
-
-Nós seguimos e recomendamos as instruções do repositório original: [https://github.com/SamVanheer/HLEnhanced/wiki/Compiling](https://github.com/SamVanheer/HLEnhanced/wiki/Compiling)
-
-Mas siga as nossas aqui.
+## Considerações
 
 1) Acerca do último item logo acima, criamos uma pasta "H3LEnhanced" para armazenar o código fonte e as subpastas "...\H3LEnhanced\projects_windows" e ".../H3LEnhanced/projects_linux" para guardar os projetos. Estas duas são importantes porque o Git está configurado para ignorá-las. Sugerimos que você utilize essa estrutura.
 
