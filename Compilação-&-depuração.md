@@ -1,17 +1,15 @@
 **IMPORTANTE** - Este arquivo está sendo atualizado para o código na branch Ultimate!! Faltam as instruções de compilação do Xerces, rever a parte de debug, detalhar e escrever várias partes e, no código em si, consertar um bug no HUD, o qual causa crash. Esse é um momento muito ruim para tentar compilar o Hu3, principalmente por causa do Xerces.
 
-# Compilando e depurando
-
 Após cumprir os requisitos, escolha a sua forma preferida para lidar com o projeto. Todos os símbolos de seta (⯈) são clicáveis e mostram ou escondem conteúdo.
 
-## Instruções originais
+# Instruções originais
 
 Para mais detalhes, veja as instruções no repositório upstream:
 [https://github.com/SamVanheer/HLEnhanced/wiki/Compiling](https://github.com/SamVanheer/HLEnhanced/wiki/Compiling)
 
 Contudo, recomendamos fortemente que você siga as nossas explicações, pois elas são muito mais passo-a-passo.
 
-## Requerimentos
+# Requerimentos
 
 - [Half-Life 1](http://store.steampowered.com/app/70/) comprado e instalado no Steam;
 - [Hu3-Life_GitHub](https://github.com/xalalau/H3LEnhanced/wiki/Downloads-~--Testes) extraído e posicionado dentro do HL1;
@@ -19,7 +17,7 @@ Contudo, recomendamos fortemente que você siga as nossas explicações, pois el
 - [Xerces-c](http://archive.apache.org/dist/xerces/c/3/sources/xerces-c-3.2.0.zip) versão 3.2.0;
 - [Nosso repositório](https://github.com/xalalau/H3LEnhanced) em uma pasta clonado ou extraído do zip.
 
-## Considerações
+# Considerações
 
 1) Acerca do último item logo acima, criamos uma pasta "H3LEnhanced" para armazenar o código fonte e as subpastas "...\H3LEnhanced\projects_windows" e ".../H3LEnhanced/projects_linux" para guardar os projetos. Estas duas são importantes porque o Git está configurado para ignorá-las. Sugerimos que você utilize essa estrutura.
 
@@ -30,7 +28,7 @@ Contudo, recomendamos fortemente que você siga as nossas explicações, pois el
 
 
 
-## Windows ou Linux com Visual Studio Code
+# Windows ou Linux com Visual Studio Code
 
 <details>
 <summary>Clique aqui</summary>
@@ -44,12 +42,12 @@ Ainda não temos nada aqui.
 
 
 
-## Windows com Visual Studio Community Edition 2015 ou 2017
+# Windows com Visual Studio Community Edition 2015 ou 2017
 
 <details>
 <summary>Clique aqui</summary>
 
-### Compilando
+## Compilando
 
 1) Baixe e instale [Visual Studio Community Edition](https://www.visualstudio.com/downloads/). Se for o 2015, vá no modo avançado e marque a opção "Visual C++", mas se for o 2017, ative "Desenvolvimento para desktop com C++" e tenha certeza que a opção "Ferramentas do Visual C++ para CMake" está selecionada;
 
@@ -137,7 +135,7 @@ Bom:
 <a href="http://i.imgur.com/kPa5nWS.jpg"><img src="http://i.imgur.com/kPa5nWS.jpg"/></a>
 </details>
 
-### Depurando
+## Depurando
 
 
 Para depurar os erros no código através da interface do Visual Studio 2015, siga esses passos:
@@ -175,12 +173,12 @@ Para depurar os erros no código através da interface do Visual Studio 2015, si
 
 
 
-## Linux com o CodeBlocks e dbg
+# Linux com o CodeBlocks e dbg
 
 <details>
 <summary>Clique aqui</summary>
 
-### Compilando
+## Compilando
 
 Nesses passos nós começamos utilizando o Linux Mint 18.1 x86_64 e depois fomos para o Lubuntu 17.04 x86_64, que são derivados do Ubuntu. Iremos usar terminal, CMake e CodeBlocks.
 
@@ -235,7 +233,7 @@ Aperte "Generate".
 
 As bibliotecas irão direto para a pasta do Hu3-Life_GitHub.
 
-### Depurando
+## Depurando
 
 - Para que a sua compilação gere arquivos em modo depuração de erros, siga os mesmos passos da seção acima mas escrevendo "*Debug*" em "*CMAKE_BUIL_TYPE*";
 - Agora preferimos rodar o jogo dessa forma: abra o Steam e, assumindo que você usa os diretórios padrões, utilize os seguintes comandos em um terminal do sistema:
