@@ -21,7 +21,7 @@ Xerces-c é uma biblioteca para leitura de arquivos xml, um requisito do Hu3-Lif
 2. Extraia o Xerces-c em **src** (todo o conteúdo diretamente);
 3. Abra o Prompt de comando ou Terminal e vá até a pasta **build** usando o comando *cd*. Nas seções seguintes você vai por mais comandos.
 
-4. Configure o projeto: leia os comandos a seguir e mude as pastas conforme elas existirem no seu computador:
+4. Configure o projeto: leia os comandos a seguir e mude as pastas e versões de compilador conforme eles existirem no seu computador:
 
 - No Windows:
 ```batch
