@@ -1,6 +1,6 @@
 Esse arquivo está sendo atualizado... Faltam instruções do Xerces, rever a parte de Debug e dar merge da branch ultimate na master para que o texto reflita a realidade (no momento na branch Ultimate existe um bug no HUD que causa um crash). Esse é um mau momento para tentar compilar o Hu3.
 
-# Compilando e depurando o client.dll e o hl.dll
+# Compilando no Windows com Visual Studio Community Edition 2015 ou 2017
 
 Aprenda a compilar e depurar as bibliotecas para fazer suas próprias modificações.
 
@@ -26,9 +26,15 @@ Mas siga as nossas aqui.
 
 1) Baixe e instale [Visual Studio Community Edition](https://www.visualstudio.com/downloads/). Se for o 2015, vá no modo avançado e marque a opção "Visual C++", mas se for o 2017, ative "Desenvolvimento para desktop com C++" e tenha certeza que a opção "Ferramentas do Visual C++ para CMake" está selecionada;
 
+
 <details>
+<summary>TESTE</summary>
+<details>
+
 <summary>2015</summary>
 <a href="http://i.imgur.com/0ClYwb0.jpg"><img src="http://i.imgur.com/0ClYwb0.jpg"/></a>
+</details>
+
 </details>
 
 <details>
