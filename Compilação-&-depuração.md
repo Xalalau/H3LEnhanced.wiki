@@ -1,6 +1,6 @@
 **IMPORTANTE** - Este arquivo está sendo atualizado para o código na branch Ultimate!! Faltam as instruções de compilação do Xerces, rever a parte de debug, detalhar e escrever várias partes e, no código em si, consertar um bug no HUD, o qual causa crash. Esse é um momento muito ruim para tentar compilar o Hu3, principalmente por causa do Xerces.
 
-# Compilando e fazendo debug
+# Compilando e depurando
 
 Após cumprir os requisitos, escolha a sua forma preferida para lidar com o projeto. Todos os símbolos de seta (⯈) são clicáveis e mostram ou escondem conteúdo.
 
