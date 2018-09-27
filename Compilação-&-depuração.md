@@ -15,7 +15,7 @@ Contudo, recomendamos fortemente que você siga as nossas explicações, pois el
 - [Hu3-Life_GitHub](https://github.com/xalalau/H3LEnhanced/wiki/Downloads-~--Testes) extraído e posicionado dentro do HL1;
 - [CMake](https://cmake.org/) 3.11.4 ou superior instalado;
 - Xerces-c versão 3.2.0 (Incluída no mod. [Clique aqui](https://github.com/Xalalau/H3LEnhanced/wiki/Requisito:-Xerces) caso precise recompilar);
-- [Nosso repositório](https://github.com/xalalau/H3LEnhanced) em uma pasta clonado ou extraído do zip.
+- [H3LEnhanced](https://github.com/xalalau/H3LEnhanced) em uma pasta clonado ou extraído do zip.
 
 # Considerações
 
