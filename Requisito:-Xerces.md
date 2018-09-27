@@ -1,4 +1,4 @@
-Xerces-c é um requisito para o Hu3-Life! Ele já está nas nossas pastas do mod mas precisamos deixar aqui bem claras as instruções de compilação - principalmente para os usuários de Linux que vierem a ter algum problema de compatibilidade, pois utilizamos o Ubuntu 16.04 e 18.04 como base.
+Xerces-c é uma biblioteca para leitura de arquivos xml, um requisito do Hu3-Life! Nós já a incluímos prontas nas pastas do mod mas precisamos deixar bem claras aqui as instruções de compilação. Se por algum acaso for necessário refazê-las, se oriente pelos passos a seguir.
 
 # Requerimentos
 
