@@ -1,10 +1,30 @@
 Esse arquivo está sendo atualizado... Faltam instruções do Xerces, rever a parte de Debug e dar merge da branch ultimate na master para que o texto reflita a realidade (no momento na branch Ultimate existe um bug no HUD que causa um crash). Esse é um mau momento para tentar compilar o Hu3.
 
-# Compilando no Windows com Visual Studio Community Edition 2015 ou 2017
 
-Aprenda a compilar e depurar as bibliotecas para fazer suas próprias modificações.
+# Compilando e fazendo debug
 
-## Instruções originais
+Escolha a sua forma preferida para lidar com o projeto:
+
+## Windows ou Linux com Visual Studio Code
+
+<details>
+<summary>Clique aqui</summary>
+
+Ainda não temos nada aqui.
+
+</details>
+
+
+
+
+
+
+## Windows com Visual Studio Community Edition 2015 ou 2017
+
+<details>
+<summary>Clique aqui</summary>
+
+### Instruções originais
 
 Nós seguimos e recomendamos as instruções do repositório original: [https://github.com/SamVanheer/HLEnhanced/wiki/Compiling](https://github.com/SamVanheer/HLEnhanced/wiki/Compiling)
 
@@ -22,19 +42,13 @@ Mas siga as nossas aqui.
 
 2) Usar versões diferentes do HL ou da GoldSource (como WON, Xash3D, NGHL, "pre-SteamPipe 2013 update" ou LAN/pirata/"Non-Steam") provavelmente resultará em crashs e bugs.
 
-## Compilando
+### Compilando
 
 1) Baixe e instale [Visual Studio Community Edition](https://www.visualstudio.com/downloads/). Se for o 2015, vá no modo avançado e marque a opção "Visual C++", mas se for o 2017, ative "Desenvolvimento para desktop com C++" e tenha certeza que a opção "Ferramentas do Visual C++ para CMake" está selecionada;
 
-
 <details>
-<summary>TESTE</summary>
-<details>
-
 <summary>2015</summary>
 <a href="http://i.imgur.com/0ClYwb0.jpg"><img src="http://i.imgur.com/0ClYwb0.jpg"/></a>
-</details>
-
 </details>
 
 <details>
@@ -116,7 +130,7 @@ Bom:
 <a href="http://i.imgur.com/kPa5nWS.jpg"><img src="http://i.imgur.com/kPa5nWS.jpg"/></a>
 </details>
 
-## Depurando
+### Depurando
 
 
 Para depurar os erros no código através da interface do Visual Studio 2015, siga esses passos:
@@ -143,6 +157,7 @@ Para depurar os erros no código através da interface do Visual Studio 2015, si
 
 - Para manipulações mais elaboradas da depuração a fim de corrigir erros menos trágicos que crashs, procure por tutoriais na internet.
 
+</details>
 
 
 
@@ -153,32 +168,20 @@ Para depurar os erros no código através da interface do Visual Studio 2015, si
 
 
 
+## Linux com o CodeBlocks e dbg
 
-
-Nota: não siga esse tutorial agora. Ele precisa ser revisado.
-
-# Compilando e depurando o client.so e o hl.so
+<details>
+<summary>Clique aqui</summary>
 
 Aprenda a compilar e depurar as bibliotecas para fazer suas próprias modificações.
 
-## Aviso 27/11/2017
-
-A compilação no Linux está quebrada por hora (meu sistema é o Linux Mint 18, baseado no Ubuntu 16.04).
-
-Além disso também há a necessidade de refazer esse tutorial para o uso da IDE VS Code, que providencia bem mais produtividade e conforto.
-
-Assim que estiver tudo OK eu reescrevo o texto com essas melhorias.
-
-Atenciosamente,
-Xalalau
-
-## Instruções originais
+### Instruções originais
 
 Nós seguimos e recomendamos as instruções do repositório original: [https://github.com/SamVanheer/HLEnhanced/wiki/Compiling](https://github.com/SamVanheer/HLEnhanced/wiki/Compiling)
 
 Mas siga as nossas aqui.
 
-## Requerimentos e disposições
+### Requerimentos e disposições
 
 - [Half-Life 1](http://store.steampowered.com/app/70/) comprado e instalado no Steam;
 - [Hu3-Life_GitHub](https://github.com/xalalau/H3LEnhanced/wiki/Downloads-~--Testes) extraído e posicionado dentro do HL1;
@@ -189,7 +192,7 @@ Mas siga as nossas aqui.
 
 2) Se você deseja compilar os arquivos no Mac ou utilizar uma engine diferente da GoldSource, terá que esperar. No momento essas ações ainda não são completamente possíveis (15/03/17). Leia mais informações [aqui](https://github.com/SamVanheer/HLEnhanced/wiki/Compiling).
 
-## Compilando
+### Compilando
 
 Nesses passos nós começamos utilizando o Linux Mint 18.1 x86_64 e depois fomos para o Lubuntu 17.04 x86_64, que são derivados do Ubuntu. Iremos usar terminal, CMake e CodeBlocks.
 
@@ -244,7 +247,7 @@ Aperte "Generate".
 
 As bibliotecas irão direto para a pasta do Hu3-Life_GitHub.
 
-## Depurando
+### Depurando
 
 - Para que a sua compilação gere arquivos em modo depuração de erros, siga os mesmos passos da seção acima mas escrevendo "*Debug*" em "*CMAKE_BUIL_TYPE*";
 - Agora preferimos rodar o jogo dessa forma: abra o Steam e, assumindo que você usa os diretórios padrões, utilize os seguintes comandos em um terminal do sistema:
@@ -257,3 +260,5 @@ $ ~/.steam/bin32/steam-runtime/run.sh gdb --args ~/.steam/steam/steamapps/common
 ````
 
 - Se ocorrerem crashs o adb vai informar qual foi o arquivo e a função onde os erros estão presentes. Para manipulações mais elaboradas deste a fim de corrigir erros menos trágicos que travamentos, procure por tutoriais na internet.
+
+</details>
