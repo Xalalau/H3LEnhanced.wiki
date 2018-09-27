@@ -14,7 +14,7 @@ Contudo, recomendamos fortemente que você siga as nossas explicações, pois el
 - [Half-Life 1](http://store.steampowered.com/app/70/) comprado e instalado no Steam;
 - [Hu3-Life_GitHub](https://github.com/xalalau/H3LEnhanced/wiki/Downloads-~--Testes) extraído e posicionado dentro do HL1;
 - [CMake](https://cmake.org/) 3.11.4 ou superior instalado;
-- [Xerces-c](http://archive.apache.org/dist/xerces/c/3/sources/xerces-c-3.2.0.zip) versão 3.2.0;
+- Xerces-c versão 3.2.0 (Incluída no mod. [Clique aqui](https://github.com/Xalalau/H3LEnhanced/wiki/Requisito:-Xerces) caso precise recompilar);
 - [Nosso repositório](https://github.com/xalalau/H3LEnhanced) em uma pasta clonado ou extraído do zip.
 
 # Considerações
@@ -24,6 +24,8 @@ Contudo, recomendamos fortemente que você siga as nossas explicações, pois el
 2) Usar versões diferentes do HL ou da GoldSource (como WON, Xash3D, NGHL, "pre-SteamPipe 2013 update" ou LAN/pirata/"Non-Steam") provavelmente resultará em crashs e bugs.
 
 3) Se você deseja compilar os arquivos no Mac ou utilizar uma engine diferente da GoldSource, terá que esperar. No momento essas ações ainda não são completamente possíveis (27/09/18). Leia mais informações [aqui](https://github.com/SamVanheer/HLEnhanced/wiki/Compiling).
+
+
 
 
 
@@ -163,10 +165,6 @@ Para depurar os erros no código através da interface do Visual Studio 2015, si
 - Para manipulações mais elaboradas da depuração a fim de corrigir erros menos trágicos que crashs, procure por tutoriais na internet.
 
 </details>
-
-
-
-
 
 
 
