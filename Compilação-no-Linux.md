@@ -1,3 +1,5 @@
+Nota: não siga esse tutorial agora. Ele precisa ser revisado.
+
 # Compilando e depurando o client.so e o hl.so
 
 Aprenda a compilar e depurar as bibliotecas para fazer suas próprias modificações.
