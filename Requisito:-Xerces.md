@@ -9,7 +9,7 @@ Xerces-c é um requisito para o Hu3-Life! Ele já está nas nossas pastas do mod
 
 **Nota**: não tente compilar o Xerces-c em uma partição NTFS! Faça o procedimento em uma EXT4 ou semelhante.
 
-# Procedimentos e compilação
+# Compilação
 
 1. Crie as pastas:
 
