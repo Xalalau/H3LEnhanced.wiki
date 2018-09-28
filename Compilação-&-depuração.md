@@ -12,15 +12,18 @@ Contudo, recomendamos fortemente que você siga as nossas explicações, pois el
 # Índice
 
 1. [Requisitos](#1-requisitos)
-2. [Considerações](#2-considerações)
-3. [IDE](#3-ide)
-- [[Windows ou Linux] Visual Studio Code](#windows-ou-linux-visual-studio-code)
-- [[Linux] Code::Blocks](#linux-codeblocks)
-- [[Windows] Visual Studio Community Edition](#windows-visual-studio-community-edition)
-4. [CMake](#4-cmake)
-- [Windows](#Windows)
-- [Linux](#Linux)
-5. [Compilando e depurando](#5-compilando-e-depurando)
+1. [Considerações](#2-considerações)
+1. [IDE](#3-ide)
+   1. [[Windows ou Linux] Visual Studio Code](#windows-ou-linux-visual-studio-code)
+   1. [[Linux] Code::Blocks](#linux-codeblocks)
+   1. [[Windows] Visual Studio Community Edition](#windows-visual-studio-community-edition)
+1. [CMake](#4-cmake)
+   1. [Windows](#Windows)
+   1. [Linux](#Linux)
+1. [Compilando e depurando](#5-compilando-e-depurando)
+   1. [[Windows ou Linux] Visual Studio Code](#windows-ou-linux-visual-studio-code-1)
+   1. [[Linux] CodeBlocks](#linux-codeblocks-1)
+   1. [[Windows] Visual Studio Community Edition](#windows-visual-studio-community-edition-1)
 
 # 1. Requisitos
 
