@@ -52,7 +52,7 @@ $ sudo apt install gcc-multilib g++-multilib
 
 1. Usar versões diferentes do HL ou da GoldSource (como WON, Xash3D, NGHL, "pre-SteamPipe 2013 update" ou LAN/"Non-Steam") provavelmente resultará em crashs e bugs. Se você deseja compilar nosso código para um desses fins, tirando o pirata, terá que esperar ou se virar. Leia mais informações [aqui](https://github.com/SamVanheer/HLEnhanced/wiki/Compiling);
 
-1. Se você deseja compilar as bibliotecas no Mac, faça isso [olhando o nosso arquivo do Travis](https://github.com/Xalalau/H3LEnhanced/blob/master/.travis.yml), que gera, com sucesso, bibliotecas experimentais para esse sistema. Nós não fornecemos tutoriais nesse caso. Leia mais informações [aqui](https://github.com/SamVanheer/HLEnhanced/wiki/Compiling);
+1. Se você deseja compilar as bibliotecas no Mac, faça isso [olhando a nossa configuração do Travis](https://github.com/Xalalau/H3LEnhanced/blob/master/.travis.yml), que gera, com sucesso, arquivos experimentais para esse sistema. Nós não fornecemos tutoriais nesse caso. Leia mais informações [aqui](https://github.com/SamVanheer/HLEnhanced/wiki/Compiling);
 
 1. Ao nos referirmos a Windows e Linux, estamos falando do Windows 7 e 10 ou do Ubuntu 18.04 e seus derivados, como o Linux Mint 19.
 
