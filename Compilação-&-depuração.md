@@ -7,7 +7,7 @@ Todos os símbolos de seta (⯈) são clicáveis e mostram ou escondem conteúdo
 Para mais detalhes, veja as instruções no repositório upstream:
 [https://github.com/SamVanheer/HLEnhanced/wiki/Compiling](https://github.com/SamVanheer/HLEnhanced/wiki/Compiling)
 
-Contudo, recomendamos fortemente que você siga as nossas explicações, pois elas são exageradamente passo-a-passo.
+Contudo, recomendamos fortemente que você siga as nossas explicações, pois elas são *exageradamente* passo-a-passo.
 
 # Índice
 
