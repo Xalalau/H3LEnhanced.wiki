@@ -13,38 +13,39 @@ Xerces-c é uma biblioteca para leitura de arquivos xml, um requisito do Hu3-Lif
 
 # Compilação
 
-1. Crie as pastas:
+1. Crie essa pasta com suas subpastas:
 
 - xercesc
   - build
   - src
   - install
 
-2. Extraia o Xerces-c em **src** (todo o conteúdo diretamente);
-3. Abra o Prompt de comando ou Terminal e vá até a pasta **build** usando o comando *cd*. Nas seções seguintes você vai por mais comandos.
+1. Extraia o Xerces-c em **src** (todo o conteúdo diretamente);
 
-4. Configure o projeto com os comandos a seguir mudando as pastas e versões de compilador conforme o que você tem instalado:
+1. Abra o Prompt de comando ou Terminal, vá até a pasta **build** usando o comando *cd* e configure o projeto com os comandos a seguir mudando as versões de compilador e pastas conforme o que você tem instalado:
 
 - No Windows:
 ```batch
+cd "C:/xercesc/build"
 cmake -G"Visual Studio 15 2017" -T"v141" -DCMAKE_INSTALL_PREFIX="C:/xercesc/install" -DBUILD_SHARED_LIBS=OFF -DCMAKE_USER_MAKE_RULES_OVERRIDE="C:/H3LEnhanced/cmake/c_flags_overrides.cmake" -DCMAKE_USER_MAKE_RULES_OVERRIDE_CXX="C:/H3LEnhanced/cmake/cxx_flags_overrides.cmake" "C:/xercesc/src"
 ```
 
 - No Linux:
 ```bash
+cd "/uma_pasta/xercesc/build"
 cmake -DCMAKE_INSTALL_PREFIX="/uma_pasta/xercesc/Linux/install" -DCMAKE_CXX_COMPILER="/usr/bin/g++-7" -DCMAKE_C_COMPILER="/usr/bin/gcc-7" -DCMAKE_CXX_FLAGS="-w -m32" -DCMAKE_C_FLAGS="-w -m32" -DBUILD_SHARED_LIBS=OFF -Dtranscoder=iconv "/uma_pasta/xercesc/Linux/src"
 ```
 
-5. Dê build dos arquivos:
+1. Dê build dos arquivos:
 ```bash
 cmake --build . --clean-first
 ```
 
-6. Instale na pasta **install**:
+1. Mova a biblioteca e seus arquivos para na pasta **install**:
 ```bash
 cmake --build . --target install
 ```
 
-7. Na pasta **install**, delete as pastas **bin** e **share**, pois elas são inúteis para nós e ocupam espaço desnecessário com muitos arquivos;
+1. Na pasta **install**, delete as pastas **bin** e **share**, que são desnecessárias;
 
-Pronto! As instruções de como usar essas bibliotecas no mod estão no tutorial principal de compilação e depuramento do Hu3-Life.
+Pronto! Volte para o guia principal de compilação e depuramento do Hu3-Life.
