@@ -53,7 +53,7 @@ Pronto! Volte para o guia principal de compilação e depuramento do Hu3-Life.
 
 # RASCUNHO
 
-Evitar o erro "*XercesCConfig.cmake, version: 3.2.0 (32bit)*":
+Evitar o erro "*XercesCConfig.cmake, version: 3.2.0 (32bit)*" durante CMake no H3LEnhanced:
 
 Abra o XercesCConfigVersion.cmake e mude
 ```
