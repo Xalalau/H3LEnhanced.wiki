@@ -9,6 +9,11 @@ Para mais detalhes, veja as instruções no repositório upstream:
 
 Contudo, recomendamos fortemente que você siga as nossas explicações, pois elas são muito mais passo-a-passo.
 
+# Índice
+
+1. [Requisitos](#1-requisitos)
+4. [CMake](#4-cmake)
+
 # 1. Requisitos
 
 - [Half-Life 1](http://store.steampowered.com/app/70/) comprado e instalado no Steam;
