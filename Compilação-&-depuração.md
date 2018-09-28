@@ -59,7 +59,7 @@ sudo apt install gcc-multilib g++-multilib
 
 Escolha o ambiente de desenvolvimento que você quiser desde que ele suporte projetos gerados pelo CMake e que tenha um compilador decente. Nós recomendamos o Visual Studio Code devido a sua leveza, quantidade de ferramentas e portabilidade, mas é interessante usar o VS Community porque ele é completo e seus menus são mais bonitos e fáceis de navegar. Este só perde mesmo é no quesito peso, demorando para instalar e para abrir.
 
-Se você está no Linux, há a possibilidade de ignorar nossas recomendações e contar com os arquivos makefile e a forte integração do terminal para ter a liberdade de escolher o que quiser. Esses comandos bastam para compilar o H3LEnhanced: "*cd pasta_do_projeto*" e "*make*". Dois bons ambientes nessa situação seriam o [Atom](https://atom.io/) e o [Code::Blocks](http://www.codeblocks.org/). Se quiser algo além do terminal para gerir o Git, o [Git Cola](https://git-cola.github.io/) é uma ótima opção. E o debug pode ser feito pelo gdb.
+Se você está no Linux, há a possibilidade de ignorar nossas recomendações e contar com os arquivos makefile e a forte integração do terminal para ter a liberdade de escolher o que quiser. Por exemplo, compile o projeto no terminal com "*cd pasta_do_projeto*" e "*make*", faça debug com o dgb, programe no [Atom](https://atom.io/) ou [Code::Blocks](http://www.codeblocks.org/) e controle o Git pelo [Git Cola](https://git-cola.github.io/).
 
 ## Visual Studio Code
 
