@@ -31,7 +31,7 @@ cmake -G"Visual Studio 15 2017" -T"v141" -DCMAKE_INSTALL_PREFIX="C:/xercesc/inst
 - No Linux:
 ```bash
 cd "/uma_pasta/xercesc/build"
-cmake -DCMAKE_INSTALL_PREFIX="/uma_pasta/xercesc/Linux/install" -DCMAKE_CXX_COMPILER="/usr/bin/g++-7" -DCMAKE_C_COMPILER="/usr/bin/gcc-7" -DCMAKE_CXX_FLAGS="-w -m32" -DCMAKE_C_FLAGS="-w -m32" -DBUILD_SHARED_LIBS=OFF -Dtranscoder=iconv "/uma_pasta/xercesc/Linux/src"
+cmake -DCMAKE_INSTALL_PREFIX="/uma_pasta/xercesc/install" -DCMAKE_CXX_COMPILER="/usr/bin/g++-7" -DCMAKE_C_COMPILER="/usr/bin/gcc-7" -DCMAKE_CXX_FLAGS="-w -m32" -DCMAKE_C_FLAGS="-w -m32" -DBUILD_SHARED_LIBS=OFF -Dtranscoder=iconv "/uma_pasta/xercesc/src"
 ```
 
 1. Dê build no projeto:
