@@ -16,14 +16,14 @@ Siga a ordem para compilar o Hu3-Life com sucesso.
 1. [Requisitos](#1-requisitos)
 1. [Considerações](#2-considerações)
 1. [Instalação da IDE](#3-instalação-da-ide)
-   1. [[Windows ou Linux] Visual Studio Code](#windows-ou-linux-visual-studio-code)
-   1. [[Windows] Visual Studio Community Edition](#windows-visual-studio-community-edition)
+   1. [Visual Studio Code](#visual-studio-code)
+   1. [Visual Studio Community Edition (Windows apenas)](#visual-studio-community-edition-windows-apenas)
 1. [Configurando com CMake](#4-configurando-com-cmake)
    1. [Windows](#windows)
    1. [Linux](#linux)
 1. [Compilando e depurando](#5-compilando-e-depurando)
-   1. [[Windows ou Linux] Visual Studio Code](#windows-ou-linux-visual-studio-code-1)
-   1. [[Windows] Visual Studio Community Edition](#windows-visual-studio-community-edition-1)
+   1. [Visual Studio Code](#visual-studio-code-1)
+   1. [Visual Studio Community Edition (Windows apenas)](#visual-studio-community-edition-windows-apenas-1)
 
 # 1. Requisitos
 
@@ -57,15 +57,17 @@ sudo apt install gcc-multilib g++-multilib
 
 # 3. Instalação da IDE
 
-Escolha o ambiente de desenvolvimento que você quiser desde que ele suporte projetos gerados pelo CMake.
+Escolha o ambiente de desenvolvimento que você quiser desde que ele suporte projetos gerados pelo CMake e que tenha um compilador decente, mas nós recomendamos o **Visual Studio Code** devido a sua leveza, quantidade de ferramentas e portabilidade.
 
-Contudo, nós nos retemos a recomendar **Visual Studio Code** devido a sua leveza, quantidade de ferramentas e portabilidade. Também mostramos como usar o VS 2015 ou 2017, que são completos.
+Outro classicamente usado no HL1 é o VS Community, que é muito completo. Por isso o mostraremos nas versões 2015 e 2017.
 
-## [Windows ou Linux] Visual Studio Code
+Se você está no Linux, há a possibilidade de ignorar nossas recomendações e contar com os arquivos makefile e a forte integração do terminal para ter a liberdade de escolher o que quiser. Esses comandos bastam para compilar o H3LEnhanced: "*cd pasta_do_projeto*" e "*make*". Dois bons ambientes nessa situação seriam o [Atom](https://atom.io/) e o [Code::Blocks](http://www.codeblocks.org/). Se quiser algo além do terminal para gerir o Git, o [Git Cola](https://git-cola.github.io/) é uma ótima opção. E o debug pode ser feito pelo gdb.
+
+## Visual Studio Code
 
 ((MEXER AQUI))
 
-## [Windows] Visual Studio Community Edition
+## Visual Studio Community Edition (Windows apenas)
 
 <details>
 <summary>Clique aqui para ver a interface. ((MEXER AQUI))</summary>
@@ -169,7 +171,7 @@ e, marcando "Advanced", escreva:
 
 # 5. Compilando e depurando
 
-## [Windows ou Linux] Visual Studio Code
+## Visual Studio Code
 
 ((MEXER AQUI))
 
@@ -177,7 +179,7 @@ e, marcando "Advanced", escreva:
 
 ### Depurando
 
-## [Windows] Visual Studio Community Edition
+## Visual Studio Community Edition (Windows apenas)
 
 ### Compilando
 
