@@ -74,7 +74,7 @@ Contudo, nós nos retemos a recomendar e orientar as duas seguintes opções (es
 </details>
 .
 
-Baixe e instale [Visual Studio Community Edition](https://www.visualstudio.com/downloads/) versões 2015 ou 2017, levando em com conta que:
+Baixe e instale [Visual Studio Community Edition](https://www.visualstudio.com/downloads/) versão 2015 ou 2017, levando em com conta que:
 
 <details>
 <summary>Se você escolher a 2015, vá no modo avançado e marque a opção "Visual C++";</summary>
