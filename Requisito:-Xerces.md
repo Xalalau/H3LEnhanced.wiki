@@ -1,4 +1,4 @@
-**Nota**: falta informar a compilação no Mac.
+**Nota**: falta informar o procedimento no Mac.
 
 Xerces-c é uma biblioteca para leitura de arquivos xml, um requisito do Hu3-Life! Nós já a incluímos prontas nas pastas do mod mas decidimos deixar aqui bem claras as instruções de compilação para que não haja confusões no futuro, no caso de ser necessário refazer o arquivo.
 
