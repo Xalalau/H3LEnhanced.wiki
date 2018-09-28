@@ -15,10 +15,10 @@ Siga a ordem para compilar o Hu3-Life com sucesso.
 
 1. [Requisitos](#1-requisitos)
 1. [Considerações](#2-considerações)
-1. [IDE](#3-ide)
+1. [Instalação da IDE](#3-instalação-da-ide)
    1. [[Windows ou Linux] Visual Studio Code](#windows-ou-linux-visual-studio-code)
    1. [[Windows] Visual Studio Community Edition](#windows-visual-studio-community-edition)
-1. [CMake](#4-cmake)
+1. [Configurando com CMake](#4-configurando-com-cmake)
    1. [Windows](#windows)
    1. [Linux](#linux)
 1. [Compilando e depurando](#5-compilando-e-depurando)
@@ -56,7 +56,7 @@ $ sudo apt install gcc-multilib g++-multilib
 
 1. Ao nos referirmos a Windows e Linux, estamos falando do Windows 7 e 10 ou do Ubuntu 18.04 e seus derivados, como o Linux Mint 19.
 
-# 3. IDE
+# 3. Instalação da IDE
 
 Escolha o ambiente de desenvolvimento que você se sentir mais confortável em usar. Recomendamos o **Visual Studio Code** devido sua leveza, quantidade de ferramentas e portabilidade. Uma opção não citada seria o Cold::Blocks.
 
@@ -84,7 +84,7 @@ Baixe e instale [Visual Studio Community Edition](https://www.visualstudio.com/d
 <a href="http://i.imgur.com/FtLcIlu.jpg"><img src="http://i.imgur.com/FtLcIlu.jpg"/></a>
 </details>
 
-# 4. CMake
+# 4. Configurando com CMake
 
 ((MEXER AQUI))
 
