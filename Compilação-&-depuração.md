@@ -35,24 +35,23 @@ Siga a ordem para compilar o Hu3-Life com sucesso.
 
 Se você estiver no *Linux*:
 
-1. Certifique-se de que as versões do gcc e do g++ são 5 ou superior, preferencialmente a 7. Caso elas estejam antigas, atualize-as. Os comandos a seguir vão te dar essas informações:
+1. Certifique-se de que as versões do gcc e do g++ são 5 ou superior, preferencialmente a 7. Caso elas estejam antigas, atualize-as. O comando a seguir vai te dar essas informações:
 ```sh
-$ gcc --version
-$ g++ --version
+gcc --version && g++ --version
 ```
 
 2. Instale os pacotes gcc-multilib e g++-multilib para compatibilidade com 32 bis:
 ```sh
-$ sudo apt install gcc-multilib g++-multilib
+sudo apt install gcc-multilib g++-multilib
 ```
 
 # 2. Considerações
 
 1. Utilizamos as subpastas "...\H3LEnhanced\projects_windows" e ".../H3LEnhanced/projects_linux" para guardar os nossos projetos; o Git está configurado para ignorá-las. Sugerimos que você também utilize essa estrutura;
 
-1. Usar versões diferentes do HL ou da GoldSource (como WON, Xash3D, NGHL, "pre-SteamPipe 2013 update" ou LAN/"Non-Steam") provavelmente resultará em crashs e bugs. Se você deseja compilar nosso código para um desses fins, tirando o pirata, terá que esperar ou se virar. Leia mais informações [aqui](https://github.com/SamVanheer/HLEnhanced/wiki/Compiling);
+1. Usar versões diferentes do HL ou da GoldSource (como WON, Xash3D, NGHL, "pre-SteamPipe 2013 update" ou LAN/"Non-Steam") provavelmente resultará em crashs e bugs. Se você deseja compilar nosso código para uma dessas bases, tirando a pirata, terá que esperar ou se virar. Veja mais detalhes [aqui](https://github.com/SamVanheer/HLEnhanced/wiki/Compiling);
 
-1. Se você deseja compilar as bibliotecas no Mac, faça isso [olhando a nossa configuração do Travis](https://github.com/Xalalau/H3LEnhanced/blob/master/.travis.yml), que gera, com sucesso, arquivos experimentais para esse sistema. Nós não fornecemos tutoriais nesse caso. Leia mais informações [aqui](https://github.com/SamVanheer/HLEnhanced/wiki/Compiling);
+1. Se você deseja compilar as bibliotecas no Mac, faça isso [se guiando pela nossa configuração do Travis](https://github.com/Xalalau/H3LEnhanced/blob/master/.travis.yml), que gera, com sucesso, arquivos experimentais para esse sistema. Nós não fornecemos tutoriais nesse caso, infelizmente. Leia mais informações [aqui](https://github.com/SamVanheer/HLEnhanced/wiki/Compiling);
 
 1. Ao nos referirmos a Windows e Linux, estamos falando do Windows 7 e 10 ou do Ubuntu 18.04 e seus derivados, como o Linux Mint 19.
 
@@ -60,7 +59,7 @@ $ sudo apt install gcc-multilib g++-multilib
 
 Escolha o ambiente de desenvolvimento que você quiser desde que ele suporte projetos gerados pelo CMake.
 
-Contudo, nós nos retemos a recomendar e orientar as duas seguintes opções (especialmente o **Visual Studio Code** devido a sua leveza, quantidade de ferramentas e portabilidade):
+Contudo, nós nos retemos a recomendar **Visual Studio Code** devido a sua leveza, quantidade de ferramentas e portabilidade. Também mostramos como usar o VS 2015 ou 2017.
 
 ## [Windows ou Linux] Visual Studio Code
 
@@ -74,7 +73,7 @@ Contudo, nós nos retemos a recomendar e orientar as duas seguintes opções (es
 </details>
 .
 
-Baixe e instale [Visual Studio Community Edition](https://www.visualstudio.com/downloads/) versão 2015 ou 2017, levando em com conta que:
+Baixe e instale o [Visual Studio Community Edition](https://www.visualstudio.com/downloads/) versão 2015 ou 2017, levando em com conta que:
 
 <details>
 <summary>Se você escolher a 2015, vá no modo avançado e marque a opção "Visual C++";</summary>
@@ -82,7 +81,7 @@ Baixe e instale [Visual Studio Community Edition](https://www.visualstudio.com/d
 </details>
 
 <details>
-<summary>Se for com a 2017, ative "Desenvolvimento para desktop com C++" e tenha certeza que a opção "Ferramentas do Visual C++ para CMake" está selecionada.</summary>
+<summary>Se for com a 2017, ative "Desenvolvimento para desktop com C++" e tenha certeza de que a opção "Ferramentas do Visual C++ para CMake" está selecionada.</summary>
 <a href="http://i.imgur.com/FtLcIlu.jpg"><img src="http://i.imgur.com/FtLcIlu.jpg"/></a>
 </details>
 
@@ -95,34 +94,25 @@ Baixe e instale [Visual Studio Community Edition](https://www.visualstudio.com/d
 <a href="http://i.imgur.com/XUxmneJ.jpg"><img src="http://i.imgur.com/XUxmneJ.jpg"/></a>
 </details>
 
-
 <details>
-<summary>2. ((MEXER AQUI));</summary>
+<summary>2. ((MEXER AQUI)). Vai aparecer uma janela de erro;</summary>
 <a href=""><img src=""/></a>
-</details>
-
-<details>
-<summary>3. Vai aparecer uma janela de erro;</summary>
 <a href="http://i.imgur.com/hDU332s.jpg"><img src="http://i.imgur.com/hDU332s.jpg"/></a>
 </details>
 
 <details>
-<summary>4. Coloque a pasta common do seu Steam no campo "STEAM_COMMON" e aperte "Configure";</summary>
+<summary>3. Coloque a pasta common do seu Steam no campo "STEAM_COMMON" e aperte "Configure". Vai aparecer outra janela de erro;</summary>
 <a href="http://i.imgur.com/JaR4VC6.jpg"><img src="http://i.imgur.com/JaR4VC6.jpg"/></a>
-</details>
-
-<details>
-<summary>5. Vai aparecer outra janela de erro;</summary>
 <a href="http://i.imgur.com/b7yWft5.jpg"><img src="http://i.imgur.com/b7yWft5.jpg"/></a>
 </details>
 
 <details>
-<summary>6. Coloque a pasta "[...]\xercesc\install\cmake" em "XercesC_DIR", marque "USE_OPFOR" e aperte "Configure". Se quiser habilitar mais funcionalidades além das utilizadas no Hu3-Life, também selecione "USE_ANGELSCRIPT" (suporte a addons), "USE_AS_SQL" (banco de dados. Alerta: causa crashs aleatórios ao abrir o mod) e "USE_VGUI2" (HUD pode ser animado);</summary>
+<summary>4. Coloque a pasta "[...]\xercesc\install\cmake" em "XercesC_DIR", marque "USE_OPFOR" e aperte "Configure". Se quiser habilitar mais funcionalidades além das utilizadas no Hu3-Life, também selecione "USE_ANGELSCRIPT" (suporte a addons), "USE_AS_SQL" (banco de dados. Alerta: causa crashs aleatórios ao abrir o mod) e "USE_VGUI2" (HUD pode ser animado);</summary>
 <a href="http://i.imgur.com/eQL1XAO.jpg"><img src="http://i.imgur.com/eQL1XAO.jpg"/></a>
 </details>
 
 <details>
-<summary>7. No estado atual do mod, o CMake não encontra o caminho dos arquivos, a não ser no nosso sistema de compilação automático. É um problema upstream. Conserte manualmente, de forma semelhante ao que foi feito na screenshot;</summary>
+<summary>5. No estado atual do mod, o CMake não encontra o caminho dos arquivos (a não ser no nosso sistema de compilação automático). É um problema upstream... Conserte manualmente, de forma semelhante ao que foi feito na screenshot;</summary>
 .
 
 <b>Ruim:</b>
@@ -133,12 +123,12 @@ Baixe e instale [Visual Studio Community Edition](https://www.visualstudio.com/d
 
 <a href="http://i.imgur.com/rPnylJs.jpg"><img src="http://i.imgur.com/rPnylJs.jpg"/></a>
 
-<b>OBS:</b> se você ativou o "USE_VGUI2", no campo "vgui_DIR" coloque o arquivo "[...]\H3LEnhanced\projects_windows\source_sdk\vgui2\controls\Debug\vgui2_controls.lib". Note que ele não estará presente nessa pasta, só aparecendo após o projeto dele ser compilado. Também será necessário baixar o <a href="https://github.com/SamVanheer/HLEnhanced-Game">HLEnhanced-Game</a> e arrastar a pasta "ui" para o nosso mod.
+<b>OBS:</b> se você ativou o "USE_VGUI2", no campo "vgui_DIR" coloque o arquivo "[...]\H3LEnhanced\projects_windows\source_sdk\vgui2\controls\Debug\vgui2_controls.lib". Note que ele não estará presente nessa pasta, só aparecendo após o projeto dele ser compilado em passos posteriores desse guia. Também será necessário baixar o <a href="https://github.com/SamVanheer/HLEnhanced-Game">HLEnhanced-Game</a> e arrastar a pasta "ui" para o nosso mod.
 
 </details>
 
 <details>
-<summary>8. Aperte "Generate":</summary>
+<summary>6. Aperte "Generate":</summary>
 <a href="http://i.imgur.com/T1OG1zS.jpg"><img src="http://i.imgur.com/T1OG1zS.jpg"/></a>
 </details>
 
@@ -148,12 +138,12 @@ Abra a interface do CMake com o comando "cmake-qt-gui" ou com o executável de m
 
 Faça os mesmos procedimentos do Windows, mas:
 1. tendo em mente que obviamente você vai usar as pastas no formato e disposições do Linux;
-2. trocando o "specify the generator for this project:" do passo 2 por "CodeBlocks - Unix Makefiles";
-3. trocando os arquivos ".lib" do passo 7 por ".so.0" nas mesmas localidades; e
-4. Marcando "Advanced" e escrevendo "Release" em "CMAKE_BUIL_TYPE" além de "-m32" em "CMAKE_CXX_FLAGS" e "CMAKE_C_FLAGS".
+1. trocando o "specify the generator for this project:" do passo 2 por "CodeBlocks - Unix Makefiles";
+1. trocando os arquivos ".lib" do passo 5 por ".so.0", nas mesmas localidades; e
+1. Marcando "Advanced" e escrevendo "Release" em "CMAKE_BUIL_TYPE" além de "-m32" em "CMAKE_CXX_FLAGS" e "CMAKE_C_FLAGS".
 
 <details>
-<summary>Sua janela deve estar parecida com essa no final. ((MEXER AQUI))</summary>
+<summary>Sua janela deve ficar parecida com essa no final. ((MEXER AQUI))</summary>
 <a href="http://i.imgur.com/vzvVhfL.png"><img src="http://i.imgur.com/vzvVhfL.png"/></a>
 </details>
 
@@ -162,6 +152,10 @@ Faça os mesmos procedimentos do Windows, mas:
 ## [Windows ou Linux] Visual Studio Code
 
 ((MEXER AQUI))
+
+### Compilando
+
+### Depurando
 
 ## [Windows] Visual Studio Community Edition
 
@@ -197,7 +191,7 @@ Para depurar os erros no código através da interface do Visual Studio 2017, si
 </details>
 
 <details>
-<summary>2. Clique com o botão direito do mouse em "client" no explorador da solução e selecione "Properties". Na aba "Debugging", acerte "commands", "commands arguments" e "working directory" de forma parecida com a imagem seguinte. "hlenhanced" é o nome da pasta onde estava o mod, atualmente utilize "Hu3-Life_GitHub"; ((MEXER AQUI))</summary>
+<summary>2. Clique com o botão direito do mouse em "client" no explorador da solução e selecione "Properties". Na aba "Debugging", acerte "commands", "commands arguments" e "working directory" de forma parecida com a imagem seguinte. "hlenhanced" é o nome da pasta onde estava o mod, atualmente utilize "Hu3-Life_GitHub"; ((MEXER AQUI == Tirar também o final dessa frase))</summary>
 <a href="http://i.imgur.com/naei2VR.png"><img src="http://i.imgur.com/naei2VR.png"/></a>
 
 <a href="http://i.imgur.com/oFaRh6o.png"><img src="http://i.imgur.com/oFaRh6o.png"/></a>
