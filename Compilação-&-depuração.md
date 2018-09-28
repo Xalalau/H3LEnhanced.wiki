@@ -37,6 +37,8 @@ Por escrever.
 
 ## [Linux] Code::Blocks
 
+[![IDE](http://i.imgur.com/CLF9gGA.png)](http://i.imgur.com/CLF9gGA.png)
+
 1. Primeiro certifique-se de que as versões do gcc e do g++ são 5 ou superior, preferencialmente a 7. Caso elas estejam antigas, você terá que dar um jeito de atualizá-las:
 ```sh
 $ gcc --version
@@ -56,6 +58,8 @@ $ sudo apt-get install codeblocks codeblocks-contrib
 ```
 
 ## [Windows] Visual Studio Community Edition
+
+[![VS](http://i.imgur.com/hdtJw7y.jpg)](http://i.imgur.com/hdtJw7y.jpg)
 
 Baixe e instale [Visual Studio Community Edition](https://www.visualstudio.com/downloads/) versões 2015 ou 2017.
 
@@ -78,32 +82,38 @@ Vamos configurar o projeto.
 ## Windows
 
 <details>
-<summary>Digite o diretório do mod, indique a pasta do projeto e aperte "Configure";</summary>
+<summary>1. Digite o diretório do mod, indique a pasta do projeto e aperte "Configure";</summary>
 <a href="http://i.imgur.com/XUxmneJ.jpg"><img src="http://i.imgur.com/XUxmneJ.jpg"/></a>
 </details>
 
+
 <details>
-<summary>Vai aparecer uma janela de erro;</summary>
+<summary>2. ;</summary>
+<a href=""><img src=""/></a>
+</details>
+
+<details>
+<summary>3. Vai aparecer uma janela de erro;</summary>
 <a href="http://i.imgur.com/hDU332s.jpg"><img src="http://i.imgur.com/hDU332s.jpg"/></a>
 </details>
 
 <details>
-<summary>Coloque a pasta common do seu Steam no campo "STEAM_COMMON" e aperte "Configure";</summary>
+<summary>4. Coloque a pasta common do seu Steam no campo "STEAM_COMMON" e aperte "Configure";</summary>
 <a href="http://i.imgur.com/JaR4VC6.jpg"><img src="http://i.imgur.com/JaR4VC6.jpg"/></a>
 </details>
 
 <details>
-<summary>Vai aparecer outra janela de erro;</summary>
+<summary>5. Vai aparecer outra janela de erro;</summary>
 <a href="http://i.imgur.com/b7yWft5.jpg"><img src="http://i.imgur.com/b7yWft5.jpg"/></a>
 </details>
 
 <details>
-<summary>Coloque a pasta "[...]\xercesc\install\cmake" em "XercesC_DIR", marque "USE_OPFOR" e aperte "Configure". Se quiser habilitar mais funcionalidades além das utilizadas no Hu3-Life, também selecione "USE_ANGELSCRIPT" (=suporte a addons), "USE_AS_SQL" (=banco de dados // causa crashs aleatórios no início) e "USE_VGUI2" (=HUD pode ser animado);</summary>
+<summary>6. Coloque a pasta "[...]\xercesc\install\cmake" em "XercesC_DIR", marque "USE_OPFOR" e aperte "Configure". Se quiser habilitar mais funcionalidades além das utilizadas no Hu3-Life, também selecione "USE_ANGELSCRIPT" (=suporte a addons), "USE_AS_SQL" (=banco de dados // causa crashs aleatórios no início) e "USE_VGUI2" (=HUD pode ser animado);</summary>
 <a href="http://i.imgur.com/eQL1XAO.jpg"><img src="http://i.imgur.com/eQL1XAO.jpg"/></a>
 </details>
 
 <details>
-<summary>No estado atual do mod, o CMake não encontra o caminho dos arquivos. Conserte manualmente, de forma semelhante ao que foi feito;</summary>
+<summary>7. No estado atual do mod, o CMake não encontra o caminho dos arquivos. Conserte manualmente, de forma semelhante ao que foi feito;</summary>
 
 Ruim:
 
@@ -117,31 +127,23 @@ Bom:
 
 </details>
 
-<details>
-<summary>Aperte "Generate".</summary>
-<a href="http://i.imgur.com/T1OG1zS.jpg"><img src="http://i.imgur.com/T1OG1zS.jpg"/></a>
-</details>
+8. Aperte "Generate":
+
+[![VS](http://i.imgur.com/T1OG1zS.jpg)](http://i.imgur.com/T1OG1zS.jpg)
 
 ## Linux
 
-Abra a interface do cmake com o comando cmake-qt-gui ou com o executável de mesmo nome na pasta bin do arquivo que você baixou na parte de requisitos.
+Abra a interface do cmake com o comando "cmake-qt-gui" ou com o executável de mesmo nome na pasta "bin" do arquivo que você baixou na parte de requisitos.
 
-Faça o seguinte:
-- Digite as pastas do mod e do projeto;
-- Marque "*CodeBlocks - Unix Makefiles*" em "*specify the generator for this project:*";
-- Nesse ponto várias opções aparecerão vermelhas para você, não se assuste. Insira em "*STEAM_COMMON*" a pasta "*common*" do Steam contendo o HL1;
-- Selecione "*USE_OPFOR*", "*USE_ANGELSCRIPT*" e "*USE_AS_SQL"* (Obs: para evitar crashs no jogo não ative o USE_AS_SQL);
-- Em "*SDL2*" aponte o arquivo "*libSDL2-2.0.so.0*" do H3LEnhanced;
-- Marque "*Advanced*" e escreva "*Release*" em "*CMAKE_BUIL_TYPE*" e "*-m32*" em "*CMAKE_CXX_FLAGS*" e "*CMAKE_C_FLAGS*".
+Faça os mesmos procedimentos do Windows, apenas:
+1. acertando as pastas para o formato do Linux;
+2. trocando o "specify the generator for this project:" do passo 2 por "CodeBlocks - Unix Makefiles";
+3. trocando os ".lib" do passo 7 por ".so.0" nas mesmas localidades; e
+4. Marcando "Advanced" e escrevendo "Release" em "CMAKE_BUIL_TYPE" além de "-m32" em "CMAKE_CXX_FLAGS" e "CMAKE_C_FLAGS".
 
-<details>
-<summary>Sua janela deve estar parecida com essa, aperte "Generate".</summary>
-<a href="http://i.imgur.com/vzvVhfL.png"><img src="http://i.imgur.com/vzvVhfL.png"/></a>
-</details>
+Sua janela deve estar parecida com essa no final:
 
-
-
-
+[![VS](http://i.imgur.com/vzvVhfL.png)](http://i.imgur.com/vzvVhfL.png)
 
 
 # 5. Compilando e depurando
@@ -154,11 +156,12 @@ Por escrever.
 
 ### Compilando
 
-1) Abra o CodeBlocks para editar os arquivos e depois de um Build no projeto.
+<details>
+<summary>Abra o CodeBlocks para editar os arquivos e depois de um Build no projeto.</summary>
+<a href=""><img src=""/></a>
+</details>
 
-[![IDE](http://i.imgur.com/CLF9gGA.png)](http://i.imgur.com/CLF9gGA.png)
-
-As bibliotecas irão direto para a pasta do Hu3-Life_GitHub.
+As bibliotecas irão direto para as pastas do Hu3-Life_GitHub.
 
 ### Depurando
 
@@ -178,23 +181,13 @@ $ ~/.steam/bin32/steam-runtime/run.sh gdb --args ~/.steam/steam/steamapps/common
 
 ### Compilando
 
-1) Acesse a pasta do projeto e abra o arquivo de extensão ".sln";
-
 <details>
-<summary>Pasta</summary>
+<summary>Acesse a pasta do projeto e abra o arquivo de extensão ".sln";</summary>
 <a href="http://i.imgur.com/pCbFKbz.jpg"><img src="http://i.imgur.com/pCbFKbz.jpg"/></a>
 </details>
-.
-
-2) Agora a programação e o domínio da IDE são com você.
 
 <details>
-<summary>Interface</summary>
-<a href="http://i.imgur.com/hdtJw7y.jpg"><img src="http://i.imgur.com/hdtJw7y.jpg"/></a>
-</details>
-
-<details>
-<summary>Se você ativou o "USE_VGUI2", compile-o antes de tudo</summary>
+<summary>Se você ativou o "USE_VGUI2", compile-o antes de tudo;</summary>
 <a href="http://i.imgur.com/XWF0gTE.jpg"><img src="http://i.imgur.com/XWF0gTE.jpg"/></a>
 </details>
 
@@ -205,26 +198,27 @@ $ ~/.steam/bin32/steam-runtime/run.sh gdb --args ~/.steam/steam/steamapps/common
 
 ### Depurando
 
-Para depurar os erros no código através da interface do Visual Studio 2015, siga esses passos:
+Para depurar os erros no código através da interface do Visual Studio 2015 e de forma semelhante no 2017, siga esses passos:
 
-1) Compile o código em modo "debug":
+<details>
+<summary><b>1.</b> Compile o código em modo "debug";</summary>
+<a href="http://i.imgur.com/Gndk46a.png"><img src="http://i.imgur.com/Gndk46a.png"/></a>
+</details>
+<b>2.</b> Configure o projeto corretamente:
+<details>
+<summary><b>2.1</b> Clique com o botão direito do mouse em "client" no explorador da solução e selecione "Properties";</summary>
+<a href="http://i.imgur.com/naei2VR.png"><img src="http://i.imgur.com/naei2VR.png"/></a>
+</details>
+<details>
+<summary><b>2.2</b> Na aba "Debugging", acerte "commands", "commands arguments" e "working directory" de forma parecida com a imagem seguinte. "hlenhanced" é o nome da pasta onde estava o mod, atualmente utilize "Hu3-Life_GitHub";</summary>
+<a href="http://i.imgur.com/oFaRh6o.png"><img src="http://i.imgur.com/oFaRh6o.png"/></a>
+</details>
+<b>2.3</b> Repita o procedimento para o "hl" no explorador da solução.
+<details>
+<summary><b>3.</b> Execute o jogo no modo de depuração utilizando o botão "Local Windows Debugger" no topo da IDE.</summary>
+<a href="http://i.imgur.com/ABclaTp.png"><img src="http://i.imgur.com/ABclaTp.png"/></a>
+</details>
 
-[![Debug](http://i.imgur.com/Gndk46a.png)](http://i.imgur.com/Gndk46a.png)
+.
 
-2) Configure o projeto corretamente:
-
-- Clique com o botão direito do mouse em "client" no explorador da solução e selecione "Properties";
-
-[![Opções](http://i.imgur.com/naei2VR.png)](http://i.imgur.com/naei2VR.png)
-
-- Na aba "Debugging", acerte "commands", "commands arguments" e "working directory" de forma parecida com a imagem seguinte. "hlenhanced" é o nome da pasta onde estava o mod, atualmente utilize "Hu3-Life_GitHub";
-
-[![Janela de propriedades](http://i.imgur.com/oFaRh6o.png)](http://i.imgur.com/oFaRh6o.png)
-
-- Repita o procedimento para o "hl" no explorador da solução.
-
-3) Execute o jogo no modo de depuração utilizando o botão "Local Windows Debugger" no topo da IDE
-
-[![Debugger](http://i.imgur.com/ABclaTp.png)](http://i.imgur.com/ABclaTp.png)
-
-- Para manipulações mais elaboradas da depuração a fim de corrigir erros menos trágicos que crashs, procure por tutoriais na internet.
+Para manipulações mais elaboradas da depuração a fim de corrigir erros menos trágicos que crashs, procure por tutoriais na internet.
