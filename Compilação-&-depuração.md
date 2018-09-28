@@ -57,9 +57,7 @@ sudo apt install gcc-multilib g++-multilib
 
 # 3. Instalação da IDE
 
-Escolha o ambiente de desenvolvimento que você quiser desde que ele suporte projetos gerados pelo CMake e que tenha um compilador decente, mas nós recomendamos o **Visual Studio Code** devido a sua leveza, quantidade de ferramentas e portabilidade.
-
-Outro classicamente usado no HL1 é o VS Community, que é muito completo. Por isso o mostraremos nas versões 2015 e 2017.
+Escolha o ambiente de desenvolvimento que você quiser desde que ele suporte projetos gerados pelo CMake e que tenha um compilador decente. Nós recomendamos o Visual Studio Code devido a sua leveza, quantidade de ferramentas e portabilidade, mas é interessante usar o VS Community porque ele é completo e seus menus são mais bonitos e fáceis de navegar. Este só perde mesmo é no quesito peso, demorando para instalar e para abrir.
 
 Se você está no Linux, há a possibilidade de ignorar nossas recomendações e contar com os arquivos makefile e a forte integração do terminal para ter a liberdade de escolher o que quiser. Esses comandos bastam para compilar o H3LEnhanced: "*cd pasta_do_projeto*" e "*make*". Dois bons ambientes nessa situação seriam o [Atom](https://atom.io/) e o [Code::Blocks](http://www.codeblocks.org/). Se quiser algo além do terminal para gerir o Git, o [Git Cola](https://git-cola.github.io/) é uma ótima opção. E o debug pode ser feito pelo gdb.
 
