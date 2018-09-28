@@ -59,7 +59,7 @@ sudo apt install gcc-multilib g++-multilib
 
 Escolha o ambiente de desenvolvimento que você quiser desde que ele suporte projetos gerados pelo CMake.
 
-Contudo, nós nos retemos a recomendar **Visual Studio Code** devido a sua leveza, quantidade de ferramentas e portabilidade. Também mostramos como usar o VS 2015 ou 2017.
+Contudo, nós nos retemos a recomendar **Visual Studio Code** devido a sua leveza, quantidade de ferramentas e portabilidade. Também mostramos como usar o VS 2015 ou 2017, que são completos.
 
 ## [Windows ou Linux] Visual Studio Code
 
