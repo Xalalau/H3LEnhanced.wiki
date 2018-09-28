@@ -18,9 +18,9 @@ Xerces-c é uma biblioteca para leitura de arquivos xml, um requisito do Hu3-Lif
   - src
   - install
 
-1. Extraia o Xerces-c em **src** (todo o conteúdo diretamente);
+2. Extraia o Xerces-c em **src** (todo o conteúdo diretamente);
 
-1. Abra o Prompt de comando ou Terminal, vá até a pasta **build** usando o comando *cd* e configure o projeto com os comandos a seguir mudando as versões de compilador e pastas conforme o que você tem instalado:
+3. Abra o Prompt de comando ou Terminal, vá até a pasta **build** usando o comando *cd* e configure o projeto com os comandos a seguir mudando as versões de compilador e pastas conforme o que você tem instalado:
 
 - No Windows:
 ```batch
@@ -34,17 +34,17 @@ cd "/uma_pasta/xercesc/build"
 cmake -DCMAKE_INSTALL_PREFIX="/uma_pasta/xercesc/install" -DCMAKE_CXX_COMPILER="/usr/bin/g++-7" -DCMAKE_C_COMPILER="/usr/bin/gcc-7" -DCMAKE_CXX_FLAGS="-w -m32" -DCMAKE_C_FLAGS="-w -m32" -DBUILD_SHARED_LIBS=OFF -Dtranscoder=iconv "/uma_pasta/xercesc/src"
 ```
 
-1. Dê build no projeto:
+4. Dê build no projeto:
 ```bash
 cmake --build . --clean-first --config Release
 ```
 
-1. Mova a biblioteca e seus arquivos para na pasta **install**:
+5. Mova a biblioteca e seus arquivos para na pasta **install**:
 ```bash
 cmake --build . --target install --config Release
 ```
 
-1. Na pasta **install**, delete as pastas **bin** e **share**, que são desnecessárias;
+6. Na pasta **install**, delete as pastas **bin** e **share**, que são desnecessárias;
 
 Pronto! Volte para o guia principal de compilação e depuramento do Hu3-Life.
 
