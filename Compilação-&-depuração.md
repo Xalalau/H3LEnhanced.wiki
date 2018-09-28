@@ -1,4 +1,4 @@
-**IMPORTANTE** - Este arquivo está sendo atualizado para o código na branch Ultimate!! Muitas partes estão incompletas. Alipas, o momento atual é muito ruim para tentar compilar o Hu3, principalmente por causa do Xerces e de um crash que está ocorrendo no HUD.
+**IMPORTANTE** - Este arquivo está sendo atualizado para o código na branch Ultimate!! Muitas partes estão incompletas. Alipas, o momento atual é muito ruim para tentar compilar o Hu3, principalmente por causa do Xerces e de um crash que está ocorrendo no HUD. ((MEXER AQUI == Já está na hora de matar esse aviso))
 
 Após cumprir os requisitos, escolha a sua forma preferida para lidar com o projeto. Todos os símbolos de seta (⯈) são clicáveis e mostram ou escondem conteúdo.
 
@@ -52,22 +52,22 @@ $ sudo apt install gcc-multilib g++-multilib
 
 1. Usar versões diferentes do HL ou da GoldSource (como WON, Xash3D, NGHL, "pre-SteamPipe 2013 update" ou LAN/"Non-Steam") provavelmente resultará em crashs e bugs. Se você deseja compilar nosso código para um desses fins, tirando o pirata, terá que esperar ou se virar. Leia mais informações [aqui](https://github.com/SamVanheer/HLEnhanced/wiki/Compiling);
 
-1. Se você deseja compilar os arquivos no Mac, faça isso [olhando o nosso arquivo do Travis](https://github.com/Xalalau/H3LEnhanced/blob/master/.travis.yml), que gera bibliotecas experimentais para esse sistema com sucesso. Infelizmente não fornecemos tutoriais para esse caso. Leia mais informações [aqui](https://github.com/SamVanheer/HLEnhanced/wiki/Compiling);
+1. Se você deseja compilar os arquivos no Mac, faça isso [olhando o nosso arquivo do Travis](https://github.com/Xalalau/H3LEnhanced/blob/master/.travis.yml), que gera, com sucesso, bibliotecas experimentais para esse sistema. Nós não fornecemos tutoriais nesse caso. Leia mais informações [aqui](https://github.com/SamVanheer/HLEnhanced/wiki/Compiling);
 
 1. Ao nos referirmos a Windows e Linux, estamos falando do Windows 7 e 10 ou do Ubuntu 18.04 e seus derivados, como o Linux Mint 19.
 
 # 3. IDE
 
-Escolha o ambiente de desenvolvimento integrado que você se sentir mais confortável em usar. Recomendamos o **Visual Studio Code** devido sua leveza, quantidade de ferramentas e portabilidade. Uma opção não citada seria o Cold::Blocks, usávamos ele no Linux.
+Escolha o ambiente de desenvolvimento integrado que você se sentir mais confortável em usar. Recomendamos o **Visual Studio Code** devido sua leveza, quantidade de ferramentas e portabilidade. Uma opção não citada, para Linux apenas, seria o Cold::Blocks.
 
 ## [Windows ou Linux] Visual Studio Code
 
-Por escrever.
+((MEXER AQUI))
 
 ## [Windows] Visual Studio Community Edition
 
 <details>
-<summary>Clique aqui para ver a interface.</summary>
+<summary>Clique aqui para ver a interface. ((MEXER AQUI))</summary>
 <a href="http://i.imgur.com/hdtJw7y.jpg"><img src="http://i.imgur.com/hdtJw7y.jpg"/></a>
 </details>
 .
@@ -86,7 +86,7 @@ Baixe e instale [Visual Studio Community Edition](https://www.visualstudio.com/d
 
 # 4. CMake
 
-Vamos configurar o projeto!
+((MEXER AQUI))
 
 ## Windows
 
@@ -97,7 +97,7 @@ Vamos configurar o projeto!
 
 
 <details>
-<summary>2. ;</summary>
+<summary>2. ((MEXER AQUI));</summary>
 <a href=""><img src=""/></a>
 </details>
 
@@ -117,7 +117,7 @@ Vamos configurar o projeto!
 </details>
 
 <details>
-<summary>6. Coloque a pasta "[...]\xercesc\install\cmake" em "XercesC_DIR", marque "USE_OPFOR" e aperte "Configure". Se quiser habilitar mais funcionalidades além das utilizadas no Hu3-Life, também selecione "USE_ANGELSCRIPT" (=suporte a addons), "USE_AS_SQL" (=banco de dados // causa crashs aleatórios no início) e "USE_VGUI2" (=HUD pode ser animado);</summary>
+<summary>6. Coloque a pasta "[...]\xercesc\install\cmake" em "XercesC_DIR", marque "USE_OPFOR" e aperte "Configure". Se quiser habilitar mais funcionalidades além das utilizadas no Hu3-Life, também selecione "USE_ANGELSCRIPT" (suporte a addons), "USE_AS_SQL" (banco de dados. Alerta: causa crashs aleatórios ao abrir o mod) e "USE_VGUI2" (HUD pode ser animado);</summary>
 <a href="http://i.imgur.com/eQL1XAO.jpg"><img src="http://i.imgur.com/eQL1XAO.jpg"/></a>
 </details>
 
@@ -153,7 +153,7 @@ Faça os mesmos procedimentos do Windows, mas:
 4. Marcando "Advanced" e escrevendo "Release" em "CMAKE_BUIL_TYPE" além de "-m32" em "CMAKE_CXX_FLAGS" e "CMAKE_C_FLAGS".
 
 <details>
-<summary>Sua janela deve estar parecida com essa no final.</summary>
+<summary>Sua janela deve estar parecida com essa no final. ((MEXER AQUI))</summary>
 <a href="http://i.imgur.com/vzvVhfL.png"><img src="http://i.imgur.com/vzvVhfL.png"/></a>
 </details>
 
@@ -161,7 +161,7 @@ Faça os mesmos procedimentos do Windows, mas:
 
 ## [Windows ou Linux] Visual Studio Code
 
-Por escrever.
+((MEXER AQUI))
 
 ## [Windows] Visual Studio Community Edition
 
@@ -183,7 +183,7 @@ Por escrever.
 </details>
 
 <details>
-<summary>4. Mande compilar.</summary>
+<summary>4. Mande compilar. ((MEXER AQUI))</summary>
 <a href=""><img src=""/></a>
 </details>
 
@@ -192,33 +192,33 @@ Por escrever.
 Para depurar os erros no código através da interface do Visual Studio 2017, siga esses passos:
 
 <details>
-<summary>1. Compile o código em modo "debug";</summary>
+<summary>1. Compile o código em modo "debug"; ((MEXER AQUI == Interface de VS 2017))</summary>
 <a href="http://i.imgur.com/Gndk46a.png"><img src="http://i.imgur.com/Gndk46a.png"/></a>
 </details>
 
 <details>
-<summary>2. Clique com o botão direito do mouse em "client" no explorador da solução e selecione "Properties". Na aba "Debugging", acerte "commands", "commands arguments" e "working directory" de forma parecida com a imagem seguinte. "hlenhanced" é o nome da pasta onde estava o mod, atualmente utilize "Hu3-Life_GitHub";</summary>
+<summary>2. Clique com o botão direito do mouse em "client" no explorador da solução e selecione "Properties". Na aba "Debugging", acerte "commands", "commands arguments" e "working directory" de forma parecida com a imagem seguinte. "hlenhanced" é o nome da pasta onde estava o mod, atualmente utilize "Hu3-Life_GitHub"; ((MEXER AQUI))</summary>
 <a href="http://i.imgur.com/naei2VR.png"><img src="http://i.imgur.com/naei2VR.png"/></a>
 
 <a href="http://i.imgur.com/oFaRh6o.png"><img src="http://i.imgur.com/oFaRh6o.png"/></a>
 </details>
 
 <details>
-<summary>3. Repita o passo anterior para "hl", no explorador da solução;</summary>
+<summary>3. Repita o passo anterior para "hl", no explorador da solução; ((MEXER AQUI))</summary>
 <a href=""><img src=""/></a>
 </details>
 
 <details>
-<summary>4. Crie pontos de parada no código;</summary>
+<summary>4. Crie pontos de parada no código; ((MEXER AQUI))</summary>
 <a href=""><img src=""/></a>
 </details>
 
 <details>
-<summary>5. Execute o jogo no modo de depuração utilizando o botão "Local Windows Debugger" no topo da IDE.</summary>
+<summary>5. Execute o jogo no modo de depuração utilizando o botão "Local Windows Debugger" no topo da IDE. ((MEXER AQUI))</summary>
 <a href="http://i.imgur.com/ABclaTp.png"><img src="http://i.imgur.com/ABclaTp.png"/></a>
 </details>
 
 <details>
-<summary>6. Avalie os estados do jogo na memória utilizando a IDE.</summary>
+<summary>6. Avalie os estados do jogo na memória utilizando a IDE. ((MEXER AQUI))</summary>
 <a href=""><img src=""/></a>
 </details>
