@@ -1,4 +1,4 @@
-**IMPORTANTE** - Este arquivo está sendo atualizado para o código na branch Ultimate!! Muitas partes estão incompletas. Alipas, o momento atual é muito ruim para tentar compilar o Hu3, principalmente por causa do Xerces e de um crash que está ocorrendo no HUD. ((MEXER AQUI == Já está na hora de matar esse aviso))
+**IMPORTANTE** - Este arquivo está sendo atualizado para o código na branch Ultimate!! Muitas partes estão incompletas. Alipas, o momento atual é muito ruim para tentar compilar o Hu3, principalmente por causa do Xerces e de um crash que está ocorrendo no HUD. ((MEXER AQUI == Já está na hora de matar esse aviso terminando as mudanças))
 
 Após cumprir os requisitos, escolha a sua forma preferida para lidar com o projeto. Todos os símbolos de seta (⯈) são clicáveis e mostram ou escondem conteúdo.
 
