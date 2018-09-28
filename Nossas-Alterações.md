@@ -19,9 +19,9 @@ Commits:
 
 # ![lupa](http://i.imgur.com/rzWQeHm.png) Modificações do Hu3-Life
 <div style="padding-left:10px">
-Este documento é uma segunda forma de observar os commits do projeto, isso ajuda muito na sua compreensão.
+Bem-vindo ao arquivo de commits do H3LEnhanced! Essa é uma segunda forma de observar nossas mudanças, o que ajuda muito na compreensão do projeto e navegação pelo código.
 
-No geral, estamos agrupando alfabeticamente as modificações sob títulos como "NPCs", "Comandos", "Armas", etc., todos precedidos do caractere "▶", onde as seguintes informações podem ser vistas mediante clique com o mouse: uma breve descrição, uma lista com os arquivos alterados, outra com os commits em ordem do mais novo para o mais antigo e mais quaisquer série de dados que consideremos relevantes. 
+Aqui nós estamos agrupando nossas alterações alfabeticamente sob títulos como "NPCs", "Comandos", "Armas", etc., todas precedidas do caractere "▶", que é clicável e esconde ou mostra informações. Estas costumam ser uma breve descrição, uma lista com os arquivos alterados e outra com os commits em ordem do mais novo para o mais antigo. De acordo com a necessidade, mais anotações são feitas em mais campos.
 
 Fique à vontade para ler e explorar essa hu3ragem!
 </div>
