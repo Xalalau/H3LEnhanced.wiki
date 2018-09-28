@@ -36,12 +36,12 @@ cmake -DCMAKE_INSTALL_PREFIX="/uma_pasta/xercesc/install" -DCMAKE_CXX_COMPILER="
 
 1. Dê build no projeto:
 ```bash
-cmake --build . --clean-first
+cmake --build . --clean-first --config Release
 ```
 
 1. Mova a biblioteca e seus arquivos para na pasta **install**:
 ```bash
-cmake --build . --target install
+cmake --build . --target install --config Release
 ```
 
 1. Na pasta **install**, delete as pastas **bin** e **share**, que são desnecessárias;
