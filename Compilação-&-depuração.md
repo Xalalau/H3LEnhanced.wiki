@@ -156,7 +156,7 @@ e, marcando "Advanced", escreva:
 1. "CMAKE_C_FLAGS" ------- "-m32 -fno-strict-overflow -w".
 
 <details>
-<summary>**Sua janela deve ficar parecida com essa no final.**</summary>
+<summary><b>Sua janela deve ficar parecida com essa no final.</b></summary>
 <a href="https://i.imgur.com/skBpuX7.png"><img src="https://i.imgur.com/skBpuX7.png"/></a>
 </details>
 .
