@@ -58,7 +58,7 @@ $ sudo apt install gcc-multilib g++-multilib
 
 # 3. IDE
 
-Escolha o ambiente de desenvolvimento que você se sentir mais confortável em usar. Recomendamos o **Visual Studio Code** devido sua leveza, quantidade de ferramentas e portabilidade. Uma opção não citada, para Linux apenas, seria o Cold::Blocks.
+Escolha o ambiente de desenvolvimento que você se sentir mais confortável em usar. Recomendamos o **Visual Studio Code** devido sua leveza, quantidade de ferramentas e portabilidade. Uma opção não citada seria o Cold::Blocks.
 
 ## [Windows ou Linux] Visual Studio Code
 
