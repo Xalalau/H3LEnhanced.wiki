@@ -50,11 +50,11 @@ $ sudo apt install gcc-multilib g++-multilib
 
 1. Utilizamos as subpastas "...\H3LEnhanced\projects_windows" e ".../H3LEnhanced/projects_linux" para guardar os nossos projetos; o Git está configurado para ignorá-las. Sugerimos que você também utilize essa estrutura;
 
-2. Usar versões diferentes do HL ou da GoldSource (como WON, Xash3D, NGHL, "pre-SteamPipe 2013 update" ou LAN/pirata/"Non-Steam") provavelmente resultará em crashs e bugs;
+1. Usar versões diferentes do HL ou da GoldSource (como WON, Xash3D, NGHL, "pre-SteamPipe 2013 update" ou LAN/"Non-Steam") provavelmente resultará em crashs e bugs. Se você deseja compilar nosso código para um desses fins, tirando o pirata, terá que esperar ou se virar. Leia mais informações [aqui](https://github.com/SamVanheer/HLEnhanced/wiki/Compiling);
 
-3. Se você deseja compilar os arquivos no Mac ou utilizar uma engine diferente da GoldSource, terá que esperar. No momento essas ações ainda não são completamente possíveis (27/09/18). Leia mais informações [aqui](https://github.com/SamVanheer/HLEnhanced/wiki/Compiling);
+1. Se você deseja compilar os arquivos no Mac, faça isso [olhando o nosso arquivo do Travis](https://github.com/Xalalau/H3LEnhanced/blob/master/.travis.yml), que gera bibliotecas experimentais para esse sistema com sucesso. Infelizmente não fornecemos tutoriais para esse caso. Leia mais informações [aqui](https://github.com/SamVanheer/HLEnhanced/wiki/Compiling);
 
-4. Ao nos referirmos a Windows e Linux, estamos falando do Windows 7 e 10 ou do Ubuntu 18.04 e seus derivados, como o Linux Mint 19.
+1. Ao nos referirmos a Windows e Linux, estamos falando do Windows 7 e 10 ou do Ubuntu 18.04 e seus derivados, como o Linux Mint 19.
 
 # 3. IDE
 
@@ -183,7 +183,7 @@ Por escrever.
 </details>
 
 <details>
-<summary>4. Mande compilar;</summary>
+<summary>4. Mande compilar.</summary>
 <a href=""><img src=""/></a>
 </details>
 
@@ -197,7 +197,7 @@ Para depurar os erros no código através da interface do Visual Studio 2017, si
 </details>
 
 <details>
-<summary>2.> Clique com o botão direito do mouse em "client" no explorador da solução e selecione "Properties". Na aba "Debugging", acerte "commands", "commands arguments" e "working directory" de forma parecida com a imagem seguinte. "hlenhanced" é o nome da pasta onde estava o mod, atualmente utilize "Hu3-Life_GitHub";</summary>
+<summary>2. Clique com o botão direito do mouse em "client" no explorador da solução e selecione "Properties". Na aba "Debugging", acerte "commands", "commands arguments" e "working directory" de forma parecida com a imagem seguinte. "hlenhanced" é o nome da pasta onde estava o mod, atualmente utilize "Hu3-Life_GitHub";</summary>
 <a href="http://i.imgur.com/naei2VR.png"><img src="http://i.imgur.com/naei2VR.png"/></a>
 
 <a href="http://i.imgur.com/oFaRh6o.png"><img src="http://i.imgur.com/oFaRh6o.png"/></a>
