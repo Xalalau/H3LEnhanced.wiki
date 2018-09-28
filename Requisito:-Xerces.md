@@ -47,3 +47,21 @@ cmake --build . --target install --config Release
 1. Na pasta **install**, delete as pastas **bin** e **share**, que são desnecessárias;
 
 Pronto! Volte para o guia principal de compilação e depuramento do Hu3-Life.
+
+
+---
+
+# RASCUNHO
+
+Evitar o erro "*XercesCConfig.cmake, version: 3.2.0 (32bit)*":
+
+Abra o XercesCConfigVersion.cmake e mude
+```
+  set(PACKAGE_VERSION "${PACKAGE_VERSION} (${installedBits}bit)")
+  set(PACKAGE_VERSION_UNSUITABLE TRUE)
+```
+para
+```
+  set(PACKAGE_VERSION "${PACKAGE_VERSION}")
+  set(PACKAGE_VERSION_UNSUITABLE FALSE)
+```
