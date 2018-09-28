@@ -88,8 +88,6 @@ Baixe e instale [Visual Studio Community Edition](https://www.visualstudio.com/d
 
 # 4. Configurando com CMake
 
-((MEXER AQUI))
-
 ## Windows
 
 <details>
