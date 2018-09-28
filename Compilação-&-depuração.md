@@ -87,6 +87,8 @@ Baixe e instale o [Visual Studio Community Edition](https://www.visualstudio.com
 
 # 4. Configurando com CMake
 
+Nesse momento do mod o CMake só está 100% automatizado via sistema de build integrado, e isso é devido a bugs do repositório upstream. Enquanto aguardamos consertos ou não decidimos investigar os problemas, para gerar os projetos só nos resta o modo meio manual a seguir.
+
 ## Windows
 
 <details>
@@ -136,16 +138,34 @@ Baixe e instale o [Visual Studio Community Edition](https://www.visualstudio.com
 
 Abra a interface do CMake com o comando "cmake-qt-gui" ou com o executável de mesmo nome na pasta "bin" do .zip que você baixou na parte de requisitos.
 
-Faça os mesmos procedimentos do Windows, mas:
-1. tendo em mente que obviamente você vai usar as pastas no formato e disposições do Linux;
-1. trocando o "specify the generator for this project:" do passo 2 por "CodeBlocks - Unix Makefiles";
-1. trocando os arquivos ".lib" do passo 5 por ".so.0", nas mesmas localidades; e
-1. Marcando "Advanced" e escrevendo "Release" em "CMAKE_BUIL_TYPE" além de "-m32" em "CMAKE_CXX_FLAGS" e "CMAKE_C_FLAGS".
+Faça os mesmos procedimentos do Windows, mas troque:
+1. no passo 2:
+   1. "specify the generator for this project:" ------- "Unix Makefiles";
+   1. "CMAKE_BUIL_TYPE" ------- "Release".
+1. no passo 4:
+   1. "XercesC_DIR" ------- "/Alguma/Pasta/xercesc/install/lib/cmake/XercesC";
+1. No passo 5:
+   1. "SDL2_DIR" ------- "/Alguma/Pasta/H3LEnhanced/external/SDL2/lib/libSDL2-2.0.so.0;"
+   1. "tier0_DIR" ------- "/Alguma/Pasta/H3LEnhanced/lib/public/libtier0.so;"
+   1. "vgui_DIR" ------- "/Alguma/Pasta/H3LEnhanced/lib/public/vgui.so;"
+   1. "vtslib_DIR" ------- "/Alguma/Pasta/H3LEnhanced/lib/public/libvstdlib.so."
+
+e, marcando "Advanced", escreva:
+
+1. "CMAKE_C_FLAGS" ------- "-m32 -fno-strict-overflow -w";
+1. "CMAKE_C_FLAGS" ------- "-m32 -fno-strict-overflow -w".
 
 <details>
-<summary>Sua janela deve ficar parecida com essa no final. ((MEXER AQUI))</summary>
-<a href="http://i.imgur.com/vzvVhfL.png"><img src="http://i.imgur.com/vzvVhfL.png"/></a>
+<summary>Sua janela deve ficar parecida com essa no final.</summary>
+<a href="https://i.imgur.com/skBpuX7.png"><img src="https://i.imgur.com/skBpuX7.png"/></a>
 </details>
+.
+
+**Nota 1**: se ficar aparecendo um erro no campo "VGUI1", coloque o valor "/Alguma/Pasta/H3LEnhanced/lib/public/vgui.so" e mande configurar de novo;
+
+**Nota 2**: quando você quiser compilar para debug, escreva "Debug" no campo "CMAKE_BUIL_TYPE" e gere novos arquivos de projeto;
+
+**Nota 3**: ignore os campos "XercesC_INCLUDE_DIR", "XercesC_LIBRARY_DEBUG" e "XercesC_LIBRARY_RELEASE".
 
 # 5. Compilando e depurando
 
