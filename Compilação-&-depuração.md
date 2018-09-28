@@ -9,49 +9,57 @@ Para mais detalhes, veja as instruções no repositório upstream:
 
 Contudo, recomendamos fortemente que você siga as nossas explicações, pois elas são muito mais passo-a-passo.
 
-# Requerimentos
+# 1. Requisitos
 
 - [Half-Life 1](http://store.steampowered.com/app/70/) comprado e instalado no Steam;
 - [Hu3-Life_GitHub](https://github.com/xalalau/H3LEnhanced/wiki/Downloads-~--Testes) extraído e posicionado dentro do HL1;
 - [CMake](https://cmake.org/) 3.11.4 ou superior instalado;
-- Xerces-c versão 3.2.0 (Incluída no mod. [Clique aqui](https://github.com/Xalalau/H3LEnhanced/wiki/Requisito:-Xerces) caso precise recompilar);
+- Xerces-c 3.2.0 (Incluído no mod. [Clique aqui](https://github.com/Xalalau/H3LEnhanced/wiki/Requisito:-Xerces) caso precise recompilar);
 - [H3LEnhanced](https://github.com/xalalau/H3LEnhanced) em uma pasta clonado ou extraído do zip.
 
-# Considerações
+# 2. Considerações
 
-1) Acerca do último item logo acima, criamos uma pasta "H3LEnhanced" para armazenar o código fonte e as subpastas "...\H3LEnhanced\projects_windows" e ".../H3LEnhanced/projects_linux" para guardar os projetos. Estas duas são importantes porque o Git está configurado para ignorá-las. Sugerimos que você utilize essa estrutura.
+1. Acerca do último item logo acima, criamos uma pasta "H3LEnhanced" para armazenar o código fonte e as subpastas "...\H3LEnhanced\projects_windows" e ".../H3LEnhanced/projects_linux" para guardar os projetos. Estas duas são importantes porque o Git está configurado para ignorá-las. Sugerimos que você utilize essa estrutura.
 
-2) Usar versões diferentes do HL ou da GoldSource (como WON, Xash3D, NGHL, "pre-SteamPipe 2013 update" ou LAN/pirata/"Non-Steam") provavelmente resultará em crashs e bugs.
+2. Usar versões diferentes do HL ou da GoldSource (como WON, Xash3D, NGHL, "pre-SteamPipe 2013 update" ou LAN/pirata/"Non-Steam") provavelmente resultará em crashs e bugs.
 
-3) Se você deseja compilar os arquivos no Mac ou utilizar uma engine diferente da GoldSource, terá que esperar. No momento essas ações ainda não são completamente possíveis (27/09/18). Leia mais informações [aqui](https://github.com/SamVanheer/HLEnhanced/wiki/Compiling).
+3. Se você deseja compilar os arquivos no Mac ou utilizar uma engine diferente da GoldSource, terá que esperar. No momento essas ações ainda não são completamente possíveis (27/09/18). Leia mais informações [aqui](https://github.com/SamVanheer/HLEnhanced/wiki/Compiling);
 
+4. Ao nos referirmos a Windows e Linux, estamos falando do Windows 7 e 10 ou do Ubuntu 16.04 e 18.04 e seus derivados, como o Linux Mint 19.
 
+# 3. IDE
 
+Escolha a que você se sentir mais confortável em usar, mas recomendamos o **Visual Studio Code** devido sua leveza, quantidade de ferramentas e portabilidade.
 
+## [Windows ou Linux] Visual Studio Code
 
+Por escrever.
 
-# Windows ou Linux com Visual Studio Code
+## [Linux] Code::Blocks
 
-<details>
-<summary>Clique aqui</summary>
+1. Primeiro certifique-se de que as versões do gcc e do g++ são 5 ou superior, preferencialmente a 7. Caso elas estejam antigas, você terá que dar um jeito de atualizá-las:
+```sh
+$ gcc --version
+$ g++ --version
+```
 
-Ainda não temos nada aqui.
+2. Instale os pacotes gcc-multilib e g++-multilib para compatibilidade com 32 bis:
+```sh
+$ sudo apt install gcc-multilib g++-multilib
+```
 
-</details>
+3. Instale o [CodeBlocks](http://www.codeblocks.org/downloads/26):
+```sh
+$ sudo add-apt-repository ppa:damien-moore/codeblocks-stable
+$ sudo apt-get update
+$ sudo apt-get install codeblocks codeblocks-contrib
+```
 
+## [Windows] Visual Studio Community Edition
 
+Baixe e instale [Visual Studio Community Edition](https://www.visualstudio.com/downloads/) versões 2015 ou 2017.
 
-
-
-
-# Windows com Visual Studio Community Edition 2015 ou 2017
-
-<details>
-<summary>Clique aqui</summary>
-
-## Compilando
-
-1) Baixe e instale [Visual Studio Community Edition](https://www.visualstudio.com/downloads/). Se for o 2015, vá no modo avançado e marque a opção "Visual C++", mas se for o 2017, ative "Desenvolvimento para desktop com C++" e tenha certeza que a opção "Ferramentas do Visual C++ para CMake" está selecionada;
+Se você escolher a 2015, vá no modo avançado e marque a opção "Visual C++", mas se for com a 2017, ative "Desenvolvimento para desktop com C++" e tenha certeza que a opção "Ferramentas do Visual C++ para CMake" está selecionada:
 
 <details>
 <summary>2015</summary>
@@ -62,9 +70,12 @@ Ainda não temos nada aqui.
 <summary>2017</summary>
 <a href="http://i.imgur.com/FtLcIlu.jpg"><img src="http://i.imgur.com/FtLcIlu.jpg"/></a>
 </details>
-.
 
-2) Vamos usar o CMake.
+# 4. CMake
+
+Vamos configurar o projeto.
+
+## Windows
 
 <details>
 <summary>Digite o diretório do mod, indique a pasta do projeto e aperte "Configure";</summary>
@@ -110,9 +121,64 @@ Bom:
 <summary>Aperte "Generate".</summary>
 <a href="http://i.imgur.com/T1OG1zS.jpg"><img src="http://i.imgur.com/T1OG1zS.jpg"/></a>
 </details>
-.
 
-3) Acesse a pasta do projeto e abra o arquivo de extensão ".sln";
+## Linux
+
+Abra a interface do cmake com o comando cmake-qt-gui ou com o executável de mesmo nome na pasta bin do arquivo que você baixou na parte de requisitos.
+
+Faça o seguinte:
+- Digite as pastas do mod e do projeto;
+- Marque "*CodeBlocks - Unix Makefiles*" em "*specify the generator for this project:*";
+- Nesse ponto várias opções aparecerão vermelhas para você, não se assuste. Insira em "*STEAM_COMMON*" a pasta "*common*" do Steam contendo o HL1;
+- Selecione "*USE_OPFOR*", "*USE_ANGELSCRIPT*" e "*USE_AS_SQL"* (Obs: para evitar crashs no jogo não ative o USE_AS_SQL);
+- Em "*SDL2*" aponte o arquivo "*libSDL2-2.0.so.0*" do H3LEnhanced;
+- Marque "*Advanced*" e escreva "*Release*" em "*CMAKE_BUIL_TYPE*" e "*-m32*" em "*CMAKE_CXX_FLAGS*" e "*CMAKE_C_FLAGS*".
+
+<details>
+<summary>Sua janela deve estar parecida com essa, aperte "Generate".</summary>
+<a href="http://i.imgur.com/vzvVhfL.png"><img src="http://i.imgur.com/vzvVhfL.png"/></a>
+</details>
+
+
+
+
+
+
+# 5. Compilando e depurando
+
+## [Windows ou Linux] Visual Studio Code
+
+Por escrever.
+
+## [Linux] CodeBlocks
+
+### Compilando
+
+1) Abra o CodeBlocks para editar os arquivos e depois de um Build no projeto.
+
+[![IDE](http://i.imgur.com/CLF9gGA.png)](http://i.imgur.com/CLF9gGA.png)
+
+As bibliotecas irão direto para a pasta do Hu3-Life_GitHub.
+
+### Depurando
+
+- Para que a sua compilação gere arquivos em modo depuração de erros, siga os mesmos passos da seção acima mas escrevendo "*Debug*" em "*CMAKE_BUIL_TYPE*";
+- Agora preferimos rodar o jogo dessa forma: abra o Steam e, assumindo que você usa os diretórios padrões, utilize os seguintes comandos em um terminal do sistema:
+
+```sh
+$ cd ~/.steam/steam/steamapps/common/Half-Life
+$ ~/.steam/bin32/steam-runtime/run.sh gdb --args ~/.steam/steam/steamapps/common/Half-Life/hl_linux -game hlenhanced -dev -console
+(gdb) run
+(gdb) quit
+````
+
+- Se ocorrerem crashs o adb vai informar qual foi o arquivo e a função onde os erros estão presentes. Para manipulações mais elaboradas deste a fim de corrigir erros menos trágicos que travamentos, procure por tutoriais na internet.
+
+## [Windows] Visual Studio Community Edition
+
+### Compilando
+
+1) Acesse a pasta do projeto e abra o arquivo de extensão ".sln";
 
 <details>
 <summary>Pasta</summary>
@@ -120,7 +186,7 @@ Bom:
 </details>
 .
 
-4) Agora a programação e o domínio da IDE são com você.
+2) Agora a programação e o domínio da IDE são com você.
 
 <details>
 <summary>Interface</summary>
@@ -137,8 +203,7 @@ Bom:
 <a href="http://i.imgur.com/kPa5nWS.jpg"><img src="http://i.imgur.com/kPa5nWS.jpg"/></a>
 </details>
 
-## Depurando
-
+### Depurando
 
 Para depurar os erros no código através da interface do Visual Studio 2015, siga esses passos:
 
@@ -163,86 +228,3 @@ Para depurar os erros no código através da interface do Visual Studio 2015, si
 [![Debugger](http://i.imgur.com/ABclaTp.png)](http://i.imgur.com/ABclaTp.png)
 
 - Para manipulações mais elaboradas da depuração a fim de corrigir erros menos trágicos que crashs, procure por tutoriais na internet.
-
-</details>
-
-
-
-
-
-
-# Linux com o CodeBlocks e dbg
-
-<details>
-<summary>Clique aqui</summary>
-
-## Compilando
-
-Nesses passos nós começamos utilizando o Linux Mint 18.1 x86_64 e depois fomos para o Lubuntu 17.04 x86_64, que são derivados do Ubuntu. Iremos usar terminal, CMake e CodeBlocks.
-
-1) Primeiramente, você poderá baixar o projeto de forma rápida com esse comando:
-```sh
-$ git clone https://github.com/xalalau/H3LEnhanced.git
-````
-
-2) Agora certifique-se que as versões do gcc e do g++  são 5 ou superior:
-```sh
-$ gcc --version
-$ g++ --version
-````
-Caso eles estejam antigos, você terá que atualizá-los.
-
-3) Instale os pacotes gcc-multilib e g++-multilib para compatibilidade com 32 bis:
-```sh
-$ sudo apt install gcc-multilib g++-multilib
-````
-
-4) Instale o [CodeBlocks](http://www.codeblocks.org/downloads/26):
-```sh
-$ sudo add-apt-repository ppa:damien-moore/codeblocks-stable
-$ sudo apt-get update
-$ sudo apt-get install codeblocks codeblocks-contrib
-````
-
-5) Assim como no Windows, esse projeto também é gerado por CMake. Apesar de poder estar desatualizada, você pode instalar a sua versão com interface pelo terminal. Rode esses comandos:
-```sh
-$ sudo apt install cmake-qt-gui
-$ cmake-qt-gui --version
-````
-O output do segundo comando não pode ser inferior a 3.1.6, como especificado no início desta página. Caso isso ocorra, baixe e use a versão atualizada [daqui](https://cmake.org/) (Basta extrair o zip em qualquer pasta. A interface fica em "bin", é o arquivo com "gui" no nome).
-
-6) Agora, com o CMake aberto, vamos fazer cada passo seguinte apertando "Configure" ao terminá-los:
-- Digite as pastas do mod e do projeto;
-- Marque "*CodeBlocks - Unix Makefiles*" em "*specify the generator for this project:*";
-- Nesse ponto várias opções aparecerão vermelhas para você, não se assuste. Insira em "*STEAM_COMMON*" a pasta "*common*" do Steam contendo o HL1;
-- Selecione "*USE_OPFOR*", "*USE_ANGELSCRIPT*" e "*USE_AS_SQL"* (Obs: para evitar crashs no jogo não ative o USE_AS_SQL);
-- Em "*SDL2*" aponte o arquivo "*libSDL2-2.0.so.0*" do H3LEnhanced;
-- Marque "*Advanced*" e escreva "*Release*" em "*CMAKE_BUIL_TYPE*" e "*-m32*" em "*CMAKE_CXX_FLAGS*" e "*CMAKE_C_FLAGS*".
-
-Sua janela deve estar parecida com essa: 
-
-[![CMake Linux](http://i.imgur.com/vzvVhfL.png)](http://i.imgur.com/vzvVhfL.png)
-
-Aperte "Generate".
-
-7) Por fim, abra o CodeBlocks para editar os arquivos e depois de um Build no projeto.
-
-[![IDE](http://i.imgur.com/CLF9gGA.png)](http://i.imgur.com/CLF9gGA.png)
-
-As bibliotecas irão direto para a pasta do Hu3-Life_GitHub.
-
-## Depurando
-
-- Para que a sua compilação gere arquivos em modo depuração de erros, siga os mesmos passos da seção acima mas escrevendo "*Debug*" em "*CMAKE_BUIL_TYPE*";
-- Agora preferimos rodar o jogo dessa forma: abra o Steam e, assumindo que você usa os diretórios padrões, utilize os seguintes comandos em um terminal do sistema:
-
-```sh
-$ cd ~/.steam/steam/steamapps/common/Half-Life
-$ ~/.steam/bin32/steam-runtime/run.sh gdb --args ~/.steam/steam/steamapps/common/Half-Life/hl_linux -game hlenhanced -dev -console
-(gdb) run
-(gdb) quit
-````
-
-- Se ocorrerem crashs o adb vai informar qual foi o arquivo e a função onde os erros estão presentes. Para manipulações mais elaboradas deste a fim de corrigir erros menos trágicos que travamentos, procure por tutoriais na internet.
-
-</details>
