@@ -1,3 +1,5 @@
+**Nota**: essa organização precisa ser melhorada! Temos que redistribuir os arquivos, tirar o mod de dentro do SDK (fazer um repositório?), renovar as formas de atualização (recomendar o git?) e melhorar o texto. As explicações estão ruins.
+
 ### Introdução
 
 Aqui você encontra separadamente o nosso SDK, que é uma base geral contendo o material necessário para rodar as nossas modificações e criar tudo o que se quiser, e os arquivos de _Client.*_ com _hl.*_, que são as nossas bibliotecas alteradas e normalmente contendo os últimos commits (os asteriscos significam "dll" no caso do Windows e "so" no do Linux).
