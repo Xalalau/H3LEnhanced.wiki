@@ -1,4 +1,4 @@
-Xerces-c é uma biblioteca para leitura de arquivos xml, um requisito do Hu3-Life! Nós já a incluímos prontas nas pastas do mod mas decidimos deixar aqui bem claras as instruções de compilação para que não haja confusões no futuro, no caso de ser necessário refazer o arquivo.
+Xerces-c é uma biblioteca para leitura de arquivos xml, um requisito do Hu3-Life! Ela precisa ser compilada em modo release quando o H3LEnhanced for release, ou debug para debug.
 
 **Nota**: nós realizamos a compilação do Xerces-c no Mac através do nosso [sistema de build automático](https://github.com/Xalalau/H3LEnhanced/blob/master/.travis.yml). Não fornecemos tutoriais para esse caso.
 
