@@ -1,15 +1,21 @@
-**Nota**: essa organização precisa ser melhorada! Temos que redistribuir os arquivos, tirar o mod de dentro do SDK (fazer um repositório?), renovar as formas de atualização (recomendar o git?) e melhorar o texto. As explicações estão ruins.
+O objetivo desta seção é tornar o desenvolvimento do Hu3-Life ainda mais leve e democrático!
 
-### Introdução
+# Hu3-Life SDk
+- Um kit de desenvolvimento para o Half-Life organizado por nós;
+- [Download](https://www.dropbox.com/sh/3s7h605zd8w2muj/AABEwlGMf3Kn4BJYAnhmg5U0a?dl=0);
+- Ele contém:
+  - Ferramentas para todas as áreas do jogo;
+  - Muitos links;
+  - Diversos tutoriais que nós mesmos escrevemos;
+  - Packs;
+  - Padrões;
+  - Uma linda imagem de divulgação (essa logo acima);
+  - Um arquivo LEIAME.
 
-Aqui você encontra separadamente o nosso SDK, que é uma base geral contendo o material necessário para rodar as nossas modificações e criar tudo o que se quiser, e os arquivos de _Client.*_ com _hl.*_, que são as nossas bibliotecas alteradas e normalmente contendo os últimos commits (os asteriscos significam "dll" no caso do Windows e "so" no do Linux).
-
-O objetivo dessa seção é tornar a produção mais leve e democrática.
-
-## Download
-
-### [Hu3-Life_GitHub](https://github.com/Xalalau/H3LEnhanced-Game)
-- Nosso mod de testes. Ele modifica o [HLEnhanced-Game](https://github.com/SamVanheer/HLEnhanced-Game) da seguinte forma:
+# Hu3-Life_GitHub
+- Nosso mod de testes;
+- [Download](https://github.com/Xalalau/Hu3-Life_GitHub);
+- Ele possui as seguintes modificações em cima do [HLEnhanced-Game](https://github.com/SamVanheer/HLEnhanced-Game):
   - as nossas bibliotecas (atualizadas de vez em quando);
   - as configuração do Hu3-Life;
   - motd ligado;
@@ -26,33 +32,15 @@ O objetivo dessa seção é tornar a produção mais leve e democrática.
   - a pasta renomeada para "Hu3-Life_GitHub"; e
   - outros arquivos corretamente renomeados.
 
-### [Client.* e hl.*](http://xalahost.url.ph/phps/download_hu3_libs.php)
-- As bibliotecas do Hu3-life compiladas com o último código disponível na nossa branch master.
-
-### [Hu3-Life SDK](https://www.dropbox.com/sh/3s7h605zd8w2muj/AABEwlGMf3Kn4BJYAnhmg5U0a?dl=0)
-[[https://i.imgur.com/SowWnfE.png]]
-- Um kit de desenvolvimento para o Half-Life organizado por nós, contendo:
-  - Ferramentas para todas as áreas do jogo;
-  - Muitos links;
-  - Diversos tutoriais que nós mesmos escrevemos;
-  - Packs;
-  - Padrões;
-  - Uma linda imagem de divulgação (essa logo acima);
-  - Um arquivo LEIAME.
-
 ## Instalação
 
 1) Tenha o Half-Life 1 comprado e instalado no Steam;
-2) Mova ou copie a pasta "Hu3-Life_GitHub" de dentro do SDK para ".../steamapps/common/Half-Life";
+2) Mova ou copie a pasta "Hu3-Life_GitHub" para ".../steamapps/common/Half-Life";
 3) Coloque o client.* dentro de ".../Half-Life/Hu3-Life_GitHub/cl_dlls";
 4) Coloque o hl.* dentro de ".../Half-Life/Hu3-Life_GitHub/dlls";
 5) Reinicie o Steam;
 6) O mod estará listado na biblioteca e pronto para uso.
 
-## Atualizando
+## Atualização
 
-Os arquivos client.* e hl.* costumam ser atualizados quando terminarmos de enviar uma série de commits que consideramos mais estáveis, portanto mantenha-se alerta às nossas atividades e renove-os no seu PC quando puder. Não deixe de baixar Hu3-Life_GitHub do SDK e trocar o seu de vez em quando também, pois conforme o mod avança novos arquivos passam a ser necessários e por isso adicionados.
-
-## Colabore
-
-Uma das razões de estarmos disponibilizando todo esse material é para que as pessoas possam testar as nossas modificações e nos ajudar a melhorá-las. Sinta-se à vontade para clonar o repositório, fazer edições, compilar, nos enviar mudanças... E lembre-se de que a festa de verdade ainda não é aqui!
+Lembre-se de volta e meia checar o repositório do [Hu3-Life_GitHub](https://github.com/Xalalau/Hu3-Life_GitHub) por mudanças e use [esse link](http://xalahost.url.ph/phps/download_hu3_libs.php) para obter as bibliotecas compiladas com nossos últimos commits na branch master.
