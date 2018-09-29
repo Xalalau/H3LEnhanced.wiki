@@ -1,3 +1,5 @@
+▇((MEXER AQUI)) Só posso tirar essa linha depois de tirar todas igual a ela de ler satisfatoriamente todo o texto.
+
 Todos os símbolos de seta (▶) são clicáveis e mostram ou escondem conteúdo.
 
 # Instruções originais
