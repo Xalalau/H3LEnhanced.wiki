@@ -17,13 +17,14 @@ Siga a ordem para compilar o Hu3-Life com sucesso.
 1. [Considerações](#2-considerações)
 1. [Instalação da IDE](#3-instalação-da-ide)
    1. [Visual Studio Code](#visual-studio-code)
-   1. [Visual Studio Community Edition (Windows apenas)](#visual-studio-community-edition-windows-apenas)
+   1. [Visual Studio Community Edition](#visual-studio-community-edition)
 1. [Configurando com CMake](#4-configurando-com-cmake)
    1. [Windows](#windows)
    1. [Linux](#linux)
 1. [Compilando e depurando](#5-compilando-e-depurando)
+   1. [Dicas sobre o HL1](#dicas-sobre-o-hl1)
    1. [Visual Studio Code](#visual-studio-code-1)
-   1. [Visual Studio Community Edition (Windows apenas)](#visual-studio-community-edition-windows-apenas-1)
+   1. [Visual Studio Community Edition](#visual-studio-community-edition-1)
 
 # 1. Requisitos
 
@@ -67,7 +68,8 @@ Se você está no Linux, há a possibilidade de ignorar nossas recomendações e
 
 ▇((MEXER AQUI))
 
-## Visual Studio Community Edition (Windows apenas)
+## Visual Studio Community Edition
+**(Para Windows apenas)**
 
 <details>
 <summary>Clique aqui para ver a interface.</summary>
@@ -228,15 +230,13 @@ No explorador da solução não são todos os itens que nos interessam. A seguir
    - ...
 - Servidor: hl/game/server
    - Regras de jogo;
-   - Save/Load;
+   - Save, load;
    - Quase todas as entidades usadas em mapas (como NPCs);
-   - Decalques;
-   - Controles de física;
-   - Sprites;
-   - Definições de danos/amizade/cheiro;
+   - Controles de física, decalques, sprites...;
+   - Definições de danos, amizade, cheiro...;
    - ...
 
-Para encontrar todas as nossas alterações nesse código, (cheque essa página](https://github.com/Xalalau/H3LEnhanced/wiki/Nossas-Altera%C3%A7%C3%B5es).
+Para encontrar todas as nossas alterações nesse código, [cheque essa página](https://github.com/Xalalau/H3LEnhanced/wiki/Nossas-Altera%C3%A7%C3%B5es).
 
 ## Visual Studio Code
 
@@ -246,7 +246,8 @@ Para encontrar todas as nossas alterações nesse código, (cheque essa página]
 
 ### Depurando
 
-## Visual Studio Community Edition (Windows apenas)
+## Visual Studio Community Edition
+**(Para Windows apenas)**
 
 Usamos a versão 2017 mas para a 2015 é basicamente a mesma coisa.
 
