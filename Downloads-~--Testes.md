@@ -10,7 +10,7 @@ O objetivo dessa seção é tornar a produção mais leve e democrática.
 
 ### [Hu3-Life SDK](https://www.dropbox.com/sh/3s7h605zd8w2muj/AABEwlGMf3Kn4BJYAnhmg5U0a?dl=0)
 [[https://i.imgur.com/SowWnfE.png]]
-- É um kit de desenvolvimento para o Half-Life organizado por nós, contendo:
+- Um kit de desenvolvimento para o Half-Life organizado por nós, contendo:
   - Ferramentas para todas as áreas do jogo;
   - Muitos links;
   - Diversos tutoriais que nós mesmos escrevemos;
@@ -18,7 +18,9 @@ O objetivo dessa seção é tornar a produção mais leve e democrática.
   - Padrões;
   - Uma linda imagem de divulgação (essa logo acima);
   - Um arquivo LEIAME.
-- Inclui o Hu3-Life_GitHub, que modifica o [HLEnhanced-Game](https://github.com/SamVanheer/HLEnhanced-Game) da seguinte forma:
+
+### [Hu3-Life_GitHub](E:\Hu3-Life\xercesc\install_debug\cmake)
+- Nosso mod de testes. Ele modifica o [HLEnhanced-Game](https://github.com/SamVanheer/HLEnhanced-Game) da seguinte forma:
   - as nossas bibliotecas (atualizadas de vez em quando);
   - as configuração do Hu3-Life;
   - motd ligado;
@@ -35,10 +37,8 @@ O objetivo dessa seção é tornar a produção mais leve e democrática.
   - a pasta renomeada para "Hu3-Life_GitHub"; e
   - outros arquivos corretamente renomeados.
 
-### [Client.*](https://www.dropbox.com/sh/b2hytbqn7h4p5aa/AACGXXyLMHJlzEryGOjHEPsJa?dl=0) e [hl.*](https://www.dropbox.com/sh/0a8b4cmslcwk9xk/AACBQFQQUtnZl_UHqKMxFpwfa?dl=0)
-- São as bibliotecas do Hu3-life na nossa pasta privada "Conteúdo em Avaliação", onde:
-  - normalmente incluímos todas as nossas alterações [listadas aqui](https://github.com/xalalau/H3LEnhanced/wiki/Nossas-Altera%C3%A7%C3%B5es);
-  - há a chance de termos dado merge na master do HLEnhanced.
+### [Client.* e hl.*](http://xalahost.url.ph/phps/download_hu3_libs.php)
+- As bibliotecas do Hu3-life compiladas com o último código disponível na nossa branch master.
 
 ## Instalação
 
