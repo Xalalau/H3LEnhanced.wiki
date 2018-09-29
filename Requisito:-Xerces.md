@@ -54,7 +54,7 @@ Pronto! Volte para o guia principal de compilação e depuramento do Hu3-Life.
 
 # Conserto pós compilação no Linux
 
-Infelizmente quando tentamos gerar as configurações do Hu3-Life no Linux o erro "*XercesCConfig.cmake, version: 3.2.0 (32bit)*" é reportado, coisa que não acontece no Windows nem nos builds automáticos de nenhum dos sistemas. Para dar um jeito nesse problema, simplesmente vamos abrir o arquivo **/Alguma/Pasta/xercesc/install/lib/cmake/XercesC/XercesCConfigVersion.cmake** e mudar a linha
+Infelizmente quando tentamos gerar as configurações do Hu3-Life no Linux o erro "*XercesCConfig.cmake, version: 3.2.0 (32bit)*" é reportado, coisa que não acontece no Windows nem nos builds automáticos de nenhum dos sistemas. Para dar um jeito nesse problema, simplesmente vamos abrir o arquivo **[...]/xercesc/install/lib/cmake/XercesC/XercesCConfigVersion.cmake** e mudar a linha
 ```
   set(PACKAGE_VERSION_UNSUITABLE TRUE)
 ```
