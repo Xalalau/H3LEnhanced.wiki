@@ -124,12 +124,10 @@ Nesse momento do mod o CMake só está 100% automatizado via sistema de build in
 </details>
 
 <details>
-<summary>5. No estado atual do Hu3-Life, o CMake não encontra o caminho dos arquivos (a não ser no nosso sistema de compilação automático). É um problema upstream... Conserte manualmente:<br/>
+<summary>5. Faça as seguintes alterações:<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;1. "SDL2_DIR" ------- "C:/H3LEnhanced/external/SDL2/lib/SDL2.lib";<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;2. "tier0_DIR" ------- "C:/H3LEnhanced/lib/public/tier0.lib";<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;3. "vgui_DIR": ------- "C:/H3LEnhanced/[...]" :<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3.1 Com "USE_VGUI2" desativado: "[...]utils/vgui/lib/win32_vc6/vgui.lib";<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3.1 Com "USE_VGUI2" ativado: "[...]utils/vgui2/lib/vgui2_controls.lib".<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;3. "vgui_DIR": ------- "C:/H3LEnhanced/utils/vgui/lib/win32_vc6/vgui.lib";<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;4. "vtslib_DIR" ------- "C:/H3LEnhanced/lib/public/vstdlib.lib".<br/>
 </summary>
 <br/>
@@ -181,12 +179,10 @@ Abra a interface do CMake com o comando "cmake-qt-gui" ou com o executável de m
 </details>
 
 <details>
-<summary>5. No estado atual do Hu3-Life, o CMake não encontra o caminho dos arquivos (a não ser no nosso sistema de compilação automático). É um problema upstream... Conserte manualmente:<br/>
+<summary>5. Faça as seguintes alterações:<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;1. "SDL2_DIR" ------- "/Alguma/Pasta/H3LEnhanced/external/SDL2/lib/libSDL2-2.0.so.0";<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;2. "tier0_DIR" ------- "/Alguma/Pasta/H3LEnhanced/lib/public/libtier0.so";<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;3. "vgui_DIR": ------- "/Alguma/Pasta/H3LEnhanced/[...]" :<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3.1 Com "USE_VGUI2" desativado: "[...]/lib/public/vgui.so";<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3.1 Com "USE_VGUI2" ativado: "[...]/utils/vgui2 ▇((MEXER AQUI))".<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;3. "vgui_DIR": ------- "/Alguma/Pasta/H3LEnhanced/lib/public/vgui.so";<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;4. "vtslib_DIR" ------- "/Alguma/Pasta/H3LEnhanced/lib/public/libvstdlib.so".<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;5. **Nota**: se ficar aparecendo um erro em um campo "VGUI1", coloque o valor "/Alguma/Pasta/H3LEnhanced/lib/public/vgui.so" nele e mande configurar;
 </summary>
@@ -215,7 +211,7 @@ Aperte "Generate".
 
 # 5. Compilando e depurando
 
-<b>OBS:</b> Se você ativou o "USE_VGUI2" na configuração do CMake, será necessário baixar o <a href="https://github.com/SamVanheer/HLEnhanced-Game">HLEnhanced-Game</a> e arrastar a pasta "ui" para o nosso mod. Além disso, o código dessa biblioteca vai aparecer na navegador da solução e também será compilado. Se você quiser fazer mudanças nela ou atualizar os arquivos distribuídos pelo Hu3-Life, após reconstruí-la pegue-a em "C:\H3LEnhanced\projects_windows\source_sdk\vgui2\controls\Release".
+<b>OBS:</b> Se você ativou o "USE_VGUI2" na configuração do CMake, será necessário baixar o <a href="https://github.com/SamVanheer/HLEnhanced-Game">HLEnhanced-Game</a> e arrastar a pasta "ui" para o nosso mod.
 
 ## Dicas sobre o HL1
 
@@ -240,8 +236,7 @@ No explorador da solução não são todos os itens que nos interessam. A seguir
    - Definições de danos/amizade/cheiro;
    - ...
 
-
-
+Para encontrar todas as nossas alterações nesse código, (cheque essa página](https://github.com/Xalalau/H3LEnhanced/wiki/Nossas-Altera%C3%A7%C3%B5es).
 
 ## Visual Studio Code
 
