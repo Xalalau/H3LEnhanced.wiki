@@ -288,6 +288,11 @@ Para depurar os erros no código através da interface do Visual Studio 2017, si
 </details>
 
 <details>
-<summary>6. Avalie os estados do jogo na memória utilizando a IDE.</summary>
+<summary>6. Avalie os estados do jogo na memória utilizando a IDE;</summary>
 <a href="https://i.imgur.com/XaTP9Ht.png"><img src="https://i.imgur.com/XaTP9Ht.png"/></a>
+</details>
+
+<details>
+<summary>7. Se o jogo crashar durante o modo de depuração você vai receber uma pilha de chamadas e poderá checar uma a uma para entender e resolver o problema.</summary>
+<a href="https://i.imgur.com/ppOrYxD.png"><img src="https://i.imgur.com/ppOrYxD.png"/></a>
 </details>
