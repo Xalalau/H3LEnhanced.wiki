@@ -304,4 +304,6 @@ No explorador da solução não são todos os itens que nos interessam. A seguir
    - Definições de danos, amizade, cheiro...;
    - ...
 
-Para encontrar todas as nossas alterações nesse código, [cheque essa página](https://github.com/Xalalau/H3LEnhanced/wiki/Nossas-Altera%C3%A7%C3%B5es).
+Há muito código distribuído entre os escopos e às vezes passando por todos eles, então fica difícil determinar exatamente o que está aonde. Você vai ter que explorar os arquivos, nem a equipe do Hu3 sabe tudo.
+
+Se quiser ver tudo o que nós já modificamos até hoje, [cheque essa página](https://github.com/Xalalau/H3LEnhanced/wiki/Nossas-Altera%C3%A7%C3%B5es).
