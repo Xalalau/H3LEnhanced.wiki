@@ -45,6 +45,8 @@ gcc --version && g++ --version
 sudo apt install gcc-multilib g++-multilib
 ```
 
+3. Não tente compilar o Hu3-Life em uma partição NTFS! Faça o procedimento em uma EXT4 ou semelhante.
+
 # 2. Considerações
 
 1. Utilizamos as subpastas "...\H3LEnhanced\projects_windows" e ".../H3LEnhanced/projects_linux" para guardar os nossos projetos; o Git está configurado para ignorá-las. Sugerimos que você também utilize essa estrutura;
@@ -71,7 +73,7 @@ Se você está no Linux, há a possibilidade de ignorar nossas recomendações e
 <summary>Clique aqui para ver a interface. ((MEXER AQUI))</summary>
 <a href="http://i.imgur.com/hdtJw7y.jpg"><img src="http://i.imgur.com/hdtJw7y.jpg"/></a>
 </details>
-.
+<br/>
 
 Baixe e instale o [Visual Studio Community Edition](https://www.visualstudio.com/downloads/) versão 2015 ou 2017, levando em com conta que:
 
@@ -91,14 +93,16 @@ Nesse momento do mod o CMake só está 100% automatizado via sistema de build in
 
 ## Windows
 
+[![Geral](http://i.imgur.com/T1OG1zS.jpg)](http://i.imgur.com/T1OG1zS.jpg)
+
 <details>
 <summary>1. Digite o diretório do mod, indique a pasta do projeto e aperte "Configure";</summary>
 <a href="http://i.imgur.com/XUxmneJ.jpg"><img src="http://i.imgur.com/XUxmneJ.jpg"/></a>
 </details>
 
 <details>
-<summary>2. ((MEXER AQUI)). Vai aparecer uma janela de erro;</summary>
-<a href=""><img src=""/></a>
+<summary>2. Vamos escolher "Visual Studio 15 2017" ou "Visual Studio 14 2015" para gerador do projeto e marcar "Use default native compilers". Vai aparecer uma janela de erro;</summary>
+<a href="https://i.imgur.com/Jc8njOU.png"><img src="https://i.imgur.com/Jc8njOU.png"/></a>
 <a href="http://i.imgur.com/hDU332s.jpg"><img src="http://i.imgur.com/hDU332s.jpg"/></a>
 </details>
 
@@ -109,14 +113,26 @@ Nesse momento do mod o CMake só está 100% automatizado via sistema de build in
 </details>
 
 <details>
-<summary>4. Coloque a pasta "[...]\xercesc\install\cmake" em "XercesC_DIR", marque "USE_OPFOR" e aperte "Configure". Se quiser habilitar mais funcionalidades além das utilizadas no Hu3-Life, também selecione "USE_ANGELSCRIPT" (suporte a addons), "USE_AS_SQL" (banco de dados. Alerta: causa crashs aleatórios ao abrir o mod) e "USE_VGUI2" (HUD pode ser animado);</summary>
+<summary>4. Faça as seguintes alterações e aperte "Configure":<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;1. "XercesC_DIR" ------- "C:\xercesc\install\cmake";<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;2. [x] "USE_OPFOR" -------> Libera as entidades do Opposing Force, como armas;<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;3. [&nbsp;&nbsp;] "USE_ANGELSCRIPT" -------> Habilita suporte a addons;<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;4. [&nbsp;&nbsp;] "USE_AS_SQL" -------> Adiciona um banco de dados. Alerta: causa crashs;<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;5. [&nbsp;&nbsp;] "USE_VGUI2" -------> Permite animar o HUD.
+</summary>
 <a href="http://i.imgur.com/eQL1XAO.jpg"><img src="http://i.imgur.com/eQL1XAO.jpg"/></a>
 </details>
 
 <details>
-<summary>5. No estado atual do mod, o CMake não encontra o caminho dos arquivos (a não ser no nosso sistema de compilação automático). É um problema upstream... Conserte manualmente, de forma semelhante ao que foi feito na screenshot;</summary>
-.
-
+<summary>5. No estado atual do Hu3-Life, o CMake não encontra o caminho dos arquivos (a não ser no nosso sistema de compilação automático). É um problema upstream... Conserte manualmente:<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;1. "SDL2_DIR" ------- "C:/H3LEnhanced/external/SDL2/lib/SDL2.lib";<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;2. "tier0_DIR" ------- "C:/H3LEnhanced/lib/public/tier0.lib";<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;3. "vgui_DIR": ------- "C:/H3LEnhanced/[...]" :<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3.1 Com "USE_VGUI2" desativado: "[...]utils/vgui/lib/win32_vc6/vgui.lib";<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3.1 Com "USE_VGUI2" ativado: "[...]utils/vgui2 ((MEXER AQUI))".
+&nbsp;&nbsp;&nbsp;&nbsp;4. "vtslib_DIR" ------- "C:/H3LEnhanced/lib/public/vstdlib.lib".<br/>
+</summary>
+<br/>
 <b>Ruim:</b>
 
 <a href="http://i.imgur.com/4h3e2j3.jpg"><img src="http://i.imgur.com/4h3e2j3.jpg"/></a>
@@ -124,50 +140,80 @@ Nesse momento do mod o CMake só está 100% automatizado via sistema de build in
 <b>Bom:</b>
 
 <a href="http://i.imgur.com/rPnylJs.jpg"><img src="http://i.imgur.com/rPnylJs.jpg"/></a>
-
-<b>OBS:</b> se você ativou o "USE_VGUI2", no campo "vgui_DIR" coloque o arquivo "[...]\H3LEnhanced\projects_windows\source_sdk\vgui2\controls\Debug\vgui2_controls.lib". Note que ele não estará presente nessa pasta, só aparecendo após o projeto dele ser compilado em passos posteriores desse guia. Também será necessário baixar o <a href="https://github.com/SamVanheer/HLEnhanced-Game">HLEnhanced-Game</a> e arrastar a pasta "ui" para o nosso mod.
-
 </details>
-
-<details>
-<summary>6. Aperte "Generate":</summary>
-<a href="http://i.imgur.com/T1OG1zS.jpg"><img src="http://i.imgur.com/T1OG1zS.jpg"/></a>
-</details>
+<br/>
+Aperte "Generate".
 
 ## Linux
 
+[![Geral](https://i.imgur.com/skBpuX7.png)](https://i.imgur.com/skBpuX7.png)
+
 Abra a interface do CMake com o comando "cmake-qt-gui" ou com o executável de mesmo nome na pasta "bin" do .zip que você baixou na parte de requisitos.
 
-Faça os mesmos procedimentos do Windows, mas troque:
-1. no passo 2:
-   1. "specify the generator for this project:" ------- "Unix Makefiles";
-   1. "CMAKE_BUIL_TYPE" ------- "Release".
-1. no passo 4:
-   1. "XercesC_DIR" ------- "/Alguma/Pasta/xercesc/install/lib/cmake/XercesC";
-1. No passo 5:
-   1. "SDL2_DIR" ------- "/Alguma/Pasta/H3LEnhanced/external/SDL2/lib/libSDL2-2.0.so.0;"
-   1. "tier0_DIR" ------- "/Alguma/Pasta/H3LEnhanced/lib/public/libtier0.so;"
-   1. "vgui_DIR" ------- "/Alguma/Pasta/H3LEnhanced/lib/public/vgui.so;"
-   1. "vtslib_DIR" ------- "/Alguma/Pasta/H3LEnhanced/lib/public/libvstdlib.so."
-
-e, marcando "Advanced", escreva:
-
-1. "CMAKE_C_FLAGS" ------- "-m32 -fno-strict-overflow -w";
-1. "CMAKE_C_FLAGS" ------- "-m32 -fno-strict-overflow -w".
+<details>
+<summary>1. Digite o diretório do mod, indique a pasta do projeto e aperte "Configure";</summary>
+<a href=""><img src=""/></a>
+</details>
 
 <details>
-<summary><b>Sua janela deve ficar parecida com essa no final.</b></summary>
-<a href="https://i.imgur.com/skBpuX7.png"><img src="https://i.imgur.com/skBpuX7.png"/></a>
+<summary>2. Vamos escolher "Unix Makefiles" para gerador do projeto, marcar "Use default native compilers" e escrever "Release" no campo "CMAKE_BUIL_TYPE" (ou escreva "Debug para o modo de depuração);</summary>
+<a href=""><img src=""/></a>
+<a href=""><img src=""/></a>
 </details>
-.
 
-**Nota 1**: se ficar aparecendo um erro no campo "VGUI1", coloque o valor "/Alguma/Pasta/H3LEnhanced/lib/public/vgui.so" e mande configurar de novo;
+<details>
+<summary>3. Coloque a pasta common do seu Steam no campo "STEAM_COMMON" e aperte "Configure". Vai aparecer outra janela de erro;</summary>
+<a href=""><img src=""/></a>
+<a href=""><img src=""/></a>
+</details>
+   
+<details>
+<summary>4. Faça as seguintes alterações e aperte "Configure":<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;1. "XercesC_DIR" ------- "/Alguma/Pasta/xercesc/install/lib/cmake/XercesC";<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;2. [x] "USE_OPFOR" -------> Libera as entidades do Opposing Force, como armas;<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;3. [&nbsp;&nbsp;] "USE_ANGELSCRIPT" -------> Habilita suporte a addons;<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;4. [&nbsp;&nbsp;] "USE_AS_SQL" -------> Adiciona um banco de dados. Alerta: causa crashs;<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;5. [&nbsp;&nbsp;] "USE_VGUI2" -------> Permite animar o HUD;<br/>
+</summary>
+<a href=""><img src=""/></a>
+</details>
 
-**Nota 2**: quando você quiser compilar para debug, escreva "Debug" no campo "CMAKE_BUIL_TYPE" e gere novos arquivos de projeto;
+<details>
+<summary>5. No estado atual do Hu3-Life, o CMake não encontra o caminho dos arquivos (a não ser no nosso sistema de compilação automático). É um problema upstream... Conserte manualmente:<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;1. "SDL2_DIR" ------- "/Alguma/Pasta/H3LEnhanced/external/SDL2/lib/libSDL2-2.0.so.0";<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;2. "tier0_DIR" ------- "/Alguma/Pasta/H3LEnhanced/lib/public/libtier0.so";<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;3. "vgui_DIR": ------- "/Alguma/Pasta/H3LEnhanced/[...]" :<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3.1 Com "USE_VGUI2" desativado: "[...]/lib/public/vgui.so";<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3.1 Com "USE_VGUI2" ativado: "[...]/utils/vgui2 ((MEXER AQUI))"<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;4. "vtslib_DIR" ------- "/Alguma/Pasta/H3LEnhanced/lib/public/libvstdlib.so".<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;5. **Nota**: se ficar aparecendo um erro em um campo "VGUI1", coloque o valor "/Alguma/Pasta/H3LEnhanced/lib/public/vgui.so" nele e mande configurar;
+</summary>
+<br/>
+<b>Ruim:</b>
 
-**Nota 3**: ignore os campos "XercesC_INCLUDE_DIR", "XercesC_LIBRARY_DEBUG" e "XercesC_LIBRARY_RELEASE".
+<a href=""><img src=""/></a>
+
+<b>Bom:</b>
+
+<a href=""><img src=""/></a>
+
+</details>
+
+<details>
+<summary>6. marque "Advanced" e escreva:<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;1. "CMAKE_C_FLAGS" ------- "-m32 -fno-strict-overflow -w";<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;2. "CMAKE_C_FLAGS" ------- "-m32 -fno-strict-overflow -w".<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;3. **Nota**: ignore os campos "XercesC_INCLUDE_DIR", "XercesC_LIBRARY_DEBUG" e "XercesC_LIBRARY_RELEASE".
+</summary>
+<a href=""><img src=""/></a>
+<a href=""><img src=""/></a>
+</details>
+<br/>
+Aperte "Generate".
 
 # 5. Compilando e depurando
+
+<b>OBS:</b> Se você ativou o "USE_VGUI2" na configuração do CMake, será necessário baixar o <a href="https://github.com/SamVanheer/HLEnhanced-Game">HLEnhanced-Game</a> e arrastar a pasta "ui" para o nosso mod.
 
 ## Visual Studio Code
 
