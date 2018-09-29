@@ -1,6 +1,6 @@
 Xerces-c é uma biblioteca para leitura de arquivos xml, um requisito do Hu3-Life! Ela precisa ser compilada em modo release quando o H3LEnhanced for release, ou debug para debug.
 
-**Nota**: nós realizamos a compilação do Xerces-c no Mac através do nosso [sistema de build automático](https://github.com/Xalalau/H3LEnhanced/blob/master/.travis.yml). Não fornecemos tutoriais para esse caso.
+**Nota**: realizamos a compilação do Xerces-c no Mac através do nosso [sistema de build automático](https://github.com/Xalalau/H3LEnhanced/blob/master/.travis.yml). Não fornecemos tutoriais para esse caso.
 
 # Requerimentos
 
