@@ -285,18 +285,18 @@ Usamos a versão 2017 mas para a 2015 é basicamente a mesma coisa.
 
 ## Dicas sobre o HL1
 
-No explorador da solução não são todos os itens que nos interessam. A seguir está uma lista de locais importantes e algumas coisas que vocês podem encontrar dentro deles.
+No explorador da solução não são todos os itens que nos interessam. A seguir está uma lista de locais importantes e algumas coisas que vocês podem encontrar dentro deles:
 
-- Cliente: client/game/client
+- **Cliente**: "*client/game/client*"
    - HUD;
    - Câmera;
    - Input
    - ...
-- Compartilhado: client/game/shared ou hl/game/shared (são a mesma pasta)
+- **Compartilhado**: "*client/game/shared*" ou "*hl/game/shared*" (são a mesma pasta)
    - Armas;
    - Importantes definições de jogador;
    - ...
-- Servidor: hl/game/server
+- **Servidor**: "*hl/game/server*"
    - Regras de jogo;
    - Save, load;
    - Quase todas as entidades usadas em mapas (como NPCs);
