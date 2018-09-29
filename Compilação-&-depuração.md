@@ -253,17 +253,27 @@ No explorador da solução não são todos os itens que nos interessam. A seguir
 
 ## Visual Studio Community Edition (Windows apenas)
 
+Usamos a versão 2017 mas para a 2015 é basicamente a mesma coisa.
+
 ### Compilando
 
-Se você já sabe lidar com o projeto
+<details>
+<summary>1. Acesse a pasta do projeto e abra o arquivo H3LEnhanced.sln;</summary>
+<a href="https://i.imgur.com/7HS1Pv4.png"><img src="https://i.imgur.com/7HS1Pv4.png"/></a>
+</details>
 
-1. Acesse a pasta do projeto e abra o arquivo H3LEnhanced.sln;
-2. Use a aba "Team Explorer" para gerir o Git, ela fica no explorador da solução;
-3. Mande compilar em modo "Release" para gerar arquivos de usuário final ou "Debug" para arquivos depuráveis. Cada opção vai compilar o projeto desde o início.
+<details>
+<summary>2. Use a aba "Team Explorer" para gerir o Git, ela fica no explorador da solução;</summary>
+<a href="https://i.imgur.com/4J309vy.png"><img src="https://i.imgur.com/4J309vy.png"/></a>
+</details>
+
+<details>
+<summary>3. Mande compilar em modo "Release" para gerar arquivos de usuário final ou "Debug" para arquivos depuráveis. Cada opção vai compilar o projeto desde o início.</summary>
+<a href="https://i.imgur.com/b6v9Pl9.png"><img src="https://i.imgur.com/b6v9Pl9.png"/></a>
+<a href="https://i.imgur.com/kqkWP72.png"><img src="https://i.imgur.com/kqkWP72.png"/></a>
+</details>
 
 ### Depurando
-
-Para depurar os erros no código através da interface do Visual Studio 2017, siga esses passos:
 
 <details>
 <summary>1. Marque o modo "debug";</summary>
