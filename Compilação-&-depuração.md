@@ -1,5 +1,3 @@
-**IMPORTANTE** - Este documento está sendo atualizado. ▇((MEXER AQUI))
-
 Todos os símbolos de seta (▶) são clicáveis e mostram ou escondem conteúdo.
 
 # Instruções originais
@@ -7,7 +5,7 @@ Todos os símbolos de seta (▶) são clicáveis e mostram ou escondem conteúdo
 Para mais detalhes, veja as instruções no repositório upstream:
 [https://github.com/SamVanheer/HLEnhanced/wiki/Compiling](https://github.com/SamVanheer/HLEnhanced/wiki/Compiling)
 
-Contudo, recomendamos fortemente que você siga as nossas explicações, pois elas são *exageradamente* passo-a-passo.
+Contudo, recomendamos fortemente que você siga as nossas explicações, pois elas são *exageradamente* passo-a-passo (e em Português).
 
 # Índice
 
@@ -22,16 +20,16 @@ Siga a ordem para compilar o Hu3-Life com sucesso.
    1. [Windows](#windows)
    1. [Linux](#linux)
 1. [Compilando e depurando](#5-compilando-e-depurando)
-   1. [Dicas sobre o HL1](#dicas-sobre-o-hl1)
    1. [Visual Studio Code](#visual-studio-code-1)
    1. [Visual Studio Community Edition](#visual-studio-community-edition-1)
+   1. [Dicas sobre o HL1](#dicas-sobre-o-hl1)
 
 # 1. Requisitos
 
 - [Half-Life 1](http://store.steampowered.com/app/70/) comprado e instalado no Steam;
 - [Hu3-Life_GitHub](https://github.com/xalalau/H3LEnhanced/wiki/Downloads-~--Testes) extraído e posicionado dentro do HL1;
 - [CMake](https://cmake.org/) 3.11.4 ou superior instalado;
-- Xerces-c 3.2.0 (Incluído no mod. [Clique aqui](https://github.com/Xalalau/H3LEnhanced/wiki/Requisito:-Xerces) caso precise recompilar);
+- [Xerces-c](https://github.com/Xalalau/H3LEnhanced/wiki/Requisito:-Xerces) 3.2.0;
 - [H3LEnhanced](https://github.com/xalalau/H3LEnhanced) clonado ou extraído do zip.
 
 Se você estiver no *Linux*:
@@ -62,7 +60,7 @@ sudo apt install gcc-multilib g++-multilib
 
 Escolha o ambiente de desenvolvimento que você quiser desde que ele suporte projetos gerados pelo CMake e que tenha um compilador decente. Nós recomendamos o Visual Studio Code devido a sua leveza, quantidade de ferramentas e portabilidade, mas é interessante usar o VS Community porque ele é completo e seus menus são mais bonitos e fáceis de navegar. Este só perde mesmo é no quesito peso, demorando para instalar e para abrir.
 
-Se você está no Linux, há a possibilidade de ignorar nossas recomendações e contar com os arquivos makefile e a forte integração do terminal para ter a liberdade de escolher o que quiser. O [Atom](https://atom.io/) e o [Code::Blocks](http://www.codeblocks.org/) são boas opções.
+Se você está no *Linux*, há a possibilidade de ignorar nossas recomendações e contar com os arquivos makefile e a forte integração do terminal para ter a liberdade de escolher o que quiser. O [Atom](https://atom.io/) e o [Code::Blocks](http://www.codeblocks.org/) são boas opções.
 
 ## Visual Studio Code
 
@@ -71,11 +69,7 @@ Se você está no Linux, há a possibilidade de ignorar nossas recomendações e
 ## Visual Studio Community Edition
 **(Para Windows apenas)**
 
-<details>
-<summary>Clique aqui para ver a interface.</summary>
-<a href="https://i.imgur.com/08dx64P.png"><img src="https://i.imgur.com/08dx64P.png"/></a>
-</details>
-<br/>
+[![Int.wind](https://i.imgur.com/08dx64P.png)](https://i.imgur.com/08dx64P.png)
 
 Baixe e instale o [Visual Studio Community Edition](https://www.visualstudio.com/downloads/) versão 2015 ou 2017, levando em com conta que:
 
@@ -91,7 +85,14 @@ Baixe e instale o [Visual Studio Community Edition](https://www.visualstudio.com
 
 # 4. Configurando com CMake
 
-Nesse momento do mod o CMake só está 100% automatizado via sistema de build integrado, e isso é devido a bugs do repositório upstream. Enquanto aguardamos consertos ou não decidimos investigar os problemas, para gerar os projetos só nos resta o modo meio manual a seguir.
+Se você estiver usando o Hu3-Life_GitHub como base, é melhor redirecionar a saída das bibliotecas para ele, já que o código está configurado para enviá-las ao Hu3-Life. Para fazer isso, abra o arquivo "H3LEnhanced/CMakeLists.txt" e mude a linha:
+```
+set( GAME_BASE_PATH "${GAME_BIN_PATH}/Hu3-Life" )
+```
+para
+```
+set( GAME_BASE_PATH "${GAME_BIN_PATH}/Hu3-Life_GitHub" )
+```
 
 ## Windows
 
@@ -116,21 +117,21 @@ Nesse momento do mod o CMake só está 100% automatizado via sistema de build in
 
 <details>
 <summary>4. Faça as seguintes alterações e aperte "Configure":<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;1. "XercesC_DIR" ------- "C:\xercesc\install\cmake";<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;2. [x] "USE_OPFOR" -------> Libera as entidades do Opposing Force, como armas;<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;3. [&nbsp;&nbsp;] "USE_ANGELSCRIPT" -------> Habilita suporte a addons;<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;4. [&nbsp;&nbsp;] "USE_AS_SQL" -------> Adiciona um banco de dados. Alerta: causa crashs;<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;5. [&nbsp;&nbsp;] "USE_VGUI2" -------> Permite animar o HUD.
+&nbsp;&nbsp;&nbsp;&nbsp;"XercesC_DIR" ------- "C:\xercesc\install\cmake";<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;[x] "USE_OPFOR" -------> Libera as entidades do Opposing Force, como armas;<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;[&nbsp;&nbsp;] "USE_ANGELSCRIPT" -------> Habilita suporte a addons;<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;[&nbsp;&nbsp;] "USE_AS_SQL" -------> Adiciona um banco de dados. Alerta: causa crashs;<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;[&nbsp;&nbsp;] "USE_VGUI2" -------> Permite animar o HUD.
 </summary>
 <a href="http://i.imgur.com/eQL1XAO.jpg"><img src="http://i.imgur.com/eQL1XAO.jpg"/></a>
 </details>
 
 <details>
 <summary>5. Faça as seguintes alterações:<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;1. "SDL2_DIR" ------- "C:/H3LEnhanced/external/SDL2/lib/SDL2.lib";<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;2. "tier0_DIR" ------- "C:/H3LEnhanced/lib/public/tier0.lib";<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;3. "vgui_DIR": ------- "C:/H3LEnhanced/utils/vgui/lib/win32_vc6/vgui.lib";<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;4. "vtslib_DIR" ------- "C:/H3LEnhanced/lib/public/vstdlib.lib".<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;"SDL2_DIR" ------- "C:/H3LEnhanced/external/SDL2/lib/SDL2.lib";<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;"tier0_DIR" ------- "C:/H3LEnhanced/lib/public/tier0.lib";<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;"vgui_DIR": ------- "C:/H3LEnhanced/utils/vgui/lib/win32_vc6/vgui.lib";<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;"vtslib_DIR" ------- "C:/H3LEnhanced/lib/public/vstdlib.lib".<br/>
 </summary>
 <br/>
 <b>Ruim:</b>
@@ -171,22 +172,22 @@ Abra a interface do CMake com o comando "cmake-qt-gui" ou com o executável de m
    
 <details>
 <summary>4. Faça as seguintes alterações e aperte "Configure":<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;1. "XercesC_DIR" ------- "/Alguma/Pasta/xercesc/install/lib/cmake/XercesC";<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;2. [x] "USE_OPFOR" -------> Libera as entidades do Opposing Force, como armas;<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;3. [&nbsp;&nbsp;] "USE_ANGELSCRIPT" -------> Habilita suporte a addons;<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;4. [&nbsp;&nbsp;] "USE_AS_SQL" -------> Adiciona um banco de dados. Alerta: causa crashs;<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;5. [&nbsp;&nbsp;] "USE_VGUI2" -------> Permite animar o HUD;<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;"XercesC_DIR" ------- "/Alguma/Pasta/xercesc/install/lib/cmake/XercesC";<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;[x] "USE_OPFOR" -------> Libera as entidades do Opposing Force, como armas;<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;[&nbsp;&nbsp;] "USE_ANGELSCRIPT" -------> Habilita suporte a addons;<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;[&nbsp;&nbsp;] "USE_AS_SQL" -------> Adiciona um banco de dados. Alerta: causa crashs;<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;[&nbsp;&nbsp;] "USE_VGUI2" -------> Permite animar o HUD;<br/>
 </summary>
 <a href=""><img src=""/></a>
 </details>
 
 <details>
 <summary>5. Faça as seguintes alterações:<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;1. "SDL2_DIR" ------- "/Alguma/Pasta/H3LEnhanced/external/SDL2/lib/libSDL2-2.0.so.0";<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;2. "tier0_DIR" ------- "/Alguma/Pasta/H3LEnhanced/lib/public/libtier0.so";<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;3. "vgui_DIR": ------- "/Alguma/Pasta/H3LEnhanced/lib/public/vgui.so";<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;4. "vtslib_DIR" ------- "/Alguma/Pasta/H3LEnhanced/lib/public/libvstdlib.so".<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;5. **Nota**: se ficar aparecendo um erro em um campo "VGUI1", coloque o valor "/Alguma/Pasta/H3LEnhanced/lib/public/vgui.so" nele e mande configurar;
+&nbsp;&nbsp;&nbsp;&nbsp;"SDL2_DIR" ------- "/Alguma/Pasta/H3LEnhanced/external/SDL2/lib/libSDL2-2.0.so.0";<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;"tier0_DIR" ------- "/Alguma/Pasta/H3LEnhanced/lib/public/libtier0.so";<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;"vgui_DIR": ------- "/Alguma/Pasta/H3LEnhanced/lib/public/vgui.so";<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;"vtslib_DIR" ------- "/Alguma/Pasta/H3LEnhanced/lib/public/libvstdlib.so".<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;<b>Nota</b>: se ficar aparecendo um erro em um campo "VGUI1", coloque o valor "/Alguma/Pasta/H3LEnhanced/lib/public/vgui.so" nele e mande configurar;
 </summary>
 <br/>
 <b>Ruim:</b>
@@ -201,9 +202,9 @@ Abra a interface do CMake com o comando "cmake-qt-gui" ou com o executável de m
 
 <details>
 <summary>6. marque "Advanced" e escreva:<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;1. "CMAKE_C_FLAGS" ------- "-m32 -fno-strict-overflow -w";<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;2. "CMAKE_C_FLAGS" ------- "-m32 -fno-strict-overflow -w".<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;3. **Nota**: ignore os campos "XercesC_INCLUDE_DIR", "XercesC_LIBRARY_DEBUG" e "XercesC_LIBRARY_RELEASE".
+&nbsp;&nbsp;&nbsp;&nbsp;"CMAKE_C_FLAGS" ------- "-m32 -fno-strict-overflow -w";<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;"CMAKE_C_FLAGS" ------- "-m32 -fno-strict-overflow -w".<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;<b>Nota</b>: ignore os campos "XercesC_INCLUDE_DIR", "XercesC_LIBRARY_DEBUG" e "XercesC_LIBRARY_RELEASE".
 </summary>
 <a href=""><img src=""/></a>
 <a href=""><img src=""/></a>
@@ -212,31 +213,6 @@ Abra a interface do CMake com o comando "cmake-qt-gui" ou com o executável de m
 Aperte "Generate".
 
 # 5. Compilando e depurando
-
-<b>OBS:</b> Se você ativou o "USE_VGUI2" na configuração do CMake, será necessário baixar o <a href="https://github.com/SamVanheer/HLEnhanced-Game">HLEnhanced-Game</a> e arrastar a pasta "ui" para o nosso mod.
-
-## Dicas sobre o HL1
-
-No explorador da solução não são todos os itens que nos interessam. A seguir está uma lista de locais importantes e algumas coisas que vocês podem encontrar dentro deles.
-
-- Cliente: client/game/client
-   - HUD;
-   - Câmera;
-   - Input
-   - ...
-- Compartilhado: client/game/shared ou hl/game/shared (são a mesma pasta)
-   - Armas;
-   - Importantes definições de jogador;
-   - ...
-- Servidor: hl/game/server
-   - Regras de jogo;
-   - Save, load;
-   - Quase todas as entidades usadas em mapas (como NPCs);
-   - Controles de física, decalques, sprites...;
-   - Definições de danos, amizade, cheiro...;
-   - ...
-
-Para encontrar todas as nossas alterações nesse código, [cheque essa página](https://github.com/Xalalau/H3LEnhanced/wiki/Nossas-Altera%C3%A7%C3%B5es).
 
 ## Visual Studio Code
 
@@ -264,7 +240,7 @@ Usamos a versão 2017 mas para a 2015 é basicamente a mesma coisa.
 </details>
 
 <details>
-<summary>3. Mande compilar em modo "Release" para gerar arquivos de usuário final ou "Debug" para arquivos depuráveis. Cada opção vai compilar o projeto desde o início.</summary>
+<summary>3. Mande compilar em modo "Release" para gerar arquivos de usuário final ou "Debug" para arquivos depuráveis.</summary>
 <a href="https://i.imgur.com/b6v9Pl9.png"><img src="https://i.imgur.com/b6v9Pl9.png"/></a>
 <a href="https://i.imgur.com/kqkWP72.png"><img src="https://i.imgur.com/kqkWP72.png"/></a>
 </details>
@@ -277,7 +253,11 @@ Usamos a versão 2017 mas para a 2015 é basicamente a mesma coisa.
 </details>
 
 <details>
-<summary>2. Clique com o botão direito do mouse em "client" no explorador da solução e selecione "Properties". Na aba "Debugging", acerte "commands", "commands arguments" e "working directory" de forma parecida com a imagem seguinte;</summary>
+<summary>2. Clique com o botão direito do mouse em "client" no explorador da solução e selecione "Properties". Na aba "Debugging", acerte:<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;"commands" ------- "E:\SteamLibrary\steamapps\common\Half-Life\hl.exe";<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;"commands arguments" ------- "-game Hu3-Life -dev -console";<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;"working directory" ------- "E:\SteamLibrary\steamapps\common\Half-Life".
+</summary>
 <a href="http://i.imgur.com/naei2VR.png"><img src="http://i.imgur.com/naei2VR.png"/></a>
 
 <a href="http://i.imgur.com/oFaRh6o.png"><img src="http://i.imgur.com/oFaRh6o.png"/></a>
@@ -302,3 +282,26 @@ Usamos a versão 2017 mas para a 2015 é basicamente a mesma coisa.
 <summary>7. Se o jogo crashar durante o modo de depuração você vai receber uma pilha de chamadas e poderá checar uma a uma para entender e resolver o problema.</summary>
 <a href="https://i.imgur.com/ppOrYxD.png"><img src="https://i.imgur.com/ppOrYxD.png"/></a>
 </details>
+
+## Dicas sobre o HL1
+
+No explorador da solução não são todos os itens que nos interessam. A seguir está uma lista de locais importantes e algumas coisas que vocês podem encontrar dentro deles.
+
+- Cliente: client/game/client
+   - HUD;
+   - Câmera;
+   - Input
+   - ...
+- Compartilhado: client/game/shared ou hl/game/shared (são a mesma pasta)
+   - Armas;
+   - Importantes definições de jogador;
+   - ...
+- Servidor: hl/game/server
+   - Regras de jogo;
+   - Save, load;
+   - Quase todas as entidades usadas em mapas (como NPCs);
+   - Controles de física, decalques, sprites...;
+   - Definições de danos, amizade, cheiro...;
+   - ...
+
+Para encontrar todas as nossas alterações nesse código, [cheque essa página](https://github.com/Xalalau/H3LEnhanced/wiki/Nossas-Altera%C3%A7%C3%B5es).
