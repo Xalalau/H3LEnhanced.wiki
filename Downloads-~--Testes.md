@@ -8,17 +8,6 @@ O objetivo dessa seção é tornar a produção mais leve e democrática.
 
 ## Download
 
-### [Hu3-Life SDK](https://www.dropbox.com/sh/3s7h605zd8w2muj/AABEwlGMf3Kn4BJYAnhmg5U0a?dl=0)
-[[https://i.imgur.com/SowWnfE.png]]
-- Um kit de desenvolvimento para o Half-Life organizado por nós, contendo:
-  - Ferramentas para todas as áreas do jogo;
-  - Muitos links;
-  - Diversos tutoriais que nós mesmos escrevemos;
-  - Packs;
-  - Padrões;
-  - Uma linda imagem de divulgação (essa logo acima);
-  - Um arquivo LEIAME.
-
 ### [Hu3-Life_GitHub](https://github.com/Xalalau/H3LEnhanced-Game)
 - Nosso mod de testes. Ele modifica o [HLEnhanced-Game](https://github.com/SamVanheer/HLEnhanced-Game) da seguinte forma:
   - as nossas bibliotecas (atualizadas de vez em quando);
@@ -39,6 +28,17 @@ O objetivo dessa seção é tornar a produção mais leve e democrática.
 
 ### [Client.* e hl.*](http://xalahost.url.ph/phps/download_hu3_libs.php)
 - As bibliotecas do Hu3-life compiladas com o último código disponível na nossa branch master.
+
+### [Hu3-Life SDK](https://www.dropbox.com/sh/3s7h605zd8w2muj/AABEwlGMf3Kn4BJYAnhmg5U0a?dl=0)
+[[https://i.imgur.com/SowWnfE.png]]
+- Um kit de desenvolvimento para o Half-Life organizado por nós, contendo:
+  - Ferramentas para todas as áreas do jogo;
+  - Muitos links;
+  - Diversos tutoriais que nós mesmos escrevemos;
+  - Packs;
+  - Padrões;
+  - Uma linda imagem de divulgação (essa logo acima);
+  - Um arquivo LEIAME.
 
 ## Instalação
 
