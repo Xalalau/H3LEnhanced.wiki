@@ -1,6 +1,6 @@
-**IMPORTANTE** - Este arquivo está sendo atualizado para o código na branch Ultimate!! Muitas partes estão incompletas. Alipas, o momento atual é muito ruim para tentar compilar o Hu3, principalmente por causa do Xerces e de um crash que está ocorrendo no HUD. ((MEXER AQUI == Já está na hora de matar esse aviso terminando as mudanças))
+**IMPORTANTE** - Este documento está sendo atualizado. ▇((MEXER AQUI))
 
-Todos os símbolos de seta (⯈) são clicáveis e mostram ou escondem conteúdo.
+Todos os símbolos de seta (▶) são clicáveis e mostram ou escondem conteúdo.
 
 # Instruções originais
 
@@ -65,13 +65,13 @@ Se você está no Linux, há a possibilidade de ignorar nossas recomendações e
 
 ## Visual Studio Code
 
-((MEXER AQUI))
+▇((MEXER AQUI))
 
 ## Visual Studio Community Edition (Windows apenas)
 
 <details>
-<summary>Clique aqui para ver a interface. ((MEXER AQUI))</summary>
-<a href="http://i.imgur.com/hdtJw7y.jpg"><img src="http://i.imgur.com/hdtJw7y.jpg"/></a>
+<summary>Clique aqui para ver a interface.</summary>
+<a href="https://i.imgur.com/08dx64P.png"><img src="https://i.imgur.com/08dx64P.png"/></a>
 </details>
 <br/>
 
@@ -93,7 +93,7 @@ Nesse momento do mod o CMake só está 100% automatizado via sistema de build in
 
 ## Windows
 
-[![Geral](http://i.imgur.com/T1OG1zS.jpg)](http://i.imgur.com/T1OG1zS.jpg)
+[![GeralW](https://i.imgur.com/FTRhGmf.png)](https://i.imgur.com/FTRhGmf.png)
 
 <details>
 <summary>1. Digite o diretório do mod, indique a pasta do projeto e aperte "Configure";</summary>
@@ -129,7 +129,7 @@ Nesse momento do mod o CMake só está 100% automatizado via sistema de build in
 &nbsp;&nbsp;&nbsp;&nbsp;2. "tier0_DIR" ------- "C:/H3LEnhanced/lib/public/tier0.lib";<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;3. "vgui_DIR": ------- "C:/H3LEnhanced/[...]" :<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3.1 Com "USE_VGUI2" desativado: "[...]utils/vgui/lib/win32_vc6/vgui.lib";<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3.1 Com "USE_VGUI2" ativado: "[...]utils/vgui2 ((MEXER AQUI))".
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3.1 Com "USE_VGUI2" ativado: "[...]utils/vgui2/lib/vgui2_controls.lib".<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;4. "vtslib_DIR" ------- "C:/H3LEnhanced/lib/public/vstdlib.lib".<br/>
 </summary>
 <br/>
@@ -149,6 +149,8 @@ Aperte "Generate".
 [![Geral](https://i.imgur.com/skBpuX7.png)](https://i.imgur.com/skBpuX7.png)
 
 Abra a interface do CMake com o comando "cmake-qt-gui" ou com o executável de mesmo nome na pasta "bin" do .zip que você baixou na parte de requisitos.
+
+▇((MEXER AQUI)) Adicionar as imagens!
 
 <details>
 <summary>1. Digite o diretório do mod, indique a pasta do projeto e aperte "Configure";</summary>
@@ -184,7 +186,7 @@ Abra a interface do CMake com o comando "cmake-qt-gui" ou com o executável de m
 &nbsp;&nbsp;&nbsp;&nbsp;2. "tier0_DIR" ------- "/Alguma/Pasta/H3LEnhanced/lib/public/libtier0.so";<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;3. "vgui_DIR": ------- "/Alguma/Pasta/H3LEnhanced/[...]" :<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3.1 Com "USE_VGUI2" desativado: "[...]/lib/public/vgui.so";<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3.1 Com "USE_VGUI2" ativado: "[...]/utils/vgui2 ((MEXER AQUI))"<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3.1 Com "USE_VGUI2" ativado: "[...]/utils/vgui2 ▇((MEXER AQUI))".<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;4. "vtslib_DIR" ------- "/Alguma/Pasta/H3LEnhanced/lib/public/libvstdlib.so".<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;5. **Nota**: se ficar aparecendo um erro em um campo "VGUI1", coloque o valor "/Alguma/Pasta/H3LEnhanced/lib/public/vgui.so" nele e mande configurar;
 </summary>
@@ -213,11 +215,37 @@ Aperte "Generate".
 
 # 5. Compilando e depurando
 
-<b>OBS:</b> Se você ativou o "USE_VGUI2" na configuração do CMake, será necessário baixar o <a href="https://github.com/SamVanheer/HLEnhanced-Game">HLEnhanced-Game</a> e arrastar a pasta "ui" para o nosso mod.
+<b>OBS:</b> Se você ativou o "USE_VGUI2" na configuração do CMake, será necessário baixar o <a href="https://github.com/SamVanheer/HLEnhanced-Game">HLEnhanced-Game</a> e arrastar a pasta "ui" para o nosso mod. Além disso, o código dessa biblioteca vai aparecer na navegador da solução e também será compilado. Se você quiser fazer mudanças nela ou atualizar os arquivos distribuídos pelo Hu3-Life, após reconstruí-la pegue-a em "C:\H3LEnhanced\projects_windows\source_sdk\vgui2\controls\Release".
+
+## Dicas sobre o HL1
+
+No explorador da solução não são todos os itens que nos interessam. A seguir está uma lista de locais importantes e algumas coisas que vocês podem encontrar dentro deles.
+
+- Cliente: client/game/client
+   - HUD;
+   - Câmera;
+   - Input
+   - ...
+- Compartilhado: client/game/shared ou hl/game/shared (são a mesma pasta)
+   - Armas;
+   - Importantes definições de jogador;
+   - ...
+- Servidor: hl/game/server
+   - Regras de jogo;
+   - Save/Load;
+   - Quase todas as entidades usadas em mapas (como NPCs);
+   - Decalques;
+   - Controles de física;
+   - Sprites;
+   - Definições de danos/amizade/cheiro/física;
+   - ...
+
+
+
 
 ## Visual Studio Code
 
-((MEXER AQUI))
+▇((MEXER AQUI))
 
 ### Compilando
 
@@ -227,58 +255,39 @@ Aperte "Generate".
 
 ### Compilando
 
-<details>
-<summary>1. Acesse a pasta do projeto e abra o arquivo de extensão ".sln";</summary>
-<a href="http://i.imgur.com/pCbFKbz.jpg"><img src="http://i.imgur.com/pCbFKbz.jpg"/></a>
-</details>
+Se você já sabe lidar com o projeto
 
-<details>
-<summary>2. Se você ativou o "USE_VGUI2", compile-o antes de tudo;</summary>
-<a href="http://i.imgur.com/XWF0gTE.jpg"><img src="http://i.imgur.com/XWF0gTE.jpg"/></a>
-</details>
-
-<details>
-<summary>3. Coloque o projeto em modo "Release";</summary>
-<a href="http://i.imgur.com/kPa5nWS.jpg"><img src="http://i.imgur.com/kPa5nWS.jpg"/></a>
-</details>
-
-<details>
-<summary>4. Mande compilar. ((MEXER AQUI))</summary>
-<a href=""><img src=""/></a>
-</details>
+1. Acesse a pasta do projeto e abra o arquivo H3LEnhanced.sln;
+2. Use a aba "Team Explorer" para gerir o Git, ela fica no explorador da solução;
+3. Mande compilar em modo "Release" para gerar arquivos de usuário final ou "Debug" para arquivos depuráveis. Cada opção vai compilar o projeto desde o início.
 
 ### Depurando
 
 Para depurar os erros no código através da interface do Visual Studio 2017, siga esses passos:
 
 <details>
-<summary>1. Compile o código em modo "debug"; ((MEXER AQUI == Interface de VS 2017))</summary>
+<summary>1. Marque o modo "debug";</summary>
 <a href="http://i.imgur.com/Gndk46a.png"><img src="http://i.imgur.com/Gndk46a.png"/></a>
 </details>
 
 <details>
-<summary>2. Clique com o botão direito do mouse em "client" no explorador da solução e selecione "Properties". Na aba "Debugging", acerte "commands", "commands arguments" e "working directory" de forma parecida com a imagem seguinte. "hlenhanced" é o nome da pasta onde estava o mod, atualmente utilize "Hu3-Life_GitHub"; ((MEXER AQUI == Tirar também o final dessa frase))</summary>
+<summary>2. Clique com o botão direito do mouse em "client" no explorador da solução e selecione "Properties". Na aba "Debugging", acerte "commands", "commands arguments" e "working directory" de forma parecida com a imagem seguinte;</summary>
 <a href="http://i.imgur.com/naei2VR.png"><img src="http://i.imgur.com/naei2VR.png"/></a>
 
 <a href="http://i.imgur.com/oFaRh6o.png"><img src="http://i.imgur.com/oFaRh6o.png"/></a>
 </details>
-
+&nbsp;&nbsp;&nbsp;&nbsp;3. Repita o passo anterior para o "hl", no explorador da solução;
 <details>
-<summary>3. Repita o passo anterior para "hl", no explorador da solução; ((MEXER AQUI))</summary>
-<a href=""><img src=""/></a>
+<summary>4. Crie pontos de interrupção para pausar a execução e checar a memória. Visualmente eles são pontos vermelhos que marcamos logo ao lado das linhas. Clique aqui e veja a imagem;</summary>
+<a href="https://i.imgur.com/fesId6a.png"><img src="https://i.imgur.com/fesId6a.png"/></a>
 </details>
 
 <details>
-<summary>4. Crie pontos de parada no código; ((MEXER AQUI))</summary>
-<a href=""><img src=""/></a>
-</details>
-
-<details>
-<summary>5. Execute o jogo no modo de depuração utilizando o botão "Local Windows Debugger" no topo da IDE. ((MEXER AQUI))</summary>
+<summary>5. Execute o jogo no modo de depuração utilizando o botão "Local Windows Debugger";</summary>
 <a href="http://i.imgur.com/ABclaTp.png"><img src="http://i.imgur.com/ABclaTp.png"/></a>
 </details>
 
 <details>
-<summary>6. Avalie os estados do jogo na memória utilizando a IDE. ((MEXER AQUI))</summary>
-<a href=""><img src=""/></a>
+<summary>6. Avalie os estados do jogo na memória utilizando a IDE.</summary>
+<a href="https://i.imgur.com/XaTP9Ht.png"><img src="https://i.imgur.com/XaTP9Ht.png"/></a>
 </details>
