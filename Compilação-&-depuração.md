@@ -304,6 +304,6 @@ No explorador da solução não são todos os itens que nos interessam. A seguir
    - Definições de danos, amizade, cheiro...;
    - ...
 
-Há muito código distribuído entre os escopos e às vezes passando por todos eles, então fica difícil determinar exatamente o que está aonde. Você vai ter que explorar os arquivos, nem a equipe do Hu3 sabe tudo.
+Há muito código distribuído entre os escopos e às vezes passando por todos eles, então fica difícil determinar exatamente o que está aonde. Você vai ter que explorar os arquivos. Aliás, nós da equipe do Hu3 *não sabemos* de boa parte do que tem aí.
 
 Se quiser ver tudo o que nós já modificamos até hoje, [cheque essa página](https://github.com/Xalalau/H3LEnhanced/wiki/Nossas-Altera%C3%A7%C3%B5es).
