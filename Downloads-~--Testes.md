@@ -13,7 +13,7 @@ O objetivo desta seção é tornar o desenvolvimento do Hu3-Life ainda mais leve
   - Um arquivo LEIAME.
 
 # Hu3-Life_GitHub
-- Nosso mod de testes;
+- Nosso mod de testes (NÃO É O HU3-LIFE!!!);
 - [Download](https://github.com/Xalalau/Hu3-Life_GitHub);
 - Ele possui as seguintes modificações em cima do [HLEnhanced-Game](https://github.com/SamVanheer/HLEnhanced-Game):
   - as nossas bibliotecas (atualizadas de vez em quando);
