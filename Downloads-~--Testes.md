@@ -19,7 +19,7 @@ O objetivo dessa seção é tornar a produção mais leve e democrática.
   - Uma linda imagem de divulgação (essa logo acima);
   - Um arquivo LEIAME.
 
-### [Hu3-Life_GitHub](E:\Hu3-Life\xercesc\install_debug\cmake)
+### [Hu3-Life_GitHub](https://github.com/Xalalau/H3LEnhanced-Game)
 - Nosso mod de testes. Ele modifica o [HLEnhanced-Game](https://github.com/SamVanheer/HLEnhanced-Game) da seguinte forma:
   - as nossas bibliotecas (atualizadas de vez em quando);
   - as configuração do Hu3-Life;
