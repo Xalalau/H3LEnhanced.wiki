@@ -34,14 +34,18 @@ cd "/uma_pasta/xercesc/build"
 cmake -DCMAKE_INSTALL_PREFIX="/uma_pasta/xercesc/install" -DCMAKE_CXX_COMPILER="/usr/bin/g++-7" -DCMAKE_C_COMPILER="/usr/bin/gcc-7" -DCMAKE_CXX_FLAGS="-w -m32" -DCMAKE_C_FLAGS="-w -m32" -DBUILD_SHARED_LIBS=OFF -Dtranscoder=iconv "/uma_pasta/xercesc/src"
 ```
 
-4. Dê build no projeto:
+4. Dê build no projeto com:
 ```bash
 cmake --build . --clean-first --config Release
+```
+ou
+```bash
+cmake --build . --clean-first --config Debug
 ```
 
 5. Mova a biblioteca e seus arquivos para na pasta **install**:
 ```bash
-cmake --build . --target install --config Release
+cmake --build . --target install
 ```
 
 6. Na pasta **install**, delete as pastas **bin** e **share**, que são desnecessárias;
