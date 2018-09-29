@@ -237,7 +237,7 @@ No explorador da solução não são todos os itens que nos interessam. A seguir
    - Decalques;
    - Controles de física;
    - Sprites;
-   - Definições de danos/amizade/cheiro/física;
+   - Definições de danos/amizade/cheiro;
    - ...
 
 
