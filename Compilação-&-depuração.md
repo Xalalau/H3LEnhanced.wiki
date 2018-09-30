@@ -59,13 +59,15 @@ sudo apt install gcc-multilib g++-multilib
 
 # 3. Instalação da IDE
 
-Escolha o ambiente de desenvolvimento que você quiser desde que ele suporte projetos gerados pelo CMake e que tenha um compilador decente. Nós recomendamos o Visual Studio Code devido a sua leveza, quantidade de ferramentas e portabilidade, mas é interessante usar o VS Community porque ele é completo e seus menus são mais bonitos e fáceis de navegar. Este só perde mesmo é no quesito peso, demorando para instalar e para abrir.
+Escolha o ambiente de desenvolvimento que você quiser desde que ele suporte projetos gerados pelo CMake e que tenha um compilador decente. Nós recomendamos o Visual Studio Code devido a sua leveza, quantidade de extensões e portabilidade, mas é interessante usar o VS Community porque além de não precisar mexer com scripts ele é completo e seus menus são mais bonitos e fáceis de navegar. Este só sai perdendo mesmo no quesito peso e demora tanto para instalar quanto abrir.
 
 Se você está no *Linux*, há a possibilidade de ignorar nossas recomendações e contar com os arquivos makefile e a forte integração do terminal para ter a liberdade de escolher o que quiser. O [Atom](https://atom.io/) e o [Code::Blocks](http://www.codeblocks.org/) são boas opções.
 
 ## Visual Studio Code
 
-▇((MEXER AQUI))
+[![VS Code](https://i.imgur.com/odoREPG.png)](https://i.imgur.com/odoREPG.png)
+
+Baixe e instale o [Visual Studio Code](https://code.visualstudio.com/). Depois, adicione as extensões [C/C++](https://marketplace.visualstudio.com/items?itemName=ms-vscode.cpptools) e [GitLens — Git supercharged](https://marketplace.visualstudio.com/items?itemName=eamodio.gitlens). Tem uma aba para isso dentro da IDE, você não precisa pegar do site.
 
 ## Visual Studio Community Edition
 **(Para Windows apenas)**
@@ -215,31 +217,164 @@ Aperte "Generate".
 
 ## Visual Studio Code
 
-▇((MEXER AQUI))
+<details>
+<summary>Para abrir o projeto, clique no ícone do explorer na esquerda, depois em "Open Folder" e selecione a pasta do H3LEnhanced.</summary>
+<a href="https://i.imgur.com/JTybmz2.png"><img src="https://i.imgur.com/JTybmz2.png"/></a>
+</details>
 
 ### Compilando
 
+<details>
+<summary>1. Vá em <i>File</i> -> <i>Preferences</i> -> <i>Keyboard shortcuts</i>;</summary>
+<a href="https://i.imgur.com/vnxFm1Q.png"><img src="https://i.imgur.com/vnxFm1Q.png"/></a>
+</details>
+
+<details>
+<summary>2. Clique em <i>keybindis.json</i> (fica em um texto logo abaixo da barra de busca, no topo);</summary>
+<a href="https://i.imgur.com/MgqWFnJ.png"><img src="https://i.imgur.com/MgqWFnJ.png"/></a>
+</details>
+
+<details>
+<summary>3. Coloque isso no painel da <i>direta</i>:</summary>
+<a href="https://i.imgur.com/sdgollH.png"><img src="https://i.imgur.com/sdgollH.png"/></a>
+</details>
+
+```js
+// Place your key bindings in this file to overwrite the defaults
+[
+    { "key": "f8",          "command": "workbench.action.tasks.build" }
+]
+```
+
+<details>
+<summary>4. Aperte <i>F1</i>, escreva <i>Configure Task</i>, marque <i>Makefile</i> e <i>msbuild</i> (caso essa última opção apareça). Vai abrir o arquivo <i>tasks.json</i>;</summary>
+<a href="https://i.imgur.com/IRoETBn.png"><img src="https://i.imgur.com/IRoETBn.png"/></a>
+</details>
+
+<details>
+<summary>5. Cole o seguinte texto nele apenas substituindo <i>&#60;DIR_WITH_MAKEFILE&#62;</i> por <i>projects_linux</i> ou <i>projects_windows</i> de acordo com o seu sistema. Caso você não esteja usando essas pastas, mude o caminho do campo por completo;</summary>
+<a href="https://i.imgur.com/u5gmqtD.png"><img src="https://i.imgur.com/u5gmqtD.png"/></a>
+</details>
+
+```js
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Makefile",
+            "type": "shell",
+            "command": "make",
+            // use options.cwd property if the Makefile is not in the project root ${workspaceRoot} dir
+            "options": {
+                "cwd": "${workspaceRoot}/<DIR_WITH_MAKEFILE>"
+            },
+            // start the build without prompting for task selection, use "group": "build" otherwise
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "presentation": {
+                "echo": true,
+                "reveal": "always",
+                "focus": false,
+                "panel": "shared"
+            },
+            // arg passing example: in this case is executed make QUIET=0
+            "args": ["QUIET=0"],
+            // Use the standard less compilation problem matcher.
+            "problemMatcher": {
+                "owner": "cpp",
+                "fileLocation": ["absolute"],
+                "pattern": {
+                    "regexp": "^(.*):(\\d+):(\\d+):\\s+(warning|error):\\s+(.*)$",
+                    "file": 1,
+                    "line": 2,
+                    "column": 3,
+                    "severity": 4,
+                    "message": 5
+                }
+            }
+        }
+    ]
+}
+```
+
+<details>
+<summary>6. Agora é só apertar <i>F8</i> e ver o seu projeto compilar.</summary>
+<a href="https://i.imgur.com/4cKsyk9.png"><img src="https://i.imgur.com/4cKsyk9.png"/></a>
+</details>
+
 ### Depurando
+
+<details>
+<summary>1. Clique no símbolo de bug cortado na direita, vá em <i>No Configuration</i>, selecione <i>Add Configuration</i> e marque <i>C++</i> (no meio da tela);</summary>
+<a href=""><img src=""/></a>
+</details>
+
+<details>
+<summary>2. Cole o seguinte texto apenas mudando <i>&#60;STEAM_COMMON&#60;</i> para a sua <i>pasta common do Steam</i> e </i>Hu3-Life</i> para <i>Hu3-Life_GitHub</i> caso você esteja usando este mod;</summary>
+<a href=""><img src=""/></a>
+</details>
+
+```js
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "(gdb) Launch",
+            "type": "cppdbg",
+            "request": "launch",
+            "program": "<STEAM_COMMON>/Half-Life/hl_linux",
+            "args": ["-game", "Hu3-Life_GitHub", "-dev", "-console"],
+            "stopAtEntry": false,
+            "cwd": "<STEAM_COMMON>/Half-Life",
+            "environment": [
+                {
+                    "name" : "LD_LIBRARY_PATH",
+                    "value" : "<STEAM_COMMON>/Half-Life"
+                }
+            ],
+            "externalConsole": true,
+            "MIMode": "gdb",
+            "setupCommands": [
+                {
+                    "description": "Enable pretty-printing for gdb",
+                    "text": "-enable-pretty-printing",
+                    "ignoreFailures": true
+                }
+            ]
+        }
+    ]
+}
+```
+
+<details>
+<summary>3. Agora para depurar basta clicar no símbolo de seta verde e deixar o programa carregar o jogo (esteja com o Steam aberto).</summary>
+<a href=""><img src=""/></a>
+</details>
 
 ## Visual Studio Community Edition
 **(Para Windows apenas)**
 
 Usamos a versão 2017 mas para a 2015 é basicamente a mesma coisa.
 
-### Compilando
-
 <details>
-<summary>1. Acesse a pasta do projeto e abra o arquivo H3LEnhanced.sln;</summary>
+<summary>Para abrir o projeto, acesse a pasta dele e clique no arquivo H3LEnhanced.sln;</summary>
 <a href="https://i.imgur.com/7HS1Pv4.png"><img src="https://i.imgur.com/7HS1Pv4.png"/></a>
 </details>
 
 <details>
-<summary>2. Use a aba "Team Explorer" para gerir o Git, ela fica no explorador da solução;</summary>
+<summary>Use a aba "Team Explorer" para gerir o Git, ela fica no explorador da solução;</summary>
 <a href="https://i.imgur.com/4J309vy.png"><img src="https://i.imgur.com/4J309vy.png"/></a>
 </details>
 
+### Compilando
+
 <details>
-<summary>3. Mande compilar em modo "Release" para gerar arquivos de usuário final ou "Debug" para arquivos depuráveis.</summary>
+<summary>Mande compilar em modo "Release" para gerar arquivos de usuário final ou "Debug" para arquivos depuráveis. Você também pode clicar em um item no explorador da solução e mandar compilar só ele.</summary>
 <a href="https://i.imgur.com/b6v9Pl9.png"><img src="https://i.imgur.com/b6v9Pl9.png"/></a>
 <a href="https://i.imgur.com/kqkWP72.png"><img src="https://i.imgur.com/kqkWP72.png"/></a>
 </details>
