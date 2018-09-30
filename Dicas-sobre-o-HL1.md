@@ -32,13 +32,12 @@ Para ver mais outputs, inicie o HL com o parâmetro:
 ```
 -dev
 ```
-ou, antes de carregar um mapa, escreva no console:
+Ou, antes de carregar um mapa, escreva no console:
 ```
 developer 1
 ```
-Para ver o máximo de outputs possível, inicie o jogo compilado em modo de depuração.
-
 Se você quiser salvar todos os outputs do console para o arquivo "console.log" na pasta raiz do HL, inicie o jogo com o parâmetro:
 ```
 -condebug
 ```
+E para ver o máximo de outputs possível, inicie o jogo compilado em modo de depuração.
