@@ -153,23 +153,21 @@ Aperte "Generate".
 
 Abra a interface do CMake com o comando "cmake-qt-gui" ou com o executável de mesmo nome na pasta "bin" do .zip que você baixou na parte de requisitos.
 
-▇((MEXER AQUI)) Adicionar as imagens!
-
 <details>
 <summary>1. Digite o diretório do mod, indique a pasta do projeto e aperte "Configure";</summary>
-<a href=""><img src=""/></a>
+<a href="https://i.imgur.com/Cj5UrGv.png"><img src="https://i.imgur.com/Cj5UrGv.png"/></a>
 </details>
 
 <details>
-<summary>2. Vamos escolher "Unix Makefiles" para gerador do projeto, marcar "Use default native compilers" e escrever "Release" no campo "CMAKE_BUIL_TYPE" (ou escreva "Debug para o modo de depuração);</summary>
-<a href=""><img src=""/></a>
-<a href=""><img src=""/></a>
+<summary>2. Vamos escolher "Unix Makefiles" para gerador do projeto, marcar "Use default native compilers" e escrever "Release" no campo "CMAKE_BUIL_TYPE" (ou escreva "Debug para o modo de depuração, seria até interessante preparar outra pasta de projeto para isso já que o make só aceita 1 tipo desse por vez);</summary>
+<a href="https://i.imgur.com/qnJCB6w.png"><img src="https://i.imgur.com/qnJCB6w.png"/></a>
+<a href="https://i.imgur.com/cMheRap.png"><img src="https://i.imgur.com/cMheRap.png"/></a>
 </details>
 
 <details>
 <summary>3. Coloque a pasta common do seu Steam no campo "STEAM_COMMON" e aperte "Configure". Vai aparecer outra janela de erro;</summary>
-<a href=""><img src=""/></a>
-<a href=""><img src=""/></a>
+<a href="https://i.imgur.com/VVs3v5u.png"><img src="https://i.imgur.com/VVs3v5u.png"/></a>
+<a href="https://i.imgur.com/cMheRap.png"><img src="https://i.imgur.com/cMheRap.png"/></a>
 </details>
    
 <details>
@@ -180,7 +178,7 @@ Abra a interface do CMake com o comando "cmake-qt-gui" ou com o executável de m
 &nbsp;&nbsp;&nbsp;&nbsp;[&nbsp;&nbsp;] "USE_AS_SQL" -------> Adiciona um banco de dados. Alerta: causa crashs;<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;[&nbsp;&nbsp;] "USE_VGUI2" -------> Permite animar o HUD;<br/>
 </summary>
-<a href=""><img src=""/></a>
+<a href="https://i.imgur.com/bcXMrtZ.png"><img src="https://i.imgur.com/bcXMrtZ.png"/></a>
 </details>
 
 <details>
@@ -194,11 +192,11 @@ Abra a interface do CMake com o comando "cmake-qt-gui" ou com o executável de m
 <br/>
 <b>Ruim:</b>
 
-<a href=""><img src=""/></a>
+<a href="https://i.imgur.com/NQ9TzKU.png"><img src="https://i.imgur.com/NQ9TzKU.png"/></a>
 
 <b>Bom:</b>
 
-<a href=""><img src=""/></a>
+<a href="https://i.imgur.com/Ll8JQwv.png"><img src="https://i.imgur.com/Ll8JQwv.png"/></a>
 
 </details>
 
@@ -206,10 +204,10 @@ Abra a interface do CMake com o comando "cmake-qt-gui" ou com o executável de m
 <summary>6. marque "Advanced" e escreva:<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;"CMAKE_C_FLAGS" ------- "-m32 -fno-strict-overflow -w";<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;"CMAKE_C_FLAGS" ------- "-m32 -fno-strict-overflow -w".<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;<b>Nota</b>: ignore os campos "XercesC_INCLUDE_DIR", "XercesC_LIBRARY_DEBUG" e "XercesC_LIBRARY_RELEASE".
+&nbsp;&nbsp;&nbsp;&nbsp;<b>Nota</b>: ignore os campos "XercesC_INCLUDE_DIR", "XercesC_LIBRARY_DEBUG" e "XercesC_LIBRARY_RELEASE", caso eles apareçam.
 </summary>
-<a href=""><img src=""/></a>
-<a href=""><img src=""/></a>
+<a href="https://i.imgur.com/qqMkxVv.png"><img src="https://i.imgur.com/qqMkxVv.png"/></a>
+<a href="https://i.imgur.com/70yrtq2.png"><img src="https://i.imgur.com/70yrtq2.png"/></a>
 </details>
 <br/>
 Aperte "Generate".
