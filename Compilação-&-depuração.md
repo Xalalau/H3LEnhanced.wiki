@@ -24,7 +24,6 @@ Siga a ordem para compilar o Hu3-Life com sucesso.
 1. [Compilando e depurando](#5-compilando-e-depurando)
    1. [Visual Studio Code](#visual-studio-code-1)
    1. [Visual Studio Community Edition](#visual-studio-community-edition-1)
-   1. [Dicas sobre o HL1](#dicas-sobre-o-hl1)
 
 # 1. Requisitos
 
@@ -201,7 +200,7 @@ Abra a interface do CMake com o comando "cmake-qt-gui" ou com o executável de m
 
 <details>
 <summary>6. marque "Advanced" e escreva:<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;"CMAKE_C_FLAGS" ------- "-m32 -fno-strict-overflow -w";<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;"CMAKE_CXX_FLAGS" ------- "-m32 -fno-strict-overflow -w";<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;"CMAKE_C_FLAGS" ------- "-m32 -fno-strict-overflow -w".<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;<b>Nota 1</b>: ignore os campos "XercesC_INCLUDE_DIR", "XercesC_LIBRARY_DEBUG" e "XercesC_LIBRARY_RELEASE", caso eles apareçam;<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;<b>Nota 2</b>: se ficar aparecendo um erro em um campo "VGUI1", coloque o valor "/Alguma/Pasta/H3LEnhanced/lib/public/vgui.so" nele e mande configurar.
@@ -282,30 +281,3 @@ Usamos a versão 2017 mas para a 2015 é basicamente a mesma coisa.
 <summary>7. Se o jogo crashar durante o modo de depuração você vai receber uma pilha de chamadas e poderá checar uma a uma para entender e resolver o problema.</summary>
 <a href="https://i.imgur.com/ppOrYxD.png"><img src="https://i.imgur.com/ppOrYxD.png"/></a>
 </details>
-
-## Dicas sobre o HL1
-
-No explorador da solução não são todos os itens que nos interessam. A seguir está uma lista de locais importantes e algumas coisas que vocês podem encontrar dentro deles:
-
-- **Cliente**: "*client/game/client*"
-   - HUD;
-   - Câmera;
-   - Input
-   - ...
-- **Compartilhado**: "*client/game/shared*" ou "*hl/game/shared*" (são a mesma pasta)
-   - Armas;
-   - Importantes definições de jogador;
-   - ...
-- **Servidor**: "*hl/game/server*"
-   - Regras de jogo;
-   - Save, load;
-   - Quase todas as entidades usadas em mapas (como NPCs);
-   - Controles de física, decalques, sprites...;
-   - Definições de danos, amizade, cheiro...;
-   - ...
-
-Há muito código distribuído entre os escopos e às vezes passando por todos eles, então fica difícil determinar exatamente o que está aonde. Você vai ter que explorar os arquivos. Aliás, nós da equipe do Hu3 *não sabemos* de boa parte do que tem aí.
-
-▇((MEXER AQUI)) Adicionar dicas para os outputs de console. Developer 1, modo debug, condebug.txt...
-
-Se quiser ver tudo o que nós já modificamos até hoje, [cheque essa página](https://github.com/Xalalau/H3LEnhanced/wiki/Nossas-Altera%C3%A7%C3%B5es).
