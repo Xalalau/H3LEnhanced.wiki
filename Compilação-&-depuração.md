@@ -186,8 +186,7 @@ Abra a interface do CMake com o comando "cmake-qt-gui" ou com o executável de m
 &nbsp;&nbsp;&nbsp;&nbsp;"SDL2_DIR" ------- "/Alguma/Pasta/H3LEnhanced/external/SDL2/lib/libSDL2-2.0.so.0";<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;"tier0_DIR" ------- "/Alguma/Pasta/H3LEnhanced/lib/public/libtier0.so";<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;"vgui_DIR": ------- "/Alguma/Pasta/H3LEnhanced/lib/public/vgui.so";<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;"vtslib_DIR" ------- "/Alguma/Pasta/H3LEnhanced/lib/public/libvstdlib.so".<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;<b>Nota</b>: se ficar aparecendo um erro em um campo "VGUI1", coloque o valor "/Alguma/Pasta/H3LEnhanced/lib/public/vgui.so" nele e mande configurar;
+&nbsp;&nbsp;&nbsp;&nbsp;"vtslib_DIR" ------- "/Alguma/Pasta/H3LEnhanced/lib/public/libvstdlib.so".
 </summary>
 <br/>
 <b>Ruim:</b>
@@ -204,7 +203,8 @@ Abra a interface do CMake com o comando "cmake-qt-gui" ou com o executável de m
 <summary>6. marque "Advanced" e escreva:<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;"CMAKE_C_FLAGS" ------- "-m32 -fno-strict-overflow -w";<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;"CMAKE_C_FLAGS" ------- "-m32 -fno-strict-overflow -w".<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;<b>Nota</b>: ignore os campos "XercesC_INCLUDE_DIR", "XercesC_LIBRARY_DEBUG" e "XercesC_LIBRARY_RELEASE", caso eles apareçam.
+&nbsp;&nbsp;&nbsp;&nbsp;<b>Nota 1</b>: ignore os campos "XercesC_INCLUDE_DIR", "XercesC_LIBRARY_DEBUG" e "XercesC_LIBRARY_RELEASE", caso eles apareçam;<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;<b>Nota 2</b>: se ficar aparecendo um erro em um campo "VGUI1", coloque o valor "/Alguma/Pasta/H3LEnhanced/lib/public/vgui.so" nele e mande configurar.
 </summary>
 <a href="https://i.imgur.com/qqMkxVv.png"><img src="https://i.imgur.com/qqMkxVv.png"/></a>
 <a href="https://i.imgur.com/70yrtq2.png"><img src="https://i.imgur.com/70yrtq2.png"/></a>
