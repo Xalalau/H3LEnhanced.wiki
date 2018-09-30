@@ -23,7 +23,7 @@ Há muito código distribuído entre os escopos e às vezes passando por todos e
 
 # Console outputs
 
-Esse é o código para imprimir mensagens no console pelo código:
+Essa é a função para imprimir mensagens no console pelo código:
 ```C++
 ALERT(at_console, "minha mensagem igual printf: %d, %s, %c", inteiro, array, char);
 ```
