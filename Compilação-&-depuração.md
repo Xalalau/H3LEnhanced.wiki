@@ -65,15 +65,22 @@ Se você está no *Linux*, há a possibilidade de ignorar nossas recomendações
 
 ## Visual Studio Code
 
-[![VS Code](https://i.imgur.com/odoREPG.png)](https://i.imgur.com/odoREPG.png)
+<details>
+<summary><i># Clique aqui para ver a interface.<i></summary>
+<a href="http://i.imgur.com/odoREPG.jpg"><img src="http://i.imgur.com/odoREPG.jpg"/></a>
+</details>
+<br/>
 
 Baixe e instale o [Visual Studio Code](https://code.visualstudio.com/). Depois, adicione as extensões [C/C++](https://marketplace.visualstudio.com/items?itemName=ms-vscode.cpptools) e [GitLens — Git supercharged](https://marketplace.visualstudio.com/items?itemName=eamodio.gitlens). Tem uma aba para isso dentro da IDE, você não precisa pegar do site.
 
 ## Visual Studio Community Edition
 **(Para Windows apenas)**
 
-[![Int.wind](https://i.imgur.com/08dx64P.png)](https://i.imgur.com/08dx64P.png)
-
+<details>
+<summary><i># Clique aqui para ver a interface.<i></summary>
+<a href="http://i.imgur.com/08dx64P.jpg"><img src="http://i.imgur.com/08dx64P.jpg"/></a>
+</details>
+<br/>
 Baixe e instale o [Visual Studio Community Edition](https://www.visualstudio.com/downloads/) versão 2015 ou 2017, levando em com conta que:
 
 <details>
@@ -99,8 +106,11 @@ set( GAME_BASE_PATH "${GAME_BIN_PATH}/Hu3-Life_GitHub" )
 
 ## Windows
 
-[![GeralW](https://i.imgur.com/FTRhGmf.png)](https://i.imgur.com/FTRhGmf.png)
-
+<details>
+<summary><i># Clique aqui para ver o resultado final.<i></summary>
+<a href="http://i.imgur.com/FTRhGmf.jpg"><img src="http://i.imgur.com/FTRhGmf.jpg"/></a>
+</details>
+<br/>
 <details>
 <summary>1. Digite o diretório do mod, indique a pasta do projeto e aperte "Configure";</summary>
 <a href="http://i.imgur.com/XUxmneJ.jpg"><img src="http://i.imgur.com/XUxmneJ.jpg"/></a>
@@ -150,8 +160,11 @@ Aperte "Generate".
 
 ## Linux
 
-[![Geral](https://i.imgur.com/skBpuX7.png)](https://i.imgur.com/skBpuX7.png)
-
+<details>
+<summary><i># Clique aqui para ver o resultado final.<i></summary>
+<a href="http://i.imgur.com/skBpuX7.jpg"><img src="http://i.imgur.com/skBpuX7.jpg"/></a>
+</details>
+<br/>
 Abra a interface do CMake com o comando "cmake-qt-gui" ou com o executável de mesmo nome na pasta "bin" do .zip que você baixou na parte de requisitos.
 
 <details>
@@ -310,9 +323,15 @@ Aperte "Generate".
 <summary>1. Clique no símbolo de bug cortado na direita, vá em <i>No Configuration</i>, selecione <i>Add Configuration</i> e marque <i>C++</i> (no meio da tela);</summary>
 <a href=""><img src=""/></a>
 </details>
+<br/>
+2. No Linux Mint foi necessário instalar alguns pacotes 32 bits:
+```bash
+sudo apt install libgtk2.0-0:i386 libnss3-dev:i386 -y && mkdir hu3 && cd hu3 && wget http://ftp.us.debian.org/debian/pool/main/libp/libpng/libpng12-0_1.2.50-2+deb8u3_i386.deb && wget http://security.ubuntu.com/ubuntu/pool/main/libg/libgcrypt11/libgcrypt11_1.5.3-2ubuntu4.6_i386.deb && sudo dpkg -i *.deb && rm *.deb && cd .. && rm -R hu3
+
+```
 
 <details>
-<summary>2. Cole o seguinte texto apenas mudando <i>&#60;STEAM_COMMON&#60;</i> para a sua <i>pasta common do Steam</i> e </i>Hu3-Life</i> para <i>Hu3-Life_GitHub</i> caso você esteja usando este mod;</summary>
+<summary>3. Cole o seguinte texto apenas mudando <i>&#60;STEAM_COMMON&#62;</i> para a sua <i>pasta common do Steam</i> e </i>Hu3-Life</i> para <i>Hu3-Life_GitHub</i> caso você esteja usando este mod;</summary>
 <a href=""><img src=""/></a>
 </details>
 
@@ -328,7 +347,7 @@ Aperte "Generate".
             "type": "cppdbg",
             "request": "launch",
             "program": "<STEAM_COMMON>/Half-Life/hl_linux",
-            "args": ["-game", "Hu3-Life_GitHub", "-dev", "-console"],
+            "args": ["-game", "Hu3-Life_GitHub", "-dev", "-console", "-windowed"],
             "stopAtEntry": false,
             "cwd": "<STEAM_COMMON>/Half-Life",
             "environment": [
@@ -352,7 +371,7 @@ Aperte "Generate".
 ```
 
 <details>
-<summary>3. Agora para depurar basta clicar no símbolo de seta verde e deixar o programa carregar o jogo (esteja com o Steam aberto).</summary>
+<summary>4. Agora para depurar basta clicar no símbolo de seta verde e deixar o programa carregar o jogo (esteja com o Steam aberto).</summary>
 <a href=""><img src=""/></a>
 </details>
 
