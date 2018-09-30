@@ -159,13 +159,13 @@ Abra a interface do CMake com o comando "cmake-qt-gui" ou com o executável de m
 </details>
 
 <details>
-<summary>2. Vamos escolher "Unix Makefiles" para gerador do projeto, marcar "Use default native compilers" e escrever "Release" no campo "CMAKE_BUIL_TYPE" (ou escreva "Debug para o modo de depuração, seria até interessante preparar outra pasta de projeto para isso já que o make só aceita 1 tipo desse por vez);</summary>
+<summary>2. Vamos escolher "Unix Makefiles" para gerador do projeto e marcar "Use default native compilers". Vai aparecer uma mensagem de erro;</summary>
 <a href="https://i.imgur.com/qnJCB6w.png"><img src="https://i.imgur.com/qnJCB6w.png"/></a>
-<a href="https://i.imgur.com/cMheRap.png"><img src="https://i.imgur.com/cMheRap.png"/></a>
+<a href="https://i.imgur.com/JC9A7Ty.png"><img src="https://i.imgur.com/JC9A7Ty.png"/></a>
 </details>
 
 <details>
-<summary>3. Coloque a pasta common do seu Steam no campo "STEAM_COMMON" e aperte "Configure". Vai aparecer outra janela de erro;</summary>
+<summary>3. Coloque a pasta common do seu Steam no campo "STEAM_COMMON", escreva "Release" no campo "CMAKE_BUIL_TYPE" [ou "Debug para o modo de depuração; seria até interessante preparar outra pasta de projeto para isso na verdade, já que o make só aceita 1 tipo por vez) e aperte "Configure". Vai aparecer outra janela de erro;</summary>
 <a href="https://i.imgur.com/VVs3v5u.png"><img src="https://i.imgur.com/VVs3v5u.png"/></a>
 <a href="https://i.imgur.com/cMheRap.png"><img src="https://i.imgur.com/cMheRap.png"/></a>
 </details>
