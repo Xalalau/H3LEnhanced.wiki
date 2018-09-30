@@ -1,7 +1,7 @@
 O objetivo desta seção é tornar o desenvolvimento do Hu3-Life ainda mais leve e democrático!
 
 # Hu3-Life SDk
-- Um kit de desenvolvimento para o Half-Life organizado por nós;
+- Um kit de desenvolvimento para o Half-Life, organizado por nós;
 - [Download](https://www.dropbox.com/sh/3s7h605zd8w2muj/AABEwlGMf3Kn4BJYAnhmg5U0a?dl=0);
 - Ele contém:
   - Ferramentas para todas as áreas do jogo;
