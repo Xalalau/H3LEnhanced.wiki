@@ -1,0 +1,44 @@
+# Estrutura de pastas
+
+No explorador da solução não são todos os itens que nos interessam. A seguir está uma lista de locais importantes e algumas coisas que vocês podem encontrar dentro deles:
+
+- **Cliente**: "*client/game/client*"
+   - HUD;
+   - Câmera;
+   - Input
+   - ...
+- **Compartilhado**: "*client/game/shared*" ou "*hl/game/shared*" (são a mesma pasta)
+   - Armas;
+   - Importantes definições de jogador;
+   - ...
+- **Servidor**: "*hl/game/server*"
+   - Regras de jogo;
+   - Save, load;
+   - Quase todas as entidades usadas em mapas (como NPCs);
+   - Controles de física, decalques, sprites...;
+   - Definições de danos, amizade, cheiro...;
+   - ...
+
+Há muito código distribuído entre os escopos e às vezes passando por todos eles, então fica difícil determinar exatamente o que está aonde. Você vai ter que explorar os arquivos. Aliás, nós da equipe do Hu3 *não sabemos* de boa parte do que tem aí.
+
+# Console outputs
+
+Para imprimir mensagens no console, utilize o comando:
+```C++
+ALERT(at_console, "minha mensagem igual printf: %d, %s, %c", inteiro, array, char);
+```
+
+Para ver mais outputs, inicie o HL com o parâmetro:
+```
+-dev
+```
+ou, antes de carregar um mapa, escreva no console:
+```
+developer 1
+```
+Para ver o máximo de outputs possível, inicie o jogo compilado em modo de depuração.
+
+Se você quiser salvar todos os outputs do console para o arquivo "console.log" na pasta raiz do HL, inicie o jogo com o parâmetro:
+```
+-condebug
+```
