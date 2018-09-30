@@ -12,6 +12,8 @@ Para poupar tempo, achamos melhor deixar disponíveis para baixar algumas versõ
 
 Para ser claro, se você fizer o download aqui não será necessário seguir adiante neste guia. É só extrair os arquivos no sistema e usar. Contudo, agora você vai ter que escolher entre as pastas **Debug** ou **Release** ao invés de **install** no guia de compilação do H3LEnhanced, essa é a única diferença.
 
+----
+
 # Requerimentos
 
 - [CMake](https://cmake.org/) 3.11.4 ou superior instalado (_Exige que a opção "**Add CMake to the system PATH for all users**" tenha sido marcada durante a instalação em Windows! No Linux é só usar o executável "**cmake**" que vem dentro da pasta **bin**_);
