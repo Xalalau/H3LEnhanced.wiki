@@ -9,7 +9,7 @@ O objetivo desta seção é tornar o desenvolvimento do Hu3-Life ainda mais leve
   - Diversos tutoriais que nós mesmos escrevemos;
   - Packs;
   - Padrões;
-  - Uma linda imagem de divulgação (essa logo acima);
+  - Uma linda imagem de divulgação;
   - Um arquivo LEIAME.
 
 # Hu3-Life_GitHub
