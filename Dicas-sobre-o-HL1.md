@@ -36,8 +36,8 @@ Ou, antes de carregar um mapa, escreva no console:
 ```
 developer 1
 ```
-Se você quiser salvar todos os outputs do console para o arquivo "console.log" na pasta raiz do HL, inicie o jogo com o parâmetro:
+Se você quiser salvar todo o texto para o arquivo "console.log", na pasta raiz do HL, inicie o mod com o parâmetro:
 ```
 -condebug
 ```
-E para ver o máximo de outputs possível, inicie o jogo compilado em modo de depuração.
+E para ver o máximo de outputs possível, inicie o jogo pelo modo de depuração.
