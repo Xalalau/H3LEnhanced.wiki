@@ -23,9 +23,9 @@ Há muito código distribuído entre os escopos e às vezes passando por todos e
 
 # Console outputs
 
-Essa é a função para imprimir mensagens no console pelo código:
+Essa é a função para imprimir mensagens no console:
 ```C++
-ALERT(at_console, "minha mensagem igual printf: %d, %s, %c\n", inteiro, array, caractere);
+ALERT(at_console, "minha mensagem igual printf: %d, %s\n", inteiro, array);
 ```
 
 Para ver mais outputs, inicie o HL com o parâmetro:
