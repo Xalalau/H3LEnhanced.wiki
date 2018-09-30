@@ -8,7 +8,7 @@ Para poupar tempo, achamos melhor deixar disponíveis para baixar algumas versõ
 
 - [Para Windows](https://www.dropbox.com/s/n7foyxnwti9vdtf/Xerces-c_3.2.0_windows.7z?dl=0), gerada pelo VS 2017 no Windows 7;
 - [Para Linux](https://www.dropbox.com/s/edmsvtq376ht81n/Xerces-c_3.2.0_Linux.7z?dl=0), gerada pelo g++-7 no Linux Mint 19; e
-- [Para Mac](), *por fazer*.
+- [Para Mac](), *por gerar*.
 
 Para ser claro, se você fizer o download aqui não será necessário seguir adiante neste guia. É só posicionar as pastas no sistema e usar. Contudo, agora você vai ter que escolher entre **Debug** ou **Release** ao invés de **install** no guia de compilação do H3LEnhanced, essa é a única diferença.
 
