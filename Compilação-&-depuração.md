@@ -1,5 +1,3 @@
-▇((MEXER AQUI)) Este documento está sendo atualizado: Nota: eu só posso tirar essa linha daqui depois de resolver todas as iguais a ela e de ler satisfatoriamente o texto.
-
 Todos os símbolos de seta (▶) são clicáveis e mostram ou escondem conteúdo.
 
 # Instruções originais
@@ -9,72 +7,25 @@ Para mais detalhes, veja as instruções no repositório upstream:
 
 Contudo, recomendamos fortemente que você siga as nossas explicações, pois elas são *exageradamente* passo-a-passo (e em Português).
 
-# Índice
-
-Siga a ordem para compilar o Hu3-Life com sucesso.
-
-1. [Requisitos](#1-requisitos)
-1. [Considerações](#2-considerações)
-1. [Instalação da IDE](#3-instalação-da-ide)
-   1. [Visual Studio Code](#visual-studio-code)
-   1. [Visual Studio Community Edition](#visual-studio-community-edition)
-1. [Configurando com CMake](#4-configurando-com-cmake)
-   1. [Windows](#windows)
-   1. [Linux](#linux)
-1. [Compilando e depurando](#5-compilando-e-depurando)
-   1. [Visual Studio Code](#visual-studio-code-1)
-   1. [Visual Studio Community Edition](#visual-studio-community-edition-1)
-
-# 1. Requisitos
+# Requisitos
 
 - [Half-Life 1](http://store.steampowered.com/app/70/) comprado e instalado no Steam;
 - [Hu3-Life_GitHub](https://github.com/xalalau/H3LEnhanced/wiki/Downloads-~--Testes) extraído e posicionado dentro do HL1;
 - [CMake](https://cmake.org/) 3.11.4 ou superior instalado;
 - [Xerces-c](https://github.com/Xalalau/H3LEnhanced/wiki/Requisito:-Xerces) 3.2.0;
-- [H3LEnhanced](https://github.com/xalalau/H3LEnhanced) clonado ou extraído do zip.
+- [H3LEnhanced](https://github.com/xalalau/H3LEnhanced) baixado, extraído e renomeado para Hu3-Life.
 
-Se você estiver no *Linux*:
+# Considerações
 
-1. Certifique-se de que as versões do gcc e do g++ são 5 ou superior, preferencialmente a 7. Caso elas estejam antigas, atualize-as. O comando a seguir vai te dar essas informações:
-```sh
-gcc --version && g++ --version
-```
-
-2. Instale os pacotes gcc-multilib e g++-multilib para compatibilidade com 32 bis:
-```sh
-sudo apt install gcc-multilib g++-multilib
-```
-
-3. Não tente compilar o Hu3-Life em uma partição NTFS! Faça o procedimento em uma EXT4 ou semelhante.
-
-# 2. Considerações
-
-1. Utilizamos as subpastas "...\H3LEnhanced\projects_windows" e ".../H3LEnhanced/projects_linux" para guardar os nossos projetos; o Git está configurado para ignorá-las. Sugerimos que você também utilize essa estrutura;
+1. Utilizamos subpastas "...\H3LEnhanced\projects_*" para guardar os nossos projetos; o Git está configurado para ignorá-las. Sugerimos que você também utilize essa estrutura;
 
 1. Usar versões diferentes do HL ou da GoldSource (como WON, Xash3D, NGHL, "pre-SteamPipe 2013 update" ou LAN/"Non-Steam") provavelmente resultará em crashs e bugs. Se você deseja compilar nosso código para uma dessas bases, tirando a pirata, terá que esperar ou se virar. Veja mais detalhes [aqui](https://github.com/SamVanheer/HLEnhanced/wiki/Compiling);
 
-1. Se você deseja compilar as bibliotecas no Mac, faça isso [se guiando pela nossa configuração do Travis](https://github.com/Xalalau/H3LEnhanced/blob/master/.travis.yml), que gera, com sucesso, arquivos experimentais para esse sistema. Nós não fornecemos tutoriais nesse caso, infelizmente. Leia mais informações [aqui](https://github.com/SamVanheer/HLEnhanced/wiki/Compiling);
+----
 
-1. Ao nos referirmos a Windows e Linux, estamos falando do Windows 7 e 10 ou do Ubuntu 18.04 e seus derivados, como o Linux Mint 19.
+# Windows
 
-# 3. Instalação da IDE
-
-Escolha o ambiente de desenvolvimento que você quiser desde que ele suporte projetos gerados pelo CMake e que tenha um compilador decente. Nós recomendamos o Visual Studio Code devido a sua leveza, quantidade de extensões e portabilidade, mas é interessante usar o VS Community porque além de não precisar mexer com scripts ele é completo e seus menus são mais bonitos e fáceis de navegar. Este só sai perdendo mesmo no quesito peso e demora tanto para instalar quanto abrir.
-
-Se você está no *Linux*, há a possibilidade de ignorar nossas recomendações e contar com os arquivos makefile e a forte integração do terminal para ter a liberdade de escolher o que quiser. O [Atom](https://atom.io/) e o [Code::Blocks](http://www.codeblocks.org/) são boas opções.
-
-## Visual Studio Code
-
-<details>
-<summary><i># Clique aqui para ver a interface.<i></summary>
-<a href="http://i.imgur.com/odoREPG.jpg"><img src="http://i.imgur.com/odoREPG.jpg"/></a>
-</details>
-<br/>
-
-Baixe e instale o [Visual Studio Code](https://code.visualstudio.com/). Depois, adicione as extensões [C/C++](https://marketplace.visualstudio.com/items?itemName=ms-vscode.cpptools) e [GitLens — Git supercharged](https://marketplace.visualstudio.com/items?itemName=eamodio.gitlens). Tem uma aba para isso dentro da IDE, você não precisa pegar do site.
-
-## Visual Studio Community Edition
-**(Para Windows apenas)**
+## 1. Vamos usar o Visual Studio Community Edition
 
 <details>
 <summary><i># Clique aqui para ver a interface.<i></summary>
@@ -93,18 +44,7 @@ Baixe e instale o [Visual Studio Community Edition](https://www.visualstudio.com
 <a href="http://i.imgur.com/FtLcIlu.jpg"><img src="http://i.imgur.com/FtLcIlu.jpg"/></a>
 </details>
 
-# 4. Configurando com CMake
-
-Se você estiver usando o Hu3-Life_GitHub como base, é melhor redirecionar a saída das bibliotecas para ele, já que o código está configurado para enviá-las ao Hu3-Life. Para fazer isso, abra o arquivo "H3LEnhanced/CMakeLists.txt" e mude a linha:
-```
-set( GAME_BASE_PATH "${GAME_BIN_PATH}/Hu3-Life" )
-```
-para
-```
-set( GAME_BASE_PATH "${GAME_BIN_PATH}/Hu3-Life_GitHub" )
-```
-
-## Windows
+## 2. Configurando o projeto com CMake
 
 <details>
 <summary><i># Clique aqui para ver o resultado final.<i></summary>
@@ -158,7 +98,77 @@ set( GAME_BASE_PATH "${GAME_BIN_PATH}/Hu3-Life_GitHub" )
 <br/>
 Aperte "Generate".
 
-## Linux
+## 3. Compilando
+
+<details>
+<summary>Para abrir o projeto, acesse a pasta dele e clique no arquivo H3LEnhanced.sln;</summary>
+<a href="https://i.imgur.com/7HS1Pv4.png"><img src="https://i.imgur.com/7HS1Pv4.png"/></a>
+</details>
+
+<details>
+<summary>Mande compilar em modo "Release" para gerar arquivos de usuário final ou "Debug" para arquivos depuráveis. Você também pode clicar em um item no explorador da solução e mandar compilar só ele.</summary>
+<a href="https://i.imgur.com/b6v9Pl9.png"><img src="https://i.imgur.com/b6v9Pl9.png"/></a>
+<a href="https://i.imgur.com/kqkWP72.png"><img src="https://i.imgur.com/kqkWP72.png"/></a>
+</details>
+
+<details>
+<summary><b>Nota:</b> Use a aba "Team Explorer" para gerir o Git, ela fica no explorador da solução;</summary>
+<a href="https://i.imgur.com/4J309vy.png"><img src="https://i.imgur.com/4J309vy.png"/></a>
+</details>
+
+## 4. Depurando
+
+<details>
+<summary>1. Marque o modo "debug";</summary>
+<a href="http://i.imgur.com/Gndk46a.png"><img src="http://i.imgur.com/Gndk46a.png"/></a>
+</details>
+
+<details>
+<summary>2. Clique com o botão direito do mouse em "client" no explorador da solução e selecione "Properties". Na aba "Debugging", acerte:<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;"commands" ------- "E:\SteamLibrary\steamapps\common\Half-Life\hl.exe";<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;"commands arguments" ------- "-game Hu3-Life -dev -console";<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;"working directory" ------- "E:\SteamLibrary\steamapps\common\Half-Life".
+</summary>
+<a href="http://i.imgur.com/naei2VR.png"><img src="http://i.imgur.com/naei2VR.png"/></a>
+
+<a href="http://i.imgur.com/oFaRh6o.png"><img src="http://i.imgur.com/oFaRh6o.png"/></a>
+</details>
+&nbsp;&nbsp;&nbsp;&nbsp;3. Repita o passo anterior para o "hl", no explorador da solução;
+<details>
+<summary>4. Crie pontos de interrupção para pausar a execução e checar a memória. Visualmente eles são pontos vermelhos que marcamos logo ao lado das linhas. Clique aqui e veja a imagem;</summary>
+<a href="https://i.imgur.com/fesId6a.png"><img src="https://i.imgur.com/fesId6a.png"/></a>
+</details>
+
+<details>
+<summary>5. Execute o jogo no modo de depuração utilizando o botão "Local Windows Debugger";</summary>
+<a href="http://i.imgur.com/ABclaTp.png"><img src="http://i.imgur.com/ABclaTp.png"/></a>
+</details>
+
+<details>
+<summary>6. Avalie os estados do jogo na memória utilizando a IDE;</summary>
+<a href="https://i.imgur.com/XaTP9Ht.png"><img src="https://i.imgur.com/XaTP9Ht.png"/></a>
+</details>
+
+<details>
+<summary>7. Se o jogo crashar durante o modo de depuração você vai receber uma pilha de chamadas e poderá checar uma a uma para entender e resolver o problema.</summary>
+<a href="https://i.imgur.com/ppOrYxD.png"><img src="https://i.imgur.com/ppOrYxD.png"/></a>
+</details>
+
+----
+
+# Linux
+
+## Vamos usar o Visual Studio Code
+
+<details>
+<summary><i># Clique aqui para ver a interface.<i></summary>
+<a href="http://i.imgur.com/odoREPG.jpg"><img src="http://i.imgur.com/odoREPG.jpg"/></a>
+</details>
+<br/>
+
+Baixe e instale o [Visual Studio Code](https://code.visualstudio.com/). Depois, adicione as extensões [C/C++](https://marketplace.visualstudio.com/items?itemName=ms-vscode.cpptools) e [GitLens — Git supercharged](https://marketplace.visualstudio.com/items?itemName=eamodio.gitlens). Tem uma aba para isso dentro da IDE, você não precisa pegar do site.
+
+## 2. Configurando o projeto com CMake
 
 <details>
 <summary><i># Clique aqui para ver o resultado final.<i></summary>
@@ -226,29 +236,37 @@ Abra a interface do CMake com o comando "cmake-qt-gui" ou com o executável de m
 <br/>
 Aperte "Generate".
 
-# 5. Compilando e depurando
+## 3. Compilando
 
-## Visual Studio Code
+&nbsp;&nbsp;&nbsp;&nbsp;<b>Nota:</b> Não tente compilar o Hu3-Life em uma partição NTFS! Faça o procedimento em uma EXT4 ou semelhante.
+
+&nbsp;&nbsp;&nbsp;&nbsp;1. Certifique-se de que as versões do gcc e do g++ são 5 ou superior, preferencialmente a 7. Caso elas estejam antigas, atualize-as. O comando a seguir vai te dar essas informações:
+```sh
+gcc --version && g++ --version
+```
+
+&nbsp;&nbsp;&nbsp;&nbsp;2. Instale os pacotes gcc-multilib e g++-multilib para compatibilidade com 32 bis:
+```sh
+sudo apt install gcc-multilib g++-multilib
+```
 
 <details>
-<summary>Para abrir o projeto, clique no ícone do explorer na esquerda, depois em "Open Folder" e selecione a pasta do H3LEnhanced.</summary>
+<summary>3. Para abrir o projeto, clique no ícone do explorer na esquerda, depois em "Open Folder" e selecione a pasta do H3LEnhanced.</summary>
 <a href="https://i.imgur.com/JTybmz2.png"><img src="https://i.imgur.com/JTybmz2.png"/></a>
 </details>
 
-### Compilando
-
 <details>
-<summary>1. Vá em <i>File</i> -> <i>Preferences</i> -> <i>Keyboard shortcuts</i>;</summary>
+<summary>4. Vá em <i>File</i> -> <i>Preferences</i> -> <i>Keyboard shortcuts</i>;</summary>
 <a href="https://i.imgur.com/vnxFm1Q.png"><img src="https://i.imgur.com/vnxFm1Q.png"/></a>
 </details>
 
 <details>
-<summary>2. Clique em <i>keybindis.json</i> (fica em um texto logo abaixo da barra de busca, no topo);</summary>
+<summary>5. Clique em <i>keybindis.json</i> (fica em um texto logo abaixo da barra de busca, no topo);</summary>
 <a href="https://i.imgur.com/MgqWFnJ.png"><img src="https://i.imgur.com/MgqWFnJ.png"/></a>
 </details>
 
 <details>
-<summary>3. Coloque isso no painel da <i>direta</i>:</summary>
+<summary>6. Coloque isso no painel da <i>direta</i>:</summary>
 <a href="https://i.imgur.com/sdgollH.png"><img src="https://i.imgur.com/sdgollH.png"/></a>
 </details>
 
@@ -260,12 +278,12 @@ Aperte "Generate".
 ```
 
 <details>
-<summary>4. Aperte <i>F1</i>, escreva <i>Configure Task</i>, marque <i>Makefile</i> e <i>msbuild</i> (caso essa última opção apareça). Vai abrir o arquivo <i>tasks.json</i>;</summary>
+<summary>7. Aperte <i>F1</i>, escreva <i>Configure Task</i>, marque <i>Makefile</i> e <i>msbuild</i> (caso essa última opção apareça). Vai abrir o arquivo <i>tasks.json</i>;</summary>
 <a href="https://i.imgur.com/IRoETBn.png"><img src="https://i.imgur.com/IRoETBn.png"/></a>
 </details>
 
 <details>
-<summary>5. Cole o seguinte texto nele apenas substituindo <i>&#60;DIR_WITH_MAKEFILE&#62;</i> por <i>projects_linux</i> ou <i>projects_windows</i> de acordo com o seu sistema. Caso você não esteja usando essas pastas, mude o caminho do campo por completo;</summary>
+<summary>8. Cole o seguinte texto nele apenas substituindo <i>&#60;DIR_WITH_MAKEFILE&#62;</i> por <i>projects_linux</i> ou <i>projects_windows</i> de acordo com o seu sistema. Caso você não esteja usando essas pastas, mude o caminho do campo por completo;</summary>
 <a href="https://i.imgur.com/u5gmqtD.png"><img src="https://i.imgur.com/u5gmqtD.png"/></a>
 </details>
 
@@ -313,15 +331,15 @@ Aperte "Generate".
 ```
 
 <details>
-<summary>6. Agora é só apertar <i>F8</i> e ver o seu projeto compilar.</summary>
+<summary>9. Agora é só apertar <i>F8</i> e ver o seu projeto compilar.</summary>
 <a href="https://i.imgur.com/4cKsyk9.png"><img src="https://i.imgur.com/4cKsyk9.png"/></a>
 </details>
 
-### Depurando
+## 4. Depurando
 
 <details>
 <summary>1. Clique no símbolo de bug cortado na direita, vá em <i>No Configuration</i>, selecione <i>Add Configuration</i> e marque <i>C++</i> (no meio da tela);</summary>
-<a href=""><img src=""/></a>
+<a href="https://i.imgur.com/mu4NVtV.png"><img src="https://i.imgur.com/mu4NVtV.png"/></a>
 </details>
 <br/>
 &nbsp;&nbsp;&nbsp;&nbsp;2. No Linux Mint 19 foi necessário instalar alguns pacotes 32 bits:
@@ -333,7 +351,7 @@ sudo apt install libgtk2.0-0:i386 libnss3-dev:i386 -y && mkdir hu3 && cd hu3 && 
 
 <details>
 <summary>3. Cole o seguinte texto apenas mudando <i>&#60;STEAM_COMMON&#62;</i> para a sua <i>pasta common do Steam</i> e </i>Hu3-Life</i> para <i>Hu3-Life_GitHub</i> caso você esteja usando este mod;</summary>
-<a href=""><img src=""/></a>
+<a href="https://i.imgur.com/7MhVrHa.png"><img src="https://i.imgur.com/7MhVrHa.png"/></a>
 </details>
 
 ```js
@@ -373,66 +391,12 @@ sudo apt install libgtk2.0-0:i386 libnss3-dev:i386 -y && mkdir hu3 && cd hu3 && 
 
 <details>
 <summary>4. Agora para depurar basta clicar no símbolo de seta verde e deixar o programa carregar o jogo (esteja com o Steam aberto).</summary>
-<a href=""><img src=""/></a>
+<a href="https://i.imgur.com/ASpqYSU.png"><img src="https://i.imgur.com/ASpqYSU.png"/></a>
 </details>
 
-## Visual Studio Community Edition
-**(Para Windows apenas)**
+----
 
-Usamos a versão 2017 mas para a 2015 é basicamente a mesma coisa.
+# Mac
 
-<details>
-<summary>Para abrir o projeto, acesse a pasta dele e clique no arquivo H3LEnhanced.sln;</summary>
-<a href="https://i.imgur.com/7HS1Pv4.png"><img src="https://i.imgur.com/7HS1Pv4.png"/></a>
-</details>
+Se você deseja compilar as bibliotecas no Mac, faça isso [se guiando pela nossa configuração do Travis](https://github.com/Xalalau/H3LEnhanced/blob/master/.travis.yml), que gera, com sucesso, arquivos experimentais para esse sistema. Nós não fornecemos tutoriais nesse caso, infelizmente. Leia mais informações [aqui](https://github.com/SamVanheer/HLEnhanced/wiki/Compiling);
 
-<details>
-<summary>Use a aba "Team Explorer" para gerir o Git, ela fica no explorador da solução;</summary>
-<a href="https://i.imgur.com/4J309vy.png"><img src="https://i.imgur.com/4J309vy.png"/></a>
-</details>
-
-### Compilando
-
-<details>
-<summary>Mande compilar em modo "Release" para gerar arquivos de usuário final ou "Debug" para arquivos depuráveis. Você também pode clicar em um item no explorador da solução e mandar compilar só ele.</summary>
-<a href="https://i.imgur.com/b6v9Pl9.png"><img src="https://i.imgur.com/b6v9Pl9.png"/></a>
-<a href="https://i.imgur.com/kqkWP72.png"><img src="https://i.imgur.com/kqkWP72.png"/></a>
-</details>
-
-### Depurando
-
-<details>
-<summary>1. Marque o modo "debug";</summary>
-<a href="http://i.imgur.com/Gndk46a.png"><img src="http://i.imgur.com/Gndk46a.png"/></a>
-</details>
-
-<details>
-<summary>2. Clique com o botão direito do mouse em "client" no explorador da solução e selecione "Properties". Na aba "Debugging", acerte:<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;"commands" ------- "E:\SteamLibrary\steamapps\common\Half-Life\hl.exe";<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;"commands arguments" ------- "-game Hu3-Life -dev -console";<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;"working directory" ------- "E:\SteamLibrary\steamapps\common\Half-Life".
-</summary>
-<a href="http://i.imgur.com/naei2VR.png"><img src="http://i.imgur.com/naei2VR.png"/></a>
-
-<a href="http://i.imgur.com/oFaRh6o.png"><img src="http://i.imgur.com/oFaRh6o.png"/></a>
-</details>
-&nbsp;&nbsp;&nbsp;&nbsp;3. Repita o passo anterior para o "hl", no explorador da solução;
-<details>
-<summary>4. Crie pontos de interrupção para pausar a execução e checar a memória. Visualmente eles são pontos vermelhos que marcamos logo ao lado das linhas. Clique aqui e veja a imagem;</summary>
-<a href="https://i.imgur.com/fesId6a.png"><img src="https://i.imgur.com/fesId6a.png"/></a>
-</details>
-
-<details>
-<summary>5. Execute o jogo no modo de depuração utilizando o botão "Local Windows Debugger";</summary>
-<a href="http://i.imgur.com/ABclaTp.png"><img src="http://i.imgur.com/ABclaTp.png"/></a>
-</details>
-
-<details>
-<summary>6. Avalie os estados do jogo na memória utilizando a IDE;</summary>
-<a href="https://i.imgur.com/XaTP9Ht.png"><img src="https://i.imgur.com/XaTP9Ht.png"/></a>
-</details>
-
-<details>
-<summary>7. Se o jogo crashar durante o modo de depuração você vai receber uma pilha de chamadas e poderá checar uma a uma para entender e resolver o problema.</summary>
-<a href="https://i.imgur.com/ppOrYxD.png"><img src="https://i.imgur.com/ppOrYxD.png"/></a>
-</details>
