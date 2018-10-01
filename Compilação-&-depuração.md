@@ -32,6 +32,7 @@ Contudo, recomendamos fortemente que você siga as nossas explicações, pois el
 <a href="http://i.imgur.com/08dx64P.jpg"><img src="http://i.imgur.com/08dx64P.jpg"/></a>
 </details>
 <br/>
+
 Baixe e instale o [Visual Studio Community Edition](https://www.visualstudio.com/downloads/) versão 2015 ou 2017, levando em com conta que:
 
 <details>
@@ -101,18 +102,18 @@ Aperte "Generate".
 ## 3. Compilando
 
 <details>
-<summary>Para abrir o projeto, acesse a pasta dele e clique no arquivo H3LEnhanced.sln;</summary>
+<summary>1. Para abrir o projeto, acesse a pasta dele e clique no arquivo H3LEnhanced.sln;</summary>
 <a href="https://i.imgur.com/7HS1Pv4.png"><img src="https://i.imgur.com/7HS1Pv4.png"/></a>
 </details>
 
 <details>
-<summary>Mande compilar em modo "Release" para gerar arquivos de usuário final ou "Debug" para arquivos depuráveis. Você também pode clicar em um item no explorador da solução e mandar compilar só ele.</summary>
+<summary>2. Mande compilar em modo "Release" para gerar arquivos de usuário final ou "Debug" para arquivos depuráveis. Você também pode clicar em um item no explorador da solução e mandar compilar só ele.</summary>
 <a href="https://i.imgur.com/b6v9Pl9.png"><img src="https://i.imgur.com/b6v9Pl9.png"/></a>
 <a href="https://i.imgur.com/kqkWP72.png"><img src="https://i.imgur.com/kqkWP72.png"/></a>
 </details>
 
 <details>
-<summary><b>Nota:</b> Use a aba "Team Explorer" para gerir o Git, ela fica no explorador da solução;</summary>
+<summary><b>Nota:</b> Use a aba "Team Explorer" para gerir o Git, ela fica do lado do explorador da solução;</summary>
 <a href="https://i.imgur.com/4J309vy.png"><img src="https://i.imgur.com/4J309vy.png"/></a>
 </details>
 
