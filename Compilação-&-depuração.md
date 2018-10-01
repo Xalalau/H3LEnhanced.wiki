@@ -158,6 +158,8 @@ Aperte "Generate".
 
 # Linux
 
+**Atenção!** A build de Linux tem dado aquele erro de client.dll not found, então esse não é um ambiente aconselhável nesse momento.
+
 ## Vamos usar o Visual Studio Code
 
 <details>
