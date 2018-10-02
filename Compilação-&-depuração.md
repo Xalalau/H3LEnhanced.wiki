@@ -49,24 +49,24 @@ Baixe e instale o [Visual Studio Community Edition](https://www.visualstudio.com
 
 <details>
 <summary><i># Clique aqui para ver o resultado final.<i></summary>
-<a href="http://i.imgur.com/FTRhGmf.jpg"><img src="http://i.imgur.com/FTRhGmf.jpg"/></a>
+<a href=""><img src=""/></a>
 </details>
 <br/>
 <details>
 <summary>1. Digite o diretório do mod, indique a pasta do projeto e aperte "Configure";</summary>
-<a href="http://i.imgur.com/XUxmneJ.jpg"><img src="http://i.imgur.com/XUxmneJ.jpg"/></a>
+<a href="http://i.imgur.com/ckCXUKV.jpg"><img src="http://i.imgur.com/ckCXUKV.jpg"/></a>
 </details>
 
 <details>
 <summary>2. Vamos escolher "Visual Studio 15 2017" ou "Visual Studio 14 2015" para gerador do projeto e marcar "Use default native compilers". Vai aparecer uma janela de erro;</summary>
-<a href="https://i.imgur.com/Jc8njOU.png"><img src="https://i.imgur.com/Jc8njOU.png"/></a>
-<a href="http://i.imgur.com/hDU332s.jpg"><img src="http://i.imgur.com/hDU332s.jpg"/></a>
+<a href="https://i.imgur.com/2tXGmdZ.png"><img src="https://i.imgur.com/2tXGmdZ.png"/></a>
+<a href="http://i.imgur.com/y7uOfVh.jpg"><img src="http://i.imgur.com/y7uOfVh.jpg"/></a>
 </details>
 
 <details>
 <summary>3. Coloque a pasta common do seu Steam no campo "STEAM_COMMON" e aperte "Configure". Vai aparecer outra janela de erro;</summary>
-<a href="http://i.imgur.com/JaR4VC6.jpg"><img src="http://i.imgur.com/JaR4VC6.jpg"/></a>
-<a href="http://i.imgur.com/b7yWft5.jpg"><img src="http://i.imgur.com/b7yWft5.jpg"/></a>
+<a href="http://i.imgur.com/jyhu0nC.jpg"><img src="http://i.imgur.com/jyhu0nC.jpg"/></a>
+<a href="http://i.imgur.com/QqcJOiP.jpg"><img src="http://i.imgur.com/QqcJOiP.jpg"/></a>
 </details>
 
 <details>
@@ -77,24 +77,7 @@ Baixe e instale o [Visual Studio Community Edition](https://www.visualstudio.com
 &nbsp;&nbsp;&nbsp;&nbsp;[&nbsp;&nbsp;] "USE_AS_SQL" -------> Adiciona um banco de dados. Alerta: causa crashs;<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;[&nbsp;&nbsp;] "USE_VGUI2" -------> Permite animar o HUD.
 </summary>
-<a href="http://i.imgur.com/eQL1XAO.jpg"><img src="http://i.imgur.com/eQL1XAO.jpg"/></a>
-</details>
-
-<details>
-<summary>5. Faça as seguintes alterações:<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;"SDL2_DIR" ------- "C:/H3LEnhanced/external/SDL2/lib/SDL2.lib";<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;"tier0_DIR" ------- "C:/H3LEnhanced/lib/public/tier0.lib";<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;"vgui_DIR": ------- "C:/H3LEnhanced/utils/vgui/lib/win32_vc6/vgui.lib";<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;"vtslib_DIR" ------- "C:/H3LEnhanced/lib/public/vstdlib.lib".<br/>
-</summary>
-<br/>
-<b>Ruim:</b>
-
-<a href="http://i.imgur.com/4h3e2j3.jpg"><img src="http://i.imgur.com/4h3e2j3.jpg"/></a>
-
-<b>Bom:</b>
-
-<a href="http://i.imgur.com/rPnylJs.jpg"><img src="http://i.imgur.com/rPnylJs.jpg"/></a>
+<a href="http://i.imgur.com/taRdvJm.jpg"><img src="http://i.imgur.com/taRdvJm.jpg"/></a>
 </details>
 <br/>
 Aperte "Generate".
@@ -171,7 +154,30 @@ Aperte "Generate".
 
 Baixe e instale o [Visual Studio Code](https://code.visualstudio.com/). Depois, adicione as extensões [C/C++](https://marketplace.visualstudio.com/items?itemName=ms-vscode.cpptools) e [GitLens — Git supercharged](https://marketplace.visualstudio.com/items?itemName=eamodio.gitlens). Tem uma aba para isso dentro da IDE, você não precisa pegar do site.
 
-## 2. Configurando o projeto com CMake
+## 2. Mais requisitos
+
+### Para compilar
+
+&nbsp;&nbsp;&nbsp;&nbsp;1. Certifique-se de que as versões do gcc e do g++ são 5 ou superior, preferencialmente a 7. Caso elas estejam antigas, atualize-as. O comando a seguir vai te dar essas informações:
+```sh
+gcc --version && g++ --version
+```
+
+&nbsp;&nbsp;&nbsp;&nbsp;2. Instale os pacotes gcc-multilib e g++-multilib para compatibilidade com 32 bis:
+```sh
+sudo apt install gcc-multilib g++-multilib
+```
+
+### Para depurar
+
+&nbsp;&nbsp;&nbsp;&nbsp;No Linux Mint 19 (que é baseado no Ubuntu 18.04) foi necessário instalar algumas dependênciaps do gdb + HL1:
+
+```bash
+sudo apt install libgtk2.0-0:i386 libnss3-dev:i386 -y && mkdir hu3 && cd hu3 && wget http://ftp.us.debian.org/debian/pool/main/libp/libpng/libpng12-0_1.2.50-2+deb8u3_i386.deb && wget http://security.ubuntu.com/ubuntu/pool/main/libg/libgcrypt11/libgcrypt11_1.5.3-2ubuntu4.6_i386.deb && sudo dpkg -i *.deb && rm *.deb && cd .. && rm -R hu3
+
+```
+
+## 3. Configurando o projeto com CMake
 
 <details>
 <summary><i># Clique aqui para ver o resultado final.<i></summary>
@@ -222,37 +228,27 @@ Baixe e instale o [Visual Studio Code](https://code.visualstudio.com/). Depois, 
 <br/>
 Aperte "Generate".
 
-## 3. Compilando
+## 4. Compilando
 
 &nbsp;&nbsp;&nbsp;&nbsp;<b>Nota:</b> Não tente compilar o Hu3-Life em uma partição NTFS! Faça o procedimento em uma EXT4 ou semelhante.
 
-&nbsp;&nbsp;&nbsp;&nbsp;1. Certifique-se de que as versões do gcc e do g++ são 5 ou superior, preferencialmente a 7. Caso elas estejam antigas, atualize-as. O comando a seguir vai te dar essas informações:
-```sh
-gcc --version && g++ --version
-```
-
-&nbsp;&nbsp;&nbsp;&nbsp;2. Instale os pacotes gcc-multilib e g++-multilib para compatibilidade com 32 bis:
-```sh
-sudo apt install gcc-multilib g++-multilib
-```
-
 <details>
-<summary>3. Para abrir o projeto, clique no ícone do explorer na esquerda, depois em "Open Folder" e selecione a pasta do H3LEnhanced.</summary>
+<summary>1. Para abrir o projeto, clique no ícone do explorer na esquerda, depois em "Open Folder" e selecione a pasta do H3LEnhanced.</summary>
 <a href="https://i.imgur.com/JTybmz2.png"><img src="https://i.imgur.com/JTybmz2.png"/></a>
 </details>
 
 <details>
-<summary>4. Vá em <i>File</i> -> <i>Preferences</i> -> <i>Keyboard shortcuts</i>;</summary>
+<summary>2. Vá em <i>File</i> -> <i>Preferences</i> -> <i>Keyboard shortcuts</i>;</summary>
 <a href="https://i.imgur.com/vnxFm1Q.png"><img src="https://i.imgur.com/vnxFm1Q.png"/></a>
 </details>
 
 <details>
-<summary>5. Clique em <i>keybindis.json</i> (fica em um texto logo abaixo da barra de busca, no topo);</summary>
+<summary>3. Clique em <i>keybindis.json</i> (fica em um texto logo abaixo da barra de busca, no topo);</summary>
 <a href="https://i.imgur.com/MgqWFnJ.png"><img src="https://i.imgur.com/MgqWFnJ.png"/></a>
 </details>
 
 <details>
-<summary>6. Coloque isso no painel da <i>direta</i>:</summary>
+<summary>4. Coloque isso no painel da <i>direta</i>:</summary>
 <a href="https://i.imgur.com/sdgollH.png"><img src="https://i.imgur.com/sdgollH.png"/></a>
 </details>
 
@@ -264,12 +260,12 @@ sudo apt install gcc-multilib g++-multilib
 ```
 
 <details>
-<summary>7. Aperte <i>F1</i>, escreva <i>Configure Task</i>, marque <i>Makefile</i> e <i>msbuild</i> (caso essa última opção apareça). Vai abrir o arquivo <i>tasks.json</i>;</summary>
+<summary>5. Aperte <i>F1</i>, escreva <i>Configure Task</i>, marque <i>Makefile</i> e <i>msbuild</i> (caso essa última opção apareça). Vai abrir o arquivo <i>tasks.json</i>;</summary>
 <a href="https://i.imgur.com/IRoETBn.png"><img src="https://i.imgur.com/IRoETBn.png"/></a>
 </details>
 
 <details>
-<summary>8. Cole o seguinte texto nele apenas substituindo <i>&#60;DIR_WITH_MAKEFILE&#62;</i> por <i>projects_linux</i> ou <i>projects_windows</i> de acordo com o seu sistema. Caso você não esteja usando essas pastas, mude o caminho do campo por completo;</summary>
+<summary>6. Cole o seguinte texto nele apenas substituindo <i>&#60;DIR_WITH_MAKEFILE&#62;</i> por <i>projects_linux</i> ou <i>projects_windows</i> de acordo com o seu sistema. Caso você não esteja usando essas pastas, mude o caminho do campo por completo;</summary>
 <a href="https://i.imgur.com/u5gmqtD.png"><img src="https://i.imgur.com/u5gmqtD.png"/></a>
 </details>
 
@@ -317,26 +313,20 @@ sudo apt install gcc-multilib g++-multilib
 ```
 
 <details>
-<summary>9. Agora é só apertar <i>F8</i> e ver o seu projeto compilar.</summary>
+<summary>7. Agora é só apertar <i>F8</i> e ver o seu projeto compilar.</summary>
 <a href="https://i.imgur.com/4cKsyk9.png"><img src="https://i.imgur.com/4cKsyk9.png"/></a>
 </details>
 
-## 4. Depurando
+## 5. Depurando
 
 <details>
 <summary>1. Clique no símbolo de bug cortado na direita, vá em <i>No Configuration</i>, selecione <i>Add Configuration</i> e marque <i>C++</i> (no meio da tela);</summary>
 <a href="https://i.imgur.com/mu4NVtV.png"><img src="https://i.imgur.com/mu4NVtV.png"/></a>
 </details>
 <br/>
-&nbsp;&nbsp;&nbsp;&nbsp;2. No Linux Mint 19 foi necessário instalar alguns pacotes 32 bits:
-
-```bash
-sudo apt install libgtk2.0-0:i386 libnss3-dev:i386 -y && mkdir hu3 && cd hu3 && wget http://ftp.us.debian.org/debian/pool/main/libp/libpng/libpng12-0_1.2.50-2+deb8u3_i386.deb && wget http://security.ubuntu.com/ubuntu/pool/main/libg/libgcrypt11/libgcrypt11_1.5.3-2ubuntu4.6_i386.deb && sudo dpkg -i *.deb && rm *.deb && cd .. && rm -R hu3
-
-```
 
 <details>
-<summary>3. Cole o seguinte texto apenas mudando <i>&#60;STEAM_COMMON&#62;</i> para a sua <i>pasta common do Steam</i> e </i>Hu3-Life</i> para <i>Hu3-Life_GitHub</i> caso você esteja usando este mod;</summary>
+<summary>2. Cole o seguinte texto apenas mudando <i>&#60;STEAM_COMMON&#62;</i> para a sua <i>pasta common do Steam</i> e </i>Hu3-Life</i> para <i>Hu3-Life_GitHub</i> caso você esteja usando este mod;</summary>
 <a href="https://i.imgur.com/7MhVrHa.png"><img src="https://i.imgur.com/7MhVrHa.png"/></a>
 </details>
 
@@ -376,7 +366,12 @@ sudo apt install libgtk2.0-0:i386 libnss3-dev:i386 -y && mkdir hu3 && cd hu3 && 
 ```
 
 <details>
-<summary>4. Agora para depurar basta clicar no símbolo de seta verde e deixar o programa carregar o jogo (esteja com o Steam aberto).</summary>
+<summary>3. Marque pontos de interrupção nas partes do código que você quiser analisar (Na imagem é o ponto vermelho logo ao lado da linha. Ele aparece quando você clica naquela área dele);</summary>
+<a href="https://i.imgur.com/YiSuls6.png"><img src="https://i.imgur.com/YiSuls6.png"/></a>
+</details>
+
+<details>
+<summary>4. Agora, para depurar, basta clicar no símbolo de seta verde e deixar o gdb abrir o jogo (esteja com o Steam aberto). Fique atento aos controles de execução que vão aparecer no meio da tela no topo.</summary>
 <a href="https://i.imgur.com/ASpqYSU.png"><img src="https://i.imgur.com/ASpqYSU.png"/></a>
 </details>
 
