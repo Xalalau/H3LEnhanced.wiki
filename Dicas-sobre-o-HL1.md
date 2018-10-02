@@ -55,3 +55,6 @@ Até agora, na nossa experiência, esse ocorre quando uma dessas bibliotecas nã
 LD_LIBRARY_PATH=".steam/bin32/steam-runtime/i386/usr/lib/i386-linux-gnu" ldd '.steam/steam/steamapps/common/Half-Life/Hu3-Life/cl_dlls/client.so' | grep "not found"
 
 LD_LIBRARY_PATH=".steam/bin32/steam-runtime/i386/usr/lib/i386-linux-gnu" ldd '.steam/steam/steamapps/common/Half-Life/Hu3-Life/dlls/hl.so' | grep "not found"
+
+Conserto rápido:
+Criar pasta [...]/common/lib/public, onde public é um symlink para []/common/Half-Life
