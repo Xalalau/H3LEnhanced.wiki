@@ -175,30 +175,33 @@ Baixe e instale o [Visual Studio Code](https://code.visualstudio.com/). Depois, 
 
 <details>
 <summary><i># Clique aqui para ver o resultado final.<i></summary>
-<a href="http://i.imgur.com/skBpuX7.jpg"><img src="http://i.imgur.com/skBpuX7.jpg"/></a>
+<a href=""><img src=""/></a>
 </details>
-<br/>
-Abra a interface do CMake com o comando "cmake-qt-gui" ou com o executável de mesmo nome na pasta "bin" do .zip que você baixou na parte de requisitos.
 
 <details>
-<summary>1. Digite o diretório do mod, indique a pasta do projeto e aperte "Configure";</summary>
+<summary>1. Abra a interface do CMake com o comando "cmake-gui" ou com o executável de mesmo nome na pasta "bin" do .zip que você baixou na parte de requisitos;</summary>
 <a href="https://i.imgur.com/Cj5UrGv.png"><img src="https://i.imgur.com/Cj5UrGv.png"/></a>
 </details>
 
 <details>
-<summary>2. Vamos escolher "Unix Makefiles" para gerador do projeto e marcar "Use default native compilers". Vai aparecer uma mensagem de erro;</summary>
+<summary>2. Digite o diretório do mod, indique a pasta do projeto e aperte "Configure";</summary>
+<a href="https://i.imgur.com/Cj5UrGv.png"><img src="https://i.imgur.com/Cj5UrGv.png"/></a>
+</details>
+
+<details>
+<summary>3. Vamos escolher "Unix Makefiles" para gerador do projeto e marcar "Use default native compilers". Vai aparecer uma mensagem de erro;</summary>
 <a href="https://i.imgur.com/qnJCB6w.png"><img src="https://i.imgur.com/qnJCB6w.png"/></a>
 <a href="https://i.imgur.com/JC9A7Ty.png"><img src="https://i.imgur.com/JC9A7Ty.png"/></a>
 </details>
 
 <details>
-<summary>3. Coloque a pasta common do seu Steam no campo "STEAM_COMMON", escreva "Release" no campo "CMAKE_BUIL_TYPE" (ou "Debug para o modo de depuração; seria até interessante preparar outra pasta de projeto para isso na verdade, já que o make só aceita 1 tipo por vez) e aperte "Configure". Vai aparecer outra janela de erro;</summary>
+<summary>4. Coloque a pasta common do seu Steam no campo "STEAM_COMMON", escreva "Release" no campo "CMAKE_BUIL_TYPE" (ou "Debug para o modo de depuração; seria até interessante preparar outra pasta de projeto para isso na verdade, já que o make só aceita 1 tipo por vez) e aperte "Configure". Vai aparecer outra janela de erro;</summary>
 <a href="https://i.imgur.com/VVs3v5u.png"><img src="https://i.imgur.com/VVs3v5u.png"/></a>
 <a href="https://i.imgur.com/cMheRap.png"><img src="https://i.imgur.com/cMheRap.png"/></a>
 </details>
    
 <details>
-<summary>4. Faça as seguintes alterações e aperte "Configure":<br/>
+<summary>5. Faça as seguintes alterações e aperte "Configure":<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;"XercesC_DIR" ------- "/Alguma/Pasta/xercesc/install/lib/cmake/XercesC";<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;[x] "USE_OPFOR" -------> Libera as entidades do Opposing Force, como armas;<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;[&nbsp;&nbsp;] "USE_ANGELSCRIPT" -------> Habilita suporte a addons;<br/>
@@ -209,32 +212,11 @@ Abra a interface do CMake com o comando "cmake-qt-gui" ou com o executável de m
 </details>
 
 <details>
-<summary>5. Faça as seguintes alterações:<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;"SDL2_DIR" ------- "/Alguma/Pasta/H3LEnhanced/external/SDL2/lib/libSDL2-2.0.so.0";<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;"tier0_DIR" ------- "/Alguma/Pasta/H3LEnhanced/lib/public/libtier0.so";<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;"vgui_DIR": ------- "/Alguma/Pasta/H3LEnhanced/lib/public/vgui.so";<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;"vtslib_DIR" ------- "/Alguma/Pasta/H3LEnhanced/lib/public/libvstdlib.so".
-</summary>
-<br/>
-<b>Ruim:</b>
-
-<a href="https://i.imgur.com/NQ9TzKU.png"><img src="https://i.imgur.com/NQ9TzKU.png"/></a>
-
-<b>Bom:</b>
-
-<a href="https://i.imgur.com/Ll8JQwv.png"><img src="https://i.imgur.com/Ll8JQwv.png"/></a>
-
-</details>
-
-<details>
 <summary>6. marque "Advanced" e escreva:<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;"CMAKE_CXX_FLAGS" ------- "-m32 -fno-strict-overflow -w";<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;"CMAKE_C_FLAGS" ------- "-m32 -fno-strict-overflow -w".<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;<b>Nota 1</b>: ignore os campos "XercesC_INCLUDE_DIR", "XercesC_LIBRARY_DEBUG" e "XercesC_LIBRARY_RELEASE", caso eles apareçam;<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;<b>Nota 2</b>: se ficar aparecendo um erro em um campo "VGUI1", coloque o valor "/Alguma/Pasta/H3LEnhanced/lib/public/vgui.so" nele e mande configurar.
+&nbsp;&nbsp;&nbsp;&nbsp;"CMAKE_C_FLAGS" ------- "-m32 -fno-strict-overflow -w".
 </summary>
 <a href="https://i.imgur.com/qqMkxVv.png"><img src="https://i.imgur.com/qqMkxVv.png"/></a>
-<a href="https://i.imgur.com/70yrtq2.png"><img src="https://i.imgur.com/70yrtq2.png"/></a>
 </details>
 <br/>
 Aperte "Generate".
