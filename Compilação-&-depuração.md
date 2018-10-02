@@ -156,7 +156,7 @@ Baixe e instale o [Visual Studio Code](https://code.visualstudio.com/). Depois, 
 
 ## 2. Mais requisitos
 
-### Para compilar
+### gcc e g++
 
 &nbsp;&nbsp;&nbsp;&nbsp;1. Certifique-se de que as versões do gcc e do g++ são 5 ou superior, preferencialmente a 7. Caso elas estejam antigas, atualize-as. O comando a seguir vai te dar essas informações:
 ```sh
@@ -168,7 +168,7 @@ gcc --version && g++ --version
 sudo apt install gcc-multilib g++-multilib
 ```
 
-### Para depurar
+### gdb
 
 &nbsp;&nbsp;&nbsp;&nbsp;No Linux Mint 19 (que é baseado no Ubuntu 18.04) foi necessário instalar algumas dependênciaps do gdb + HL1:
 
