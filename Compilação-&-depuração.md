@@ -372,7 +372,7 @@ Aperte "Generate".
 
 <details>
 <summary>4. Agora, para depurar, basta clicar no símbolo de seta verde e deixar o gdb abrir o jogo (esteja com o Steam aberto). Fique atento aos controles de execução que vão aparecer no meio da tela no topo.</summary>
-<a href="https://i.imgur.com/ASpqYSU.png"><img src="https://i.imgur.com/ASpqYSU.png"/></a>
+<a href="https://i.imgur.com/LnWKNFF.png"><img src="https://i.imgur.com/LnWKNFF.png"/></a>
 </details>
 
 ----
