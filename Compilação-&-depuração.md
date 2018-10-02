@@ -170,7 +170,7 @@ sudo apt install gcc-multilib g++-multilib
 
 ### gdb
 
-&nbsp;&nbsp;&nbsp;&nbsp;No Linux Mint 19 (que é baseado no Ubuntu 18.04) foi necessário instalar algumas dependênciaps do gdb + HL1:
+&nbsp;&nbsp;&nbsp;&nbsp;No Linux Mint 19 (que é baseado no Ubuntu 18.04) foi necessário instalar algumas dependênciaps 32 bits para que o HL1 rodasse no gdb:
 
 ```bash
 sudo apt install libgtk2.0-0:i386 libnss3-dev:i386 -y && mkdir hu3 && cd hu3 && wget http://ftp.us.debian.org/debian/pool/main/libp/libpng/libpng12-0_1.2.50-2+deb8u3_i386.deb && wget http://security.ubuntu.com/ubuntu/pool/main/libg/libgcrypt11/libgcrypt11_1.5.3-2ubuntu4.6_i386.deb && sudo dpkg -i *.deb && rm *.deb && cd .. && rm -R hu3
