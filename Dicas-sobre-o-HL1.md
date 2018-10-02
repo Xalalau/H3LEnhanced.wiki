@@ -47,6 +47,8 @@ E para ver o máximo de outputs possível, inicie o jogo pelo modo de depuraçã
 
 RASCUNHO
 
+Lembrete: adicionar a imagem final na seção CMake do Windows
+
 Até agora, na nossa experiência, esse ocorre quando uma dessas bibliotecas não consegue encontrar alguma de suas dependências.
 
 
