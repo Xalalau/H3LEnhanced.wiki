@@ -41,3 +41,15 @@ Se você quiser salvar todo o texto para o arquivo "console.log", na pasta raiz 
 -condebug
 ```
 E para ver o máximo de outputs possível, inicie o jogo pelo modo de depuração.
+
+# Erro "Client.dll was not found" ou "hl.dll was not found"
+**(Nas outras plataformas aparece como _.so_ ou _.dylib_)**
+
+RASCUNHO
+
+Até agora, na nossa experiência, esse ocorre quando uma dessas bibliotecas não consegue encontrar alguma de suas dependências.
+
+
+LD_LIBRARY_PATH=".steam/bin32/steam-runtime/i386/usr/lib/i386-linux-gnu" ldd '.steam/steam/steamapps/common/Half-Life/Hu3-Life/cl_dlls/client.so' | grep "not found"
+
+LD_LIBRARY_PATH=".steam/bin32/steam-runtime/i386/usr/lib/i386-linux-gnu" ldd '.steam/steam/steamapps/common/Half-Life/Hu3-Life/dlls/hl.so' | grep "not found"
