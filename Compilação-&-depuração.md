@@ -175,12 +175,13 @@ Baixe e instale o [Visual Studio Code](https://code.visualstudio.com/). Depois, 
 
 <details>
 <summary><i># Clique aqui para ver o resultado final.<i></summary>
-<a href=""><img src=""/></a>
+<a href="https://i.imgur.com/OxQpxId.png"><img src="https://i.imgur.com/OxQpxId.png"/></a>
 </details>
+<br/>
 
 <details>
 <summary>1. Abra a interface do CMake com o comando "cmake-gui" ou com o executável de mesmo nome na pasta "bin" do .zip que você baixou na parte de requisitos;</summary>
-<a href="https://i.imgur.com/Cj5UrGv.png"><img src="https://i.imgur.com/Cj5UrGv.png"/></a>
+<a href="https://i.imgur.com/Z9ltw3w.png"><img src="https://i.imgur.com/Z9ltw3w.png"/></a>
 </details>
 
 <details>
