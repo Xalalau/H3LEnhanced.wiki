@@ -142,7 +142,7 @@ Aperte "Generate".
 
 # Linux
 
-**Atenção!** A build de Linux tem dado aquele erro de client.dll not found, então esse não é um ambiente aconselhável nesse momento.
+**Atenção!** Nos últimos testes essa build deu certo no Debian 8 com o R4to0 e errado no Linux Mint 19 com o Xalalau (crash ao carregar mapas).
 
 ## Vamos usar o Visual Studio Code
 
