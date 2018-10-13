@@ -49,7 +49,7 @@ Baixe e instale o [Visual Studio Community Edition](https://www.visualstudio.com
 
 <details>
 <summary><i># Clique aqui para ver o resultado final.<i></summary>
-<a href="https://i.imgur.com/XPMXqFe.png"><img src="https://i.imgur.com/XPMXqFe.png"/></a>
+<a href="https://i.imgur.com/k6XXjLc.png"><img src="https://i.imgur.com/k6XXjLc.png"/></a>
 </details>
 <br/>
 <details>
