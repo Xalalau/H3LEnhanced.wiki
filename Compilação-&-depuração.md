@@ -49,7 +49,7 @@ Baixe e instale o [Visual Studio Community Edition](https://www.visualstudio.com
 
 <details>
 <summary><i># Clique aqui para ver o resultado final.<i></summary>
-<a href=""><img src=""/></a>
+<a href="https://i.imgur.com/fFqisXH.png"><img src="https://i.imgur.com/fFqisXH.png"/></a>
 </details>
 <br/>
 <details>
@@ -70,14 +70,15 @@ Baixe e instale o [Visual Studio Community Edition](https://www.visualstudio.com
 </details>
 
 <details>
-<summary>4. Faça as seguintes alterações e aperte "Configure":<br/>
+<summary>4. Faça as seguintes alterações e aperte "Configure" 2 vezes:<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;"XERCESC_INSTALL_DIR" ------- "C:\xercesc\install";<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;"XercesC_DIR" ------- "C:\xercesc\install\cmake";<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;[x] "USE_OPFOR" -------> Libera as entidades do Opposing Force, como armas;<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;[&nbsp;&nbsp;] "USE_ANGELSCRIPT" -------> Habilita suporte a addons;<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;[&nbsp;&nbsp;] "USE_AS_SQL" -------> Adiciona um banco de dados. Alerta: causa crashs;<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;[&nbsp;&nbsp;] "USE_VGUI2" -------> Permite animar o HUD.
 </summary>
-<a href="http://i.imgur.com/taRdvJm.jpg"><img src="http://i.imgur.com/taRdvJm.jpg"/></a>
+<a href="https://i.imgur.com/HaBGLh6.png"><img src="https://i.imgur.com/HaBGLh6.png"/></a>
 </details>
 <br/>
 Aperte "Generate".
@@ -208,7 +209,7 @@ sudo apt install libgtk2.0-0:i386 libnss3-dev:i386 -y && mkdir hu3 && cd hu3 && 
 </details>
    
 <details>
-<summary>5. Faça as seguintes alterações e aperte "Configure":<br/>
+<summary>5. Faça as seguintes alterações e aperte "Configure" 2 vezes:<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;"XercesC_DIR" ------- "/Alguma/Pasta/xercesc/install/lib/cmake/XercesC";<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;[x] "USE_OPFOR" -------> Libera as entidades do Opposing Force, como armas;<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;[&nbsp;&nbsp;] "USE_ANGELSCRIPT" -------> Habilita suporte a addons;<br/>
