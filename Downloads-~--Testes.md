@@ -43,4 +43,4 @@ O objetivo desta seção é tornar o desenvolvimento do Hu3-Life ainda mais leve
 
 ## Atualização
 
-Lembre-se de volta e meia checar o repositório do [Hu3-Life_GitHub](https://github.com/Xalalau/Hu3-Life_GitHub) por mudanças e use [esse link](http://xalahost.url.ph/phps/download_hu3_libs.php) para obter as bibliotecas compiladas com nossos últimos commits na branch master.
+Lembre-se de volta e meia checar o repositório do [Hu3-Life_GitHub](https://github.com/Xalalau/Hu3-Life_GitHub) por mudanças e use [esse link](https://xalahost2.000webhostapp.com/phps/download_hu3_libs.php) para obter as bibliotecas compiladas com nossos últimos commits na branch master.
