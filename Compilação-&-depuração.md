@@ -49,7 +49,7 @@ Baixe e instale o [Visual Studio Community Edition](https://www.visualstudio.com
 
 <details>
 <summary><i># Clique aqui para ver o resultado final.<i></summary>
-<a href="https://i.imgur.com/fFqisXH.png"><img src="https://i.imgur.com/fFqisXH.png"/></a>
+<a href="https://i.imgur.com/XPMXqFe.png"><img src="https://i.imgur.com/XPMXqFe.png"/></a>
 </details>
 <br/>
 <details>
@@ -71,14 +71,13 @@ Baixe e instale o [Visual Studio Community Edition](https://www.visualstudio.com
 
 <details>
 <summary>4. Faça as seguintes alterações e aperte "Configure" 2 vezes:<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;"XERCESC_INSTALL_DIR" ------- "C:\xercesc\install";<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;"XercesC_DIR" ------- "C:\xercesc\install\cmake";<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;[x] "USE_OPFOR" -------> Libera as entidades do Opposing Force, como armas;<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;[&nbsp;&nbsp;] "USE_ANGELSCRIPT" -------> Habilita suporte a addons;<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;[&nbsp;&nbsp;] "USE_AS_SQL" -------> Adiciona um banco de dados. Alerta: causa crashs;<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;[&nbsp;&nbsp;] "USE_VGUI2" -------> Permite animar o HUD.
 </summary>
-<a href="https://i.imgur.com/HaBGLh6.png"><img src="https://i.imgur.com/HaBGLh6.png"/></a>
+<a href="https://i.imgur.com/taRdvJm.png"><img src="https://i.imgur.com/taRdvJm.png"/></a>
 </details>
 <br/>
 Aperte "Generate".
