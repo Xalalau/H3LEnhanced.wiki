@@ -1110,11 +1110,11 @@ Arquivos:
 <summary>Modo Cooperativo</summary><p>
 <br/><i>Jogar sozinho não é bom o suficiente e depender do Sven Coop é dor de cabeça, então fomos em frente e programamos o nosso próprio modo cooperativo.</i>
 
-Lista explicada de modificações que ficaram espalhadas pelo projeto:
+Lista explicada de arquivos modificados:
 
-- Veja-a nos comentários no topo do arquivo [CHalfLifeCoop.cpp](https://github.com/xalalau/H3LEnhanced/blob/master/game/server/gamerules/CHalfLifeCoop.cpp).
+- Veja-a nos comentários no topo de [CHalfLifeCoop.cpp](https://github.com/xalalau/H3LEnhanced/blob/master/game/server/gamerules/CHalfLifeCoop.cpp).
 
-Possibilidades de uso de comandos em entidades (pôr dentro dos arquivos .cfg dos mapas):
+Comandos de controle (usados nos arquivos .xml dos mapas):
 
 - remove_in_coop "entidadeA;EntidadeB;Assimpordiante" = Remove entidades no modo cooperativo;
 - remove_in_sp "entidadeA;EntidadeB;Assimpordiante" = Remove entidades no singleplayer;
