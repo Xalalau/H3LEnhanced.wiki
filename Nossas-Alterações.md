@@ -1108,7 +1108,7 @@ Arquivos:
 <!-- ################# -->
 <details>
 <summary>Modo Cooperativo</summary><p>
-<br/><i>Jogar sozinho não é bom o suficiente e depender do Sven Coop é dor de cabeça, então fomos em frente e programamos o nosso modo cooperativo.</i>
+<br/><i>Jogar sozinho não é bom o suficiente e depender do Sven Coop é dor de cabeça, então fomos em frente e programamos o nosso próprio modo cooperativo.</i>
 
 Lista explicada de modificações que ficaram espalhadas pelo projeto:
 
