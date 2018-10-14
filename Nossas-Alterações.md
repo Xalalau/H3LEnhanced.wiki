@@ -307,7 +307,7 @@ Commits:
 <!-- ################# -->
 <details>
 <summary>weapon_eagle</summary><p>
-<br/><i>A "Cournus", antiga "Touros" - uma arma extremamente interessante! Ela funciona muito bem (como a gente quer...)!</i>
+<br/><i>A "Cornus", antiga "Touros" - uma arma extremamente interessante! Ela funciona muito bem (como a gente quer...)!</i>
 
 Arquivos:
 - game/server/entities/weapons/CFlyingTourosSecondary.cpp;
@@ -325,6 +325,7 @@ Comandos (auxiliares, sem efeitos se usados manualmente):
 - hu3_touros_municao_sync = Sincronida da municao primaria continuamente.
 
 Commits:
+- [Não estava configurada com USE_OPFOR](https://github.com/Xalalau/H3LEnhanced/commit/d82ab1177dc018d953de94065969535f2efac358);
 - [Ataque secundário refinado](https://github.com/xalalau/H3LEnhanced/commit/b0a7600437a15f89a4f84483fa148eb8064cde85);
 - [Nome consertado nos prints](https://github.com/xalalau/H3LEnhanced/commit/46a13c3043fed77daedb2813b1b9110b71d8e204);
 - [Dispersão de balas consertada](https://github.com/xalalau/H3LEnhanced/commit/bdcce5d9698c7140e22308026ed8384ad9b97903);
@@ -1094,6 +1095,18 @@ Commits:
 
 <!-- ################# -->
 <details>
+<summary>Deploy automático do código fonte</summary><p>
+<br/><i>Usamos o Travis para Linus e Mac e o AppVeyor para o Windows.</i>
+
+Arquivos:
+- appveyor.yml;
+- appveyor_install_dependencies.ps1;
+- .travis.yml;
+- travis_install_dependencies.sh.
+</p></details>
+
+<!-- ################# -->
+<details>
 <summary>Modo Cooperativo</summary><p>
 <br/><i>Jogar sozinho não é bom o suficiente e depender do Sven Coop é dor de cabeça, então fomos em frente e programamos o nosso modo cooperativo.</i>
 
@@ -1117,10 +1130,16 @@ Ordem de (re)spawn dos jogadores:
 
 
 Commits:
+- [info_target com targetname de info_landmark recebe o sprite de changelevel](https://github.com/Xalalau/H3LEnhanced/commit/e0a5ddd274a6eedd356d6ecaa1616a5c9478d042);
+- ["Conserto" na compilação em modo debug](https://github.com/Xalalau/H3LEnhanced/commit/6f66d116666b2c383ce1155c22d39f5465fa8d8f);
+- [Pequenos consertos](https://github.com/Xalalau/H3LEnhanced/commit/f7d910874b284918a12385b140f159b89e8e9962);
+- [Novas interações com o changelevel](https://github.com/Xalalau/H3LEnhanced/commit/14e091e612266a67a94cc59b75204d92a1f14b85);
 - [Consertos nos comandos](https://github.com/xalalau/H3LEnhanced/commit/ef56c4422f03caf33dc3ed2f5690f79458a98c87);
 - [Delay de inicialização readicionado no trem](https://github.com/xalalau/H3LEnhanced/commit/dec8f5ba95a55da341c295c8eaeadfa93bb8d7cb);
+- [Conserto no changelevel](https://github.com/Xalalau/H3LEnhanced/commit/19e44abad0829a4cdb4d5f115eb55de13c504da7);
 - [Terceira grande atualização](https://github.com/xalalau/H3LEnhanced/commit/e8aa385eaf6a708d1753462aba4fb21259f2c286) [[+]](https://github.com/xalalau/H3LEnhanced/commit/19e44abad0829a4cdb4d5f115eb55de13c504da7):
 - [Consertos no func_tracktrain foram revertidos por não serem mais necessários](https://github.com/xalalau/H3LEnhanced/commit/bae8916e15412d784fc3e16dbd418343e30c4e5a);
+- [only_in_coop consertado, possível crash consertado, keyvalue melhor declarado](https://github.com/Xalalau/H3LEnhanced/commit/602db16f2094513eb7397789229c83d8cd65992c); 
 - [Conserto de crash durante loading de saves](https://github.com/xalalau/H3LEnhanced/commit/e8e885b1ca77cc8a0bf67c5d032905faeab6841a);
 - [Consertos, (re)spawn, keyvalue coop](https://github.com/xalalau/H3LEnhanced/commit/a2af15a5cb7c3231c41f52bbb99076471b307b4b);
 - [keyvalue globalstate desativado](https://github.com/xalalau/H3LEnhanced/commit/627518181721ade6f4a3d4c5111f3078bd50a754);
