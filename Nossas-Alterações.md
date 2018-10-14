@@ -1126,7 +1126,7 @@ Ordem de (re)spawn dos jogadores:
 1) Tenta dar (re)spawn dentro de um trem configurado com mp_hu3_trainspawnpoint;
 2) Tenta dar (re)spawn em um info_player_coop;
 3) Tenta dar respawn em relação a um landmark (jogadores que já passaram por changelevel);
-4) Uso o info_player_start.
+4) Usa o info_player_start.
 
 Posicionamento do sprite de changelevel:
 
