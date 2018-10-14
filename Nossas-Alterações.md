@@ -1123,11 +1123,14 @@ Possibilidades de uso de comandos em entidades (pôr dentro dos arquivos .cfg do
 
 Ordem de (re)spawn dos jogadores:
 
-1) Tenta dar (re)spawn dentro de algum trem que tenha sido ajeitado para o coop;
+1) Tenta dar (re)spawn dentro de um trem configurado com mp_hu3_trainspawnpoint;
 2) Tenta dar (re)spawn em um info_player_coop;
-3) Tenta dar respawn em relação a um landmark (só é possível para jogadores pós changelevel);
-4) Se nada estiver disponível, pega o ponto de spawn padrão (info_player_start).
+3) Tenta dar respawn em relação a um landmark (jogadores que já passaram por changelevel);
+4) Uso o info_player_start.
 
+Posicionamento do sprite de changelevel:
+
+-) Normalmente o sprite aparece na origem dos info_landmark do mapa, mas se houver algum info_target de mesmo targetname de um info_landmark então o sprite vai para a origem dele.
 
 Commits:
 - [info_target com targetname de info_landmark recebe o sprite de changelevel](https://github.com/Xalalau/H3LEnhanced/commit/e0a5ddd274a6eedd356d6ecaa1616a5c9478d042);
