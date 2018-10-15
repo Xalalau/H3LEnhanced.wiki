@@ -16,7 +16,6 @@ Commits:
 </p></details>
 -->
 
-
 # ![lupa](http://i.imgur.com/rzWQeHm.png) Modificações do Hu3-Life
 <div style="padding-left:10px">
 Bem-vindo ao arquivo de commits do H3LEnhanced! Essa é uma segunda forma de observar esses, o que ajuda muito na compreensão do projeto e navegação pelo código.<br/>
@@ -169,72 +168,6 @@ Commits:
 <!-- ############################################################ -->
 <!-- ############################################################ -->
 ## Comandos de console
-
-<!-- ################# -->
-<details>
-<summary>cam_hu3 / cam_hu3_alternar</summary><p>
-<br/><i>Torna a terceira pessoa utilizável "consertando" o modo como ela age e adicionando uma mira que dá noção de profundidade. Implementamos três modos diferentes no total: (1) Terceira pessoa normal: consta da câmera atrás do jogador o seguindo com suavidade; (2) Terceira pessoa com câmera solta: o jogador pode movimentar a câmera ao redor de seu corpo enquanto está parado; (3) Terceira pessoa com jogador solto: a câmera permanece presa na posição e jogador pode mover seu corpo, mas ela torna a o seguir assim que ele sai do lugar. </i>
-
-Arquivos:
-- game/client/ui/hud/CHudAmmo.cpp;
-- game/client/ev_hldm.cpp;
-- game/server/entities/weapons/CHu3XSpot.h
-- game/server/entities/weapons/CHu3XSpot.cpp;
-- game/client/input/input.cpp;
-- game/client/renderer/in_camera.cpp;
-- game/client/ui/hud/CHudAmmo.cpp;
-- game/client/ui/hud/CHudAmmo.h;
-- game/shared/entities/player/CBasePlayer.h;
-- game/shared/entities/weapons/CBasePlayerWeapon.shared.cpp;
-- game/shared/entities/weapons/CBarnacleGrapple.cpp;
-- game/shared/entities/weapons/CBarnacleGrapple.h;
-- game/shared/entities/weapons/CCrossbow.cpp;
-- game/shared/entities/weapons/CCrossbow.h;
-- game/shared/entities/weapons/CDisplacer.cpp;
-- game/shared/entities/weapons/CDisplacer.h;
-- game/shared/entities/weapons/CEgon.cpp;
-- game/shared/entities/weapons/CEgon.h;
-- game/shared/entities/weapons/CGauss.cpp;
-- game/shared/entities/weapons/CGauss.h;
-- game/shared/entities/weapons/CGlock.cpp;
-- game/shared/entities/weapons/CGlock.h;
-- game/shared/entities/weapons/CHornetG;un.cpp;
-- game/shared/entities/weapons/CHornetGun.h;
-- game/shared/entities/weapons/CM249.cpp;
-- game/shared/entities/weapons/CM249.h;
-- game/shared/entities/weapons/CMP5.cpp;
-- game/shared/entities/weapons/CMP5.h;
-- game/shared/entities/weapons/CPython.cpp;
-- game/shared/entities/weapons/CPython.h;
-- game/shared/entities/weapons/CShockRifle.cpp;
-- game/shared/entities/weapons/CShockRifle.h;
-- game/shared/entities/weapons/CShotgun.cpp;
-- game/shared/entities/weapons/CShotgun.h;
-- game/shared/entities/weapons/CSniperRifle.cpp;
-- game/shared/entities/weapons/CSniperRifle.h;
-- game/shared/entities/weapons/CSporeLauncher.cpp;
-- game/shared/entities/weapons/CSporeLauncher.h.
-
-Pré-configurações necessárias:
-- cam_idealyaw 0
-- cam_idealpitch 13
-
-Como usar:
-- cam_hu3 = alterna entre primeira pessoa (0) e modos de terceira pessoa (1, 2 e 3);
-- cam_hu3_alternar = incrementa o valor do comando cam_hu3. Ao passar de 3, volta para 0.
-
-Commits:
-- [Limpezas e consertos devido merges](https://github.com/xalalau/H3LEnhanced/commit/ae5c9a2a0949ad6621155c4f6ebe37ff976af27f#diff-0e3949ab507bd9b8b0f67fe5df0e2c10);
-- [Mira refeita na forma antiga](https://github.com/xalalau/H3LEnhanced/commit/e5d77b8cd07ded1934588c909372b4795a1e240e);
-- [Nova mensagem de reload](https://github.com/xalalau/H3LEnhanced/commit/4b2308f19047966cd8ea74c1d6ed4e5af113f4f0);
-- [Aviso de arma recarregando durante a terceira pessoa](https://github.com/xalalau/H3LEnhanced/commit/1ec0909a3d2797bfefcc4569733a0c5d4204f905);
-- [Consertos no respawn](https://github.com/xalalau/H3LEnhanced/commit/f9e7d83dbebfdecfb4e5f9713c8a3a66a4874c83);
-- [Suporte estendido para armas necessárias](https://github.com/xalalau/H3LEnhanced/commit/7dbcb3ba7b17f90b85571ad81359a7428aedb145);
-- [UpdateSpot() reposicionado](https://github.com/xalalau/H3LEnhanced/commit/8f1e753e7c5ed418b54661aa3ece325fed555a94);
-- [Fortes atualizações](https://github.com/xalalau/H3LEnhanced/commit/91b01842539cc49a90fce80bac420df22313c0a0);
-- [Mira de terceira pessoa da AK47](https://github.com/xalalau/H3LEnhanced/commit/934c0d5db7e896370350a842182c7c87a0f2171b);
-- [Implementação](https://github.com/xalalau/H3LEnhanced/commit/168d1d0dbbf454d16d7087a9f7dbe2e5452338f0).
-</p></details>
 
 <!-- ################# -->
 <details>
@@ -652,6 +585,7 @@ Arquivos:
 - game/server/entities/triggers/CTriggerWeaponCondition.h.
 
 Commits:
+- [Não estava funcionando no singleplayer](https://github.com/Xalalau/H3LEnhanced/commit/3cd55d50d0003bbd6083f113a7f6e18cacc6b0c3);
 - [Melhorias na detecção de armas](https://github.com/xalalau/H3LEnhanced/commit/98b8b2dec38400829fe70acd6c378da43ae7b52d);
 - [Nome das variáveis reduzidos](https://github.com/xalalau/H3LEnhanced/commit/b85e8e7c97af8ad2ed6e89f0eba2fc01970963c4);
 - [Limpezas e consertos devido merges](https://github.com/xalalau/H3LEnhanced/commit/ae5c9a2a0949ad6621155c4f6ebe37ff976af27f#diff-0e3949ab507bd9b8b0f67fe5df0e2c10);
@@ -1091,7 +1025,7 @@ Commits:
 
 <!-- ############################################################ -->
 <!-- ############################################################ -->
-## Sistemas
+## Outros sistemas
 
 <!-- ################# -->
 <details>
@@ -1103,6 +1037,73 @@ Arquivos:
 - appveyor_install_dependencies.ps1;
 - .travis.yml;
 - travis_install_dependencies.sh.
+</p></details>
+
+<!-- ################# -->
+<details>
+<summary>Mira em terceira pessoa</summary><p>
+<br/><i>Torna a terceira pessoa utilizável "consertando" o modo como ela age e adicionando uma mira que dá noção de profundidade. Implementamos três modos diferentes no total: (1) Terceira pessoa normal: consta da câmera atrás do jogador o seguindo com suavidade; (2) Terceira pessoa com câmera solta: o jogador pode movimentar a câmera ao redor de seu corpo enquanto está parado; (3) Terceira pessoa com jogador solto: a câmera permanece presa na posição e jogador pode mover seu corpo, mas ela torna a o seguir assim que ele sai do lugar. </i>
+
+Arquivos:
+- game/client/ui/hud/CHudAmmo.cpp;
+- game/server/entities/CHu3XSpot.h
+- game/server/entities/CHu3XSpot.cpp;
+- game/client/input/input.cpp;
+- game/client/renderer/in_camera.cpp;
+- game/client/ui/hud/CHudAmmo.cpp;
+- game/client/ui/hud/CHudAmmo.h;
+- game/server/CServerGameInterface.cpp;
+- game/shared/entities/player/CBasePlayer.h;
+- game/shared/entities/weapons/CBasePlayerWeapon.shared.cpp;
+- game/shared/entities/weapons/CBarnacleGrapple.cpp;
+- game/shared/entities/weapons/CBarnacleGrapple.h;
+- game/shared/entities/weapons/CCrossbow.cpp;
+- game/shared/entities/weapons/CCrossbow.h;
+- game/shared/entities/weapons/CDisplacer.cpp;
+- game/shared/entities/weapons/CDisplacer.h;
+- game/shared/entities/weapons/CEgon.cpp;
+- game/shared/entities/weapons/CEgon.h;
+- game/shared/entities/weapons/CGauss.cpp;
+- game/shared/entities/weapons/CGauss.h;
+- game/shared/entities/weapons/CGlock.cpp;
+- game/shared/entities/weapons/CGlock.h;
+- game/shared/entities/weapons/CHornetG;un.cpp;
+- game/shared/entities/weapons/CHornetGun.h;
+- game/shared/entities/weapons/CM249.cpp;
+- game/shared/entities/weapons/CM249.h;
+- game/shared/entities/weapons/CMP5.cpp;
+- game/shared/entities/weapons/CMP5.h;
+- game/shared/entities/weapons/CPython.cpp;
+- game/shared/entities/weapons/CPython.h;
+- game/shared/entities/weapons/CShockRifle.cpp;
+- game/shared/entities/weapons/CShockRifle.h;
+- game/shared/entities/weapons/CShotgun.cpp;
+- game/shared/entities/weapons/CShotgun.h;
+- game/shared/entities/weapons/CSniperRifle.cpp;
+- game/shared/entities/weapons/CSniperRifle.h;
+- game/shared/entities/weapons/CSporeLauncher.cpp;
+- game/shared/entities/weapons/CSporeLauncher.h.
+
+Pré-configurações necessárias:
+- cam_idealyaw 0
+- cam_idealpitch 13
+
+Como usar:
+- cam_hu3 = alterna entre primeira pessoa (0) e modos de terceira pessoa (1, 2 e 3);
+- cam_hu3_alternar = incrementa o valor do comando cam_hu3. Ao passar de 3, volta para 0.
+
+Commits:
+- [Limpeza, -bugs, multiplayer OK e melhorias](https://github.com/Xalalau/H3LEnhanced/commit/c85839a661fe51da1881695f3a407709751ba4ec);
+- [Limpezas e consertos devido merges](https://github.com/xalalau/H3LEnhanced/commit/ae5c9a2a0949ad6621155c4f6ebe37ff976af27f#diff-0e3949ab507bd9b8b0f67fe5df0e2c10);
+- [Mira refeita na forma antiga](https://github.com/xalalau/H3LEnhanced/commit/e5d77b8cd07ded1934588c909372b4795a1e240e);
+- [Nova mensagem de reload](https://github.com/xalalau/H3LEnhanced/commit/4b2308f19047966cd8ea74c1d6ed4e5af113f4f0);
+- [Aviso de arma recarregando durante a terceira pessoa](https://github.com/xalalau/H3LEnhanced/commit/1ec0909a3d2797bfefcc4569733a0c5d4204f905);
+- [Consertos no respawn](https://github.com/xalalau/H3LEnhanced/commit/f9e7d83dbebfdecfb4e5f9713c8a3a66a4874c83);
+- [Suporte estendido para armas necessárias](https://github.com/xalalau/H3LEnhanced/commit/7dbcb3ba7b17f90b85571ad81359a7428aedb145);
+- [UpdateSpot() reposicionado](https://github.com/xalalau/H3LEnhanced/commit/8f1e753e7c5ed418b54661aa3ece325fed555a94);
+- [Fortes atualizações](https://github.com/xalalau/H3LEnhanced/commit/91b01842539cc49a90fce80bac420df22313c0a0);
+- [Mira de terceira pessoa da AK47](https://github.com/xalalau/H3LEnhanced/commit/934c0d5db7e896370350a842182c7c87a0f2171b);
+- [Implementação](https://github.com/xalalau/H3LEnhanced/commit/168d1d0dbbf454d16d7087a9f7dbe2e5452338f0).
 </p></details>
 
 <!-- ################# -->
@@ -1158,6 +1159,32 @@ Commits:
 - [Menos tripas para evitar "Reliable channel overflowed"](https://github.com/xalalau/H3LEnhanced/commit/01aa69d5ce02e02b04aef56947331e19f7b9eb47);
 - [Consertos no gerenciamento de nomes](https://github.com/xalalau/H3LEnhanced/commit/bc22d60048c3aa1152ec8b5504fcfc3a814da34d);
 - [Suporte inicial](https://github.com/xalalau/H3LEnhanced/commit/07e58c635a52e8aca9d2a5695682b3281adef8d2).
+</p></details>
+
+<!-- ################# -->
+<details>
+<summary>Sincronia client->server</summary><p>
+<br/><i>A única forma de mandar informações do cliente para o servidor é através de comandos, então fizemos esse aí genérico para usarmos quando for preciso trocar algum campo do jogador.</i>
+
+Como usar:
+- Por exemplo, em "game/client/renderer/in_camera.cpp" nós temos:
+
+gEngfuncs.pfnServerCmd(UTIL_VarArgs("hu3_sync_ply_var cam_hu3_crosshair %f\n", cam_hu3->value));
+
+- onde:
+1) gEngfuncs.pfnServerCmd(...) manda um comando para o servidor;
+2) UTIL_VarArgs(...) junta uma string com um texto sem precisar criar variáveis;
+3) "hu3_sync_ply_var" é o comando de server que criamos;
+4) "cam_hu3_crosshair" é o campo do jogador que queremos alterar;
+5) cam_hu3->value é o valor que queremos sincronizar.
+
+Note que no passo 4 deve haver um tratamento desse campo por parte de hu3_sync_ply_var, não basta apenas escrever essa linha de código e achar que os valores serão atualizados.
+
+Arquivos:
+- game/server/CServerGameInterface.cpp.
+
+Commits:
+- [Implementação](https://github.com/Xalalau/H3LEnhanced/commit/c85839a661fe51da1881695f3a407709751ba4ec).
 </p></details>
 
 <br/>
