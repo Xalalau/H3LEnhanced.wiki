@@ -211,11 +211,12 @@ Commits:
 <summary>weapon_crossbow</summary><p>
 <br/><i>Arma Relógio 4:20 - Nossos atiradores de elite utilizam esse equipamento.</i>
 
-Arquivos:
-- game/shared/entities/weapons/CCrossbow.cpp.
+Modificações:
+- Suporte a mira em terceira pessoa;
+- Projéteis saem com velocidades aleatórias, que vão de quase parando a instantânea.
 
-Commits:
-- [Lançamentos de bananas com velocidade aleatória entre 10 e 2500](https://github.com/xalalau/H3LEnhanced/commit/ea88a3c58d6d2d95083623679fffe121b780bb91).
+Arquivos:
+- [game/shared/entities/weapons/CCrossbow.cpp](https://github.com/Xalalau/H3LEnhanced/tree/master/game/shared/entities/weapons/CCrossbow.cpp)
 </p></details>
 
 <!-- ################# -->
@@ -223,18 +224,14 @@ Commits:
 <summary>weapon_crowbar</summary><p>
 <br/><i>Arma Banana - Não basta dar bananadas nos seus inimigos até que eles morram, temos que poder arremessá-las também!</i>
 
-Arquivos:
-- game/shared/entities/weapons/CCrowbar.cpp;
-- game/shared/entities/weapons/CCrowbar.h;
-- game/server/entities/weapons/CFlyingCrowbar.cpp;
-- game/server/entities/weapons/CFlyingCrowbar.h.
+Modificações:
+- Foi adicionado o tiro secundário, que é a capacidade do jogador varejar a banana em alguém.
 
-Commits:
-- [Limpezas e consertos devido merges](https://github.com/xalalau/H3LEnhanced/commit/ae5c9a2a0949ad6621155c4f6ebe37ff976af27f#diff-0e3949ab507bd9b8b0f67fe5df0e2c10);
-- [Arquivos do tiro secundário movidos](https://github.com/xalalau/H3LEnhanced/commit/726f832a5907cffeaba6296e60247633597f5615);
-- [Arquivos do tiro secundário adicionados no CMake](https://github.com/xalalau/H3LEnhanced/commit/5731cbb3ce7b46022d49877f55869913f4dd35f0);
-- [Restante do código do tiro secundário (estava faltando)](https://github.com/xalalau/H3LEnhanced/commit/4ed36b3186f99ae7cedfda7e7568d55b2bbcc6d4);
-- [Tiro secundário (modo de arremesso)](https://github.com/xalalau/H3LEnhanced/commit/7c8b444f355bed1aed0785c81e09164b4058736e).
+Arquivos:
+- [game/shared/entities/weapons/CCrowbar.cpp](https://github.com/Xalalau/H3LEnhanced/tree/master/game/shared/entities/weapons/CCrowbar.cpp);
+- [game/shared/entities/weapons/CCrowbar.h](https://github.com/Xalalau/H3LEnhanced/tree/master/game/shared/entities/weapons/CCrowbar.h)
+- [game/server/entities/weapons/CFlyingCrowbar.cpp](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/entities/weapons/CFlyingCrowbar.cpp);
+- [game/server/entities/weapons/CFlyingCrowbar.h](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/entities/weapons/CFlyingCrowbar.h).
 </p></details>
 
 <!-- ################# -->
@@ -242,30 +239,48 @@ Commits:
 <summary>weapon_eagle</summary><p>
 <br/><i>A "Cornus", antiga "Touros" - uma arma extremamente interessante! Ela funciona muito bem (como a gente quer...)!</i>
 
+Modificações:
+- Suporte a mira de terceira pessoa do Hu3-Life;
+- Suporte a mensagens de chat client-side do Hu3-Life;
+- Sistema de qualidade de 1 até 9, onde 1 é péssimo. As chances de defeito variam em proporção a isso;
+- Possíveis efeitos de defeitos:
+   - Dano físico;
+   - Faíscas;
+   - Tela piscar vermelha;
+   - Tela tremer;
+   - Arma ser varejada;
+   - Sons de defeitos.
+- Tiro secundário:
+   - Joga a arma fora pois ela meio que é inútil;
+   - Quando a arma cai no chão ela vira um saco de lixo;
+   - Armas descartadas mantêm suas qualidades e a munições em cartucho.
+- Tiro primário:
+   - O primeiro tiro define uma qualidade aleatória;
+   - 3% a 17% de chance da arma travar e não atirar mais até que o jogador a recarregue;
+   - 1% a 9% de chance da arma quebrar (com efeitos). Fica o modelo dela quebrada no chão;
+   - 1% a 8% de chance da arma estragar sozinha toda a munição (com efeitos).
+- Chances constantes:
+   - Entre 4 e 7 segundos tem entre 10% e 30% de chance da arma atirar sozinha. Leva 12 segundos para isso começar a rodar inicialmente. 30% de chance de levar dano de 1 a 5 por estilhaços (causa efeitos);
+- Quantidade de balas atiradas (convertendo a qualidade de 1 a 9 para de 0% e 100%):
+   - até 25%, inclusive: 1;
+   - entre 25% e 50%, inclusive: 1 ou 2;
+   - entre 50% e 75%, inclusive: de 1 a 4;
+   - entre 75% e 100%, inclusive: de 2 a 7.
+- Qualidades baixas desviam mais o ângulo de tiro do que as altas, portanto erram mais os alvos. É difícil dizer exatamente o quanto a arma é ruim porque existem bugs no HL quanto a essa distribuição, mas funciona bem o suficiente para o Hu3-Life.
+
 Arquivos:
-- game/server/entities/weapons/CFlyingTourosSecondary.cpp;
-- game/server/entities/weapons/CFlyingTourosSecondary.h;
-- game/server/entities/weapons/CWeaponBox.cpp;
-- game/server/entities/weapons/CFlyingTouros.cpp;
-- game/server/entities/weapons/CFlyingTouros.h;
-- game/server/entities/weapons/CMakeLists.txt;
-- game/shared/entities/weapons/CDesertEagle.cpp;
-- game/shared/entities/weapons/CDesertEagle.h.
+- [game/server/entities/weapons/CFlyingTourosSecondary.cpp](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/entities/weapons/CFlyingTourosSecondary.cpp);
+- [game/server/entities/weapons/CFlyingTourosSecondary.h](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/entities/weapons/CFlyingTourosSecondary.h);
+- [game/server/entities/weapons/CWeaponBox.cpp](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/entities/weapons/CWeaponBox.cpp);
+- [game/server/entities/weapons/CFlyingTouros.cpp](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/entities/weapons/CFlyingTouros.cpp);
+- [game/server/entities/weapons/CFlyingTouros.h](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/entities/weapons/CFlyingTouros.h);
+- [game/shared/entities/weapons/CDesertEagle.cpp](https://github.com/Xalalau/H3LEnhanced/tree/master/game/shared/entities/weapons/CDesertEagle.cpp);
+- [game/shared/entities/weapons/CDesertEagle.h](https://github.com/Xalalau/H3LEnhanced/tree/master/game/shared/entities/weapons/CDesertEagle.h).
 
 Comandos (auxiliares, sem efeitos se usados manualmente):
-- hu3_touros_qualidade_inicial =  Sincronida da qualidade inicial;
-- hu3_touros_municao_inicial = Sincronida da municao primaria inicial;
-- hu3_touros_municao_sync = Sincronida da municao primaria continuamente.
-
-Commits:
-- [Não estava configurada com USE_OPFOR](https://github.com/Xalalau/H3LEnhanced/commit/d82ab1177dc018d953de94065969535f2efac358);
-- [Ataque secundário refinado](https://github.com/xalalau/H3LEnhanced/commit/b0a7600437a15f89a4f84483fa148eb8064cde85);
-- [Nome consertado nos prints](https://github.com/xalalau/H3LEnhanced/commit/46a13c3043fed77daedb2813b1b9110b71d8e204);
-- [Dispersão de balas consertada](https://github.com/xalalau/H3LEnhanced/commit/bdcce5d9698c7140e22308026ed8384ad9b97903);
-- [Limpezas e consertos devido merges](https://github.com/xalalau/H3LEnhanced/commit/ae5c9a2a0949ad6621155c4f6ebe37ff976af27f#diff-0e3949ab507bd9b8b0f67fe5df0e2c10);
-- [Finalizando](https://github.com/xalalau/H3LEnhanced/commit/5c77dae116cefa88c343f3f5a971fb82e5216369);
-- [Grandes melhorias](https://github.com/xalalau/H3LEnhanced/commit/81ff2fd82f4e910f3e4631f7155efc8b4058c755);
-- [Implementação inicial](https://github.com/xalalau/H3LEnhanced/commit/2dc7ef2bc8bd840150b93db0367c16fb8992994d).
+- **hu3_touros_qualidade_inicial** =  Sincronida da qualidade inicial;
+- **hu3_touros_municao_inicial** = Sincronida da municao primaria inicial;
+- **hu3_touros_municao_sync** = Sincronida da municao primaria continuamente.
 </p></details>
 
 <!-- ################# -->
