@@ -29,7 +29,7 @@ Fique à vontade para ler e explorar essa hu3ragem!
 <!-- ############################################################ -->
 # Mudanças de base
 
-*Alterações que funcionam no plano de fundo, sem mudar experiência de jogo.*
+*Alterações que funcionam no plano de fundo, normalmente servindo à vários outros códigos e incapazes de alterar por si só a experiência de jogo.*
 
 <!-- ############################################################ -->
 <!-- ############################################################ -->
@@ -45,7 +45,7 @@ Fique à vontade para ler e explorar essa hu3ragem!
 <br/><i>Nada melhor do que ver as nossas alterações sendo compiladas automaticamente para os três grandes sistemas operacionais.</i>
 
 Modificações:
-- Adaptamos a automação do repositório upstream para nós mesmos. O Travis compila para Linus e Mac e o AppVeyor para Windows.
+- Adaptamos a automação upstream para nós mesmos. O Travis compila para Linus e Mac e o AppVeyor para Windows.
 
 Arquivos:
 - [appveyor.yml](https://github.com/Xalalau/H3LEnhanced/tree/master/appveyor.yml);
@@ -60,7 +60,7 @@ Arquivos:
 <br/><i>Alguns NPCs não devem morrer.</i>
 
 Modificações:
-- Para fazer um monstro imortal nós usávamos nossa entidade monster_generic_god, mas aí criamos essa flag para expandir a funcionalidade.
+- Para fazer um monstro imortal nós usávamos nossa entidade monster_generic_god, mas conforme ficamos melhores acabamos criando essa flag para expandir tal funcionalidade.
 
 Arquivos:
 - [game/server/entities/NPCs/CTalkMonster.cpp](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/entities/NPCs/CTalkMonster.cpp).
@@ -72,7 +72,7 @@ Arquivos:
 <br/><i>Usado para gerir nossos campos personalizados.</i>
 
 Modificações:
-- A única forma de mandar informações do cliente para o servidor é através de comandos, então fizemos um genérico para usarmos quando for preciso sincronizar algum campo do jogador.
+- A única forma de mandar informações do cliente para o servidor é através de comandos, então fizemos um genérico chamado "hu3_sync_ply_var" para nos servir quando for preciso sincronizar algum campo do jogador.
 
 Como usar:
 - Por exemplo, em "game/client/renderer/in_camera.cpp" nós temos:
@@ -80,13 +80,13 @@ Como usar:
 ```gEngfuncs.pfnServerCmd(UTIL_VarArgs("hu3_sync_ply_var cam_hu3_crosshair %f\n", cam_hu3->value));```
 
 - onde:
-1) ```gEngfuncs.pfnServerCmd``` manda um comando para o servidor;
-2) ```UTIL_VarArgs``` junta uma string com valores sem precisar de novas variáveis;
-3) ```hu3_sync_ply_var``` é o comando de server que criamos para fazer a sincronia;
-4) ```cam_hu3_crosshair``` é o campo do jogador que queremos alterar;
-5) ```cam_hu3->value``` é o valor que queremos sincronizar.
+1. ```gEngfuncs.pfnServerCmd``` manda um comando para o servidor;
+1. ```UTIL_VarArgs``` junta uma string com valores sem precisar de novas variáveis;
+1. ```hu3_sync_ply_var``` é o comando de server que criamos para fazer a sincronia;
+1. ```cam_hu3_crosshair``` é o campo do jogador que queremos alterar;
+1. ```cam_hu3->value``` é o valor que queremos sincronizar.
 
-Note que no passo 4 deve haver um tratamento desse campo por parte de ```hu3_sync_ply_var```, não basta apenas escrever essa linha de código e achar que os valores serão atualizados.
+Note que para usar o ```hu3_sync_ply_var``` não basta apenas escrever essa linha de código e achar que os valores serão atualizados, é necessário acessar o arquivo onde ele foi implementado e criar uma nova entrada de modificação de campo de usuário conforme as suas necessidades.
 
 Arquivos:
 - [game/server/CServerGameInterface.cpp](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/CServerGameInterface.cpp).
@@ -130,7 +130,7 @@ Arquivos:
 <br/><i>Essa função estava escondida no jogo.</i>
 
 Modificações:
-- Simplesmente joga pedaços bugados de escombros muito toscamente para todos os lados e depois some com eles.
+- Simplesmente pedaços bugados de escombros são jogados muito toscamente para todos os lados e depois somem.
 
 Arquivos:
 - [game/server/Weapons.cpp](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/Weapons.cpp).
@@ -151,10 +151,10 @@ Arquivos:
 <!-- ################# -->
 <details>
 <summary>void hu3_mensagem( char string[], int opcao )</summary><p>
-<br/><i>Para imprimir mensagens com comandos menos bizarros.</i>
+<br/><i>Feita para imprimir mensagens usando comandos menos bizarros.</i>
 
 Modificações:
-- Facilita a impressão de mensagens client-side de console, chat ou no meio da tela.
+- Facilita a impressão de mensagens client-side no console, chat ou meio da tela.
 
 Arquivos:
 - [game/client/ui/hud/CHudTextMessage.cpp](https://github.com/Xalalau/H3LEnhanced/tree/master/game/client/ui/hud/CHudTextMessage.cpp);
@@ -166,7 +166,7 @@ Arquivos:
 <!-- ############################################################ -->
 # Mudanças no gameplay
 
-*Alterações que impactam diretamente a experiência de jogo.*
+*Alterações que por si só podem impactar diretamente a experiência de jogo.*
 
 <!-- ############################################################ -->
 <!-- ############################################################ -->
@@ -175,7 +175,7 @@ Arquivos:
 <!-- ################# -->
 <details>
 <summary>Aliens espirram sangue amarelo</summary><p>
-<br/><i>Defeitos especiais.</i>
+<br/><i>"Defeitos especiais".</i>
 
 Modificações:
 - Nós sempre gostamos dos filetes de sangue que saíam do Nihilanth quando o acertávamos, então estendemos isso para todos os inimigos!
@@ -198,19 +198,20 @@ Arquivos:
 - [game/server/entities/player/CBasePlayer.server.game.cpp](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/entities/player/CBasePlayer.server.game.cpp).
 
 Como usar:
-- ```mp_hu3_strip``` = remove todas as armas e itens de todos os jogadores (1) e automaticamente se desliga (0).
+- ```mp_hu3_strip 1``` = remove todas as armas e itens de todos os jogadores e automaticamente volta a valer 0.
 </p></details>
 
 <!-- ################# -->
 <details>
 <summary>Mira em terceira pessoa</summary><p>
-<br/><i>Não estamos nem aí que o HL não foi projetado para a terceira pessoa.</i>
+<br/><i>Não estamos nem aí que o HL não foi projetado para a terceira pessoa!</i>
 
 Modificações:
-- Torna a terceira pessoa utilizável "consertando" o modo como ela age e adicionando uma mira no ponto exato do mapa em que o jogador está olhando. Para isso, esses são os modos de uso disponíveis:
+- Torna a terceira pessoa utilizável "consertando" o modo como ela age e adicionando uma mira no ponto exato do mapa onde o jogador está olhando. Para isso, criamos os seguintes modo de uso:
+   - (0) **Primeira pessoa**: visão padrão;
    - (1) **Terceira pessoa normal**: consta da câmera atrás do jogador o seguindo com suavidade;
    - (2) **Terceira pessoa com câmera solta**: o jogador pode movimentar a câmera ao redor de seu corpo enquanto está parado;
-   - (3) **Terceira pessoa com jogador solto**: a câmera permanece presa na posição e jogador pode mover seu corpo, mas ela torna a o seguir assim que ele sai do lugar.
+   - (3) **Terceira pessoa com jogador solto**: a câmera permanece presa na posição e o jogador pode mover seu corpo, mas ela torna a segui-lo assim que ele sai do lugar.
 
 Arquivos:
 - [game/client/ui/hud/CHudAmmo.cpp](https://github.com/Xalalau/H3LEnhanced/tree/master/game/client/ui/hud/CHudAmmo.cpp);
@@ -257,63 +258,47 @@ Pré-configurações necessárias:
 - ```cam_idealpitch 13```
 
 Como usar:
-- ```cam_hu3``` = alterna entre primeira pessoa (0) e modos de terceira pessoa (1, 2 e 3);
-- ```cam_hu3_alternar``` = incrementa o valor do comando cam_hu3. Ao passar de 3, volta para 0.
+- ```cam_hu3 VALOR``` = alterne a câmera substituindo VALOR por 0, 1, 2 ou 3. Esses modos já foram explicados acima;
+- ```cam_hu3_alternar``` = incrementa o valor do comando cam_hu3 em 1. Este volta para 0 ao passar de 3.
 </p></details>
 
 <!-- ################# -->
 <details>
 <summary>Modo Cooperativo</summary><p>
-<br/><i>Jogar sozinho não é bom o suficiente e depender do Sven Coop é dor de cabeça, então fomos em frente e programamos o nosso próprio modo cooperativo.</i>
+<br/><i>Jogar sozinho não é bom o suficiente e depender do Sven Coop é impossível graças a nossa escolha de usar o HLEnhanced, então fomos em frente e programamos o nosso próprio modo cooperativo.</i>
 
-Lista explicada de arquivos modificados:
+Gestão de nomes dos jogadores:
 
-- Veja-a nos comentários no topo de [CHalfLifeCoop.cpp](https://github.com/xalalau/H3LEnhanced/blob/master/game/server/gamerules/CHalfLifeCoop.cpp).
-
-Comandos (usados nos arquivos .xml dos mapas):
-
-- ```remove_in_coop "entidadeA;EntidadeB;Assimpordiante"``` = Remove entidades no modo cooperativo;
-- ```remove_in_sp "entidadeA;EntidadeB;Assimpordiante"``` = Remove entidades no singleplayer;
-- ```disable_physics "entidadeA;EntidadeB;Assimpordiante"``` = Deixa as entidades com transparência e efeitos físicos (sem modificar o seu funcionamento);
-- ```mp_hu3_trainspawnpoint "nome_de_um_trem"``` = Faz o modo cooperativo procurar pelo dito func_tracktrain e spawnar os jogadores dentro dele.
+- Como fizemos esse modo de forma que seu funcionamento depende de ninguém se chamar "Player", um nome é pego aleatoriamente de uma lista com 120 disponíveis e atribuído a qualquer jogador que entre em partidas sem ter definido um nick. Acho que nem precisamos dizer que só porcaria nessa seleção, não é?
 
 Ordem de (re)spawn dos jogadores:
 
-1) Tenta dar (re)spawn dentro de um trem configurado com mp_hu3_trainspawnpoint;
-2) Tenta dar (re)spawn em um info_player_coop;
-3) Tenta dar respawn em relação a um landmark (jogadores que já passaram por changelevel);
-4) Usa o info_player_start.
+1. Tenta dar (re)spawn dentro de um trem configurado com mp_hu3_trainspawnpoint;
+1. Tenta dar (re)spawn em um info_player_coop;
+1. Tenta dar respawn em relação a um landmark (jogadores que já passaram por changelevel);
+1. Usa o info_player_start.
 
-Posicionamento do sprite de changelevel:
+Funcionamento do changelevel:
 
--) Normalmente o sprite aparece na origem dos info_landmark do mapa, mas se houver algum info_target de mesmo targetname de um info_landmark então o sprite vai para a origem desse.
+- O changelevel é feito aproveitando a estrutura normal do singleplayer, que consta de um trigger_changelevel com um info_landmark. As interações ocorrem da seguinte forma:
+   - Se o jogador entra em contato com o trigger_changelevel, ele fica transparente e sem efeitos físicos, além de receber uma mensagem de chat pessoal informando sua entrada nesse espaço;
+   - Quando todos os jogadores entram no mesmo espaço, o jogo se prepara para mudar de nível. Todas as informações importantes são coletadas, o mapa muda utilizando o comando "changelevel" e então todas as informações guardadas são descarregadas de volta. Esse processo garante uma transição extremamente semelhante a do singleplayer;
+   - O respawn do jogador a partir daí sempre vai se dar retornando às suas condições iniciais de loading, tendo os efeitos físicos desativados e mantendo uma transparência. Sua condição física se normaliza sozinha assim que for adequado restaurá-la;
+   - Toda vez que um mapa é carregado, o anterior volta ao normal. Nós não mantemos as bagunças que os jogadores fazem, apenas as suas informações pessoais. Na verdade nem nos importamos em implementar isso porque a história é linear e não há a necessidade de voltar em nenhum mapa completado.
+- As informações de changelevel só passam a existir depois de um changelevel, portanto os jogadores que acabaram de entrar terão um perfil completamente zerado e iniciarão próximo ao spawn de forma genérica, de acordo com o funcionamento deste que já foi informado aqui anteriormente;
+- A troca de nível pode ser feita manualmente executando o comando "changelevel", mas ele por si só não mantém as armas e itens dos jogadores e portanto só é útil em locais onde estes se encontram sem suit e vazios;
+- O posicionamento do sprite de changelevel normalmente é feito na origem dos info_landmark do mapa, mas se houver algum info_target de mesmo targetname de um info_landmark então o sprite vai na origem desse. Isso é útil para informar corretamente a posição de um trigger_changelevel, que pode não bater com a de um info_landmark.
 
-Commits:
-- [info_target com targetname de info_landmark recebe o sprite de changelevel](https://github.com/Xalalau/H3LEnhanced/commit/e0a5ddd274a6eedd356d6ecaa1616a5c9478d042);
-- ["Conserto" na compilação em modo debug](https://github.com/Xalalau/H3LEnhanced/commit/6f66d116666b2c383ce1155c22d39f5465fa8d8f);
-- [Pequenos consertos](https://github.com/Xalalau/H3LEnhanced/commit/f7d910874b284918a12385b140f159b89e8e9962);
-- [Novas interações com o changelevel](https://github.com/Xalalau/H3LEnhanced/commit/14e091e612266a67a94cc59b75204d92a1f14b85);
-- [Consertos nos comandos](https://github.com/xalalau/H3LEnhanced/commit/ef56c4422f03caf33dc3ed2f5690f79458a98c87);
-- [Delay de inicialização readicionado no trem](https://github.com/xalalau/H3LEnhanced/commit/dec8f5ba95a55da341c295c8eaeadfa93bb8d7cb);
-- [Conserto no changelevel](https://github.com/Xalalau/H3LEnhanced/commit/19e44abad0829a4cdb4d5f115eb55de13c504da7);
-- [Terceira grande atualização](https://github.com/xalalau/H3LEnhanced/commit/e8aa385eaf6a708d1753462aba4fb21259f2c286) [[+]](https://github.com/xalalau/H3LEnhanced/commit/19e44abad0829a4cdb4d5f115eb55de13c504da7):
-- [Consertos no func_tracktrain foram revertidos por não serem mais necessários](https://github.com/xalalau/H3LEnhanced/commit/bae8916e15412d784fc3e16dbd418343e30c4e5a);
-- [only_in_coop consertado, possível crash consertado, keyvalue melhor declarado](https://github.com/Xalalau/H3LEnhanced/commit/602db16f2094513eb7397789229c83d8cd65992c); 
-- [Conserto de crash durante loading de saves](https://github.com/xalalau/H3LEnhanced/commit/e8e885b1ca77cc8a0bf67c5d032905faeab6841a);
-- [Consertos, (re)spawn, keyvalue coop](https://github.com/xalalau/H3LEnhanced/commit/a2af15a5cb7c3231c41f52bbb99076471b307b4b);
-- [keyvalue globalstate desativado](https://github.com/xalalau/H3LEnhanced/commit/627518181721ade6f4a3d4c5111f3078bd50a754);
-- [Suporte a func_tracktrain](https://github.com/xalalau/H3LEnhanced/commit/a938a01d96a336e5b65d04d546fe54b61212f1ec);
-- [Conserto de regressão no changelevel do SP](https://github.com/xalalau/H3LEnhanced/commit/2d0e6dcea4571c8d7f22ea5e90e61c13efa07519);
-- [Avanços no changelevel](https://github.com/xalalau/H3LEnhanced/commit/45b22f61a4aca0eecd25f0e980ed9536f182f238);
-- [Crash no c1a2 contornado](https://github.com/xalalau/H3LEnhanced/commit/772d22d70902f82cbbed0b0b7f15a6084c293def);
-- [Melhorias e avanços](https://github.com/xalalau/H3LEnhanced/commit/ab05d444be49916099b20bcbad9da5aeb165910c);
-- [Limpezas e consertos devido merges](https://github.com/xalalau/H3LEnhanced/commit/ae5c9a2a0949ad6621155c4f6ebe37ff976af27f#diff-0e3949ab507bd9b8b0f67fe5df0e2c10);
-- [Melhores nomes](https://github.com/xalalau/H3LEnhanced/commit/11c24f6aa03057dec3aab538517e62fd47a57a40);
-- [Segunda grande atualização](https://github.com/xalalau/H3LEnhanced/commit/bde1b2691d61da3c651d82c8eb84b8638ac60c5b);
-- [func_friction desativada devido a bugs](https://github.com/xalalau/H3LEnhanced/commit/1799194c13de4945241e41d9772f34d3314c1571);
-- [Menos tripas para evitar "Reliable channel overflowed"](https://github.com/xalalau/H3LEnhanced/commit/01aa69d5ce02e02b04aef56947331e19f7b9eb47);
-- [Consertos no gerenciamento de nomes](https://github.com/xalalau/H3LEnhanced/commit/bc22d60048c3aa1152ec8b5504fcfc3a814da34d);
-- [Suporte inicial](https://github.com/xalalau/H3LEnhanced/commit/07e58c635a52e8aca9d2a5695682b3281adef8d2).
+Comandos (usamos nos arquivos .xml dos mapas):
+
+- ```remove_in_coop "entidadeA;EntidadeB;Assimpordiante"``` = Remove entidades no modo cooperativo;
+- ```remove_in_sp "entidadeA;EntidadeB;Assimpordiante"``` = Remove entidades no singleplayer;
+- ```disable_physics "entidadeA;EntidadeB;Assimpordiante"``` = Deixa as entidades com transparência e sem efeitos físicos (não modifica o funcionamento dela);
+- ```mp_hu3_trainspawnpoint "nome_de_um_trem"``` = Faz o modo cooperativo procurar pelo dito func_tracktrain e spawnar os jogadores dentro dele.
+
+Arquivos:
+
+- Graças a complexidade desse sistema, listamos mais detalhadamente seus arquivos no topo de [CHalfLifeCoop.cpp](https://github.com/xalalau/H3LEnhanced/blob/master/game/server/gamerules/CHalfLifeCoop.cpp).
 </p></details>
 
 <!-- ############################################################ -->
@@ -326,8 +311,8 @@ Commits:
 <br/><i>As tripas voam enlouquecidamente pelo mapa cagando tudo de sangue..</i>
 
 Modificações:
-- Quantidade de tripas liberadas foi aumentada;
-- Quantidade de decalques de sangue posicionados foi aumentado;
+- A quantidade de tripas liberadas foi aumentada;
+- A quantidade de decalques de sangue posicionados foi aumentado;
 - No modo cooperativo a sanguinolência é diminuída para evitar lag;
 - Quando as tripas são soltas elas aceleram em vez de desacelerar;
 - Quando as tripas atingem a velocidade máxima, elas começam a sumir aos poucos.
@@ -344,7 +329,7 @@ Arquivos:
 <br/><i>Essa é mais uma tentativa de dar um ar único para o mod.</i>
 
 Modificações:
-- Os NPCs podem ser arremessados para o lado oposto a frente do jogador com um ângulo aleatório de 0 até 45º iniciando no nível do chão para cima e com uma força aleatória entre 0 e 800 unidades.
+- Os NPCs podem ser arremessados para o lado oposto a frente do jogador com um ângulo aleatório de 0 até 45º iniciando no nível do chão para cima. A força disso é aleatória, ficando entre 0 e 800 unidades.
 
 Arquivos:
 - [game/server/entities/NPCs/CBaseMonster.combat.cpp](https://github.com/xalalau/H3LEnhanced/blob/master/game/server/entities/NPCs/CBaseMonster.combat.cpp).
@@ -369,35 +354,30 @@ Arquivos:
 <!-- ################# -->
 <details>
 <summary>Chat dos jogadores</summary><p>
-<br/><i>O local certo para praticar spam!
+<br/><i>O local certo para praticar spam!</i>
 
-<pre>
-Suporte para impressão com mais cores:
+Alterações:
+- A ideia aqui é diversificar os tipos de mensagens de chat e suas cores.
 
-2 modos estão disponíveis:
+Suporte para impressão com mais cores - modos disponíveis:
+- Mensagens de função:
+   - Aparecem apenas para o jogador atual e não mostram o nome deste;
+   - São geradas por funções dentro do código do jogo.
+- Mensagens de chat:
+   - Aparecem para todos os jogadores e exibem o nome do jogador que escreveu a mensagem;
+   - Podem se comportar como mensagens de função mas se exibindo para todos (isso é útil para uso em certos comandos do Hu3);
+   - São geradas pela escrita dos jogadores no chat do jogo ou pelo uso do comando "say" no console.
 
--- Mensagens de função:
----- Aparecem apenas para o jogador atual e não mostram o nome deste;
----- São geradas por funções dentro do código do jogo.
--- Mensagens de chat:
----- Aparecem para todos os jogadores e exibem o nome do jogador que escreveu a mensagem;
----- Podem se comportar como mensagens de função (isso é útil para uso em certos comandos do Hu3);
----- São geradas pela escrita dos jogadores no chat do jogo ou pelo uso do comando "say" no console.
+Controle da cor:
 
-A cor é controlada pela adição de caracteres especiais no final das mensagens:
-
--- |b
----- Deixa a mensagem azul (Blue)
--- |r
----- Deixa a mensagem vermelha (Red)
--- |g
----- Deixa a mensagem verde (Green)
--- |y
----- Deixa a mensagem cinza (graY) (foda-se)
-
-** Se esses caracteres forem omitidos, a cor fica amarela;
-** Se a letra após o "|" estiver maiúscula, a mensagem de chat sai no modo função.
-** Não é possível usar a cor amarela nas mensagens de função.</pre></i>
+- É feito pela adição de caracteres especiais no final das mensagens, que são:
+   - ```|b``` = Deixa a mensagem azul (Blue)
+   - ```|r``` = Deixa a mensagem vermelha (Red)
+   - ```|g``` = Deixa a mensagem verde (Green)
+   - ```|y``` = Deixa a mensagem cinza (graY) (foda-se)
+- Se esses caracteres forem omitidos, a cor fica amarela;
+- Se a letra após o ```|``` estiver maiúscula, a mensagem de chat sai no "modo de função".
+- Não é possível usar a cor amarela nas mensagens de função.
 
 Arquivos:
 - game/server/client.cpp;
@@ -419,34 +399,25 @@ Commits:
 <br/><i>O visor do hu3-suit jamais poderia ser igual ao do hev-suit!</i>
 
 Arquivos:
-- common/Color.h;
-- game/client/ui/hud/CHudAmmo.cpp;
-- game/client/ui/hud/CHudBattery.cpp;
-- game/client/ui/hud/CHudFlashlight.cpp;
-- game/client/ui/hud/CHudHealth.cpp;
-- game/client/ui/hud/ammohistory.cpp;
-- game/client/ui/hud/ammohistory.h.
-
-Commits:
-- [Conserto de crash devido a mudanças no HUD](https://github.com/xalalau/H3LEnhanced/commit/1232e6cbaf2a81125666500be44a418b4ee21f81);
-- [Menu de armas corretamente posicionado e nova mensagem de reload na terceira pessoa](https://github.com/xalalau/H3LEnhanced/commit/4b2308f19047966cd8ea74c1d6ed4e5af113f4f0);
-- [Aviso de arma recarregando durante a terceira pessoa](https://github.com/xalalau/H3LEnhanced/commit/1ec0909a3d2797bfefcc4569733a0c5d4204f905);
-- [Implementação](https://github.com/xalalau/H3LEnhanced/commit/2e1a5f83f0427501b156d76a5b95ad9f2181411c).
+- [common/Color.h](https://github.com/xalalau/H3LEnhanced/blob/master/common/Color.h);
+- [game/client/ui/hud/CHudAmmo.cpp](https://github.com/xalalau/H3LEnhanced/blob/master/game/client/ui/hud/CHudAmmo.cpp);
+- [game/client/ui/hud/CHudBattery.cpp](https://github.com/xalalau/H3LEnhanced/blob/master/game/client/ui/hud/CHudBattery.cpp);
+- [game/client/ui/hud/CHudFlashlight.cpp](https://github.com/xalalau/H3LEnhanced/blob/master/game/client/ui/hud/CHudFlashlight.cpp);
+- [game/client/ui/hud/CHudHealth.cpp](https://github.com/xalalau/H3LEnhanced/blob/master/game/client/ui/hud/CHudHealth.cpp);
+- [game/client/ui/hud/ammohistory.cpp](https://github.com/xalalau/H3LEnhanced/blob/master/game/client/ui/hud/ammohistory.cpp);
+- [game/client/ui/hud/ammohistory.h](https://github.com/xalalau/H3LEnhanced/blob/master/game/client/ui/hud/ammohistory.h).
 </p></details>
 
 <!-- ################# -->
 <details>
 <summary>Traduções para Português brasileiro</summary><p>
-<br/><i>Infelizmente muitas frases importantes estão escritas em Inglês no meio do código fonte... Nós não vamos conseguir traduzir todas ela, mas com certeza estamos avacalhando aqui também!</i>
+<br/><i>Infelizmente muitas frases importantes estão escritas em Inglês no meio do código fonte...</i>
 
 Modificações:
-- Esse item é um rascunho! A ideia é expor os textos em arquivos XML no futuro.
+- **Esse item é um rascunho**! A ideia é expor os textos em arquivos XML no futuro.
 
 Arquivos:
-- game/server/CServerGameInterface.cpp.
-
-Commits:
-- [Nova mensagem idiota quando o jogador desconecta](https://github.com/xalalau/H3LEnhanced/commit/99dce89b4b549ed2f33cf3568203153a819bea3c) [[+](https://github.com/xalalau/H3LEnhanced/commit/632e48cafa4e857a8dadf0a05e1baf855c7cf0b9)].
+- [game/server/CServerGameInterface.cpp](https://github.com/xalalau/H3LEnhanced/blob/master/game/server/CServerGameInterface.cpp).
 </p></details>
 
 <!-- ############################################################ -->
@@ -536,7 +507,7 @@ Comandos (auxiliares, sem efeitos se usados manualmente):
 <!-- ################# -->
 <details>
 <summary>weapon_gauss</summary><p>
-<br/><i>Cajado Maçom Supremo - Uma relíquia mágica da maçonaria com grande poder de destruição.</i>
+<br/><i>Cajado Maçom Supremo - Uma relíquia mágica da maçonaria, com grande poder de destruição.</i>
 
 Modificações:
 - Suporte a mira de terceira pessoa do Hu3-Life;
@@ -567,7 +538,6 @@ Arquivos:
 <br/><i>Feijoada - Um produto brasileiro.</i>
 
 Modificações:
-- Suporte a mira de terceira pessoa do Hu3-Life;
 - Tempos de ações ajustados para as novas animações;
 - Adicionado o som "AH, QUE DELICIA" no ataque primário.
 
@@ -658,7 +628,7 @@ Arquivos:
 <br/><i>Espalha comidas brasileiras pelo ambiente.</i>
 
 Modificações:
-- É apenas uma cópia do gibshooter mas que carrega os nossos modelos de comida.
+- É apenas uma cópia do gibshooter mas que utiliza os nossos modelos de comida.
 
 Arquivos:
 - [game/server/entities/effects/CFoodShooter.cpp](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/entities/effects/CFoodShooter.cpp);
@@ -751,15 +721,11 @@ Mudanças:
 - Executa comandos de console de acordo com um target escolhido e depois se destrói. É ativada por outra entidade (via target).
 
 Argumentos:
-
-<pre>
-command: comando a ser executado
-
-hu3target: escolher uma das seguintes opções, que faz o comando rodar [...]:
-"clients" = em cada jogador;
-"server" = no servidor;
-"random client" = em um jogador qualquer.
-</pre>
+- command: comando a ser executado
+- hu3target: escolher uma das seguintes opções, que faz o comando rodar [...]:
+   - "clients" = em cada jogador;
+   - "server" = no servidor;
+   - "random client" = em um jogador qualquer.
 
 Arquivos:
 - [game/server/entities/CPointCMD.cpp](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/entities/CPointCMD.cpp);
@@ -803,16 +769,12 @@ Modificações:
 - Executa comandos de console de acordo com um target escolhido e depois se destrói. É ativada quando o jogador entra em contato com ela.
 
 Argumentos:
-
-<pre>
-command: comando a ser executado
-
-hu3target: escolher uma das seguintes opções, que faz o comando rodar [...]:
-"clients" = em cada jogador;
-"server" = no servidor;
-"activator" = no jogador que ativou o trigger;
-"random client" = em um jogador qualquer.
-</pre>
+- command: comando a ser executado
+- hu3target: escolher uma das seguintes opções, que faz o comando rodar [...]:
+   - "clients" = em cada jogador;
+   - "server" = no servidor;
+   - "activator" = no jogador que ativou o trigger;
+   - "random client" = em um jogador qualquer.
 
 Arquivos:
 - [game/server/entities/triggers/CTriggerCMD.cpp](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/entities/triggers/CTriggerCMD.cpp);
@@ -871,28 +833,28 @@ Arquivos:
 <summary>monster_bigmomma</summary><p>
 <br/><i>Bicho Piruleta - Um rapaz pelado, verde e gigante do Acre. Suas atividades são saltitar e rir. Ele é conhecido pela capacidade de defecar pequenos aliens nativos desse estado e por poder varejar bolas de porra a muitos metros de distância.</i>
 
-Arquivos:
-- game/server/entities/NPCs/CBigMomma.cpp;
-- game/server/entities/NPCs/CBigMomma.h.
+Modificações:
+- Posição do ataque "Bola de Porra" ajustada;
+- Pode soltar até 100 aliens;
+- Seu nível de danos sofridos foi adequado ao Hu3-Life.
 
-Commits:
-- [Posição do ataque Bola de Porra ajustada](https://github.com/xalalau/H3LEnhanced/commit/17f488fddffd848054e36d412a70cd8098a1fd07);
-- [Pode soltar até 100 aliens](https://github.com/xalalau/H3LEnhanced/commit/de0c52c72e0ccfbc7f2b166a1e7cf6a39d9557ec);
-- [Dano foi adequado ao gameplay](https://github.com/xalalau/H3LEnhanced/commit/a9614dff377d9dc00485c0e94e9d916a4b46c380).
+Arquivos:
+- [game/server/entities/NPCs/CBigMomma.cpp](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/entities/NPCs/CBigMomma.cpp);
+- [game/server/entities/NPCs/CBigMomma.h](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/entities/NPCs/CBigMomma.h).
 </p></details>
 
 <!-- ################# -->
 <details>
 <summary>monster_bullchicken</summary><p>
-<br/><i>Dinossauro Cidadão Do Acre - Um morador qualquer do Acre.</i>
+<br/><i>Dinossauro Cidadão Do Acre - Um habitante como qualquer outro desse estado.</i>
+
+Modificações:
+- Pancada lança os jogadores bem longe;
+- Vômito ficou rápido, grande e mais nojento.
 
 Arquivos:
-- game/server/entities/NPCs/CBullsquid.cpp;
-- game/server/entities/NPCs/CSquidSpit.cpp.
-
-Commits:
-- [Pancada lança os jogadores bem longe](https://github.com/xalalau/H3LEnhanced/commit/ed0c5dbffff1db3ac0552ee0d190d17ecd006dce);
-- [Vômito ficou rápido, grande e nojento](https://github.com/xalalau/H3LEnhanced/commit/0a57a5e2ae24e68991582bb12f55693e1e97eeb0).
+- [game/server/entities/NPCs/CBullsquid.cpp](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/entities/NPCs/CBullsquid.cpp);
+- [game/server/entities/NPCs/CSquidSpit.cpp](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/entities/NPCs/CSquidSpit.cpp).
 </p></details>
 
 <!-- ################# -->
@@ -900,41 +862,31 @@ Commits:
 <summary>monster_butano</summary><p>
 <br/><i>Depois de te perseguir nas redes sociais, o homem do gás agora vai te perseguir no Hu3-Life.</i>
 
-Arquivos:
-- game/server/entities/NPCs/CMonsterMaker.cpp;
-- game/server/entities/NPCs/CButano.cpp;
-- game/server/entities/NPCs/CButano.h;
-
-Commits:
-- [Conserto na contagem de NPCs mortos](https://github.com/xalalau/H3LEnhanced/commit/acd8c7be04461afe7510d564f4273393912c1460);
-- [Limpezas e consertos devido merges](https://github.com/xalalau/H3LEnhanced/commit/ae5c9a2a0949ad6621155c4f6ebe37ff976af27f#diff-0e3949ab507bd9b8b0f67fe5df0e2c10);
-- [Readicionada aleatoriedade no spawn](https://github.com/xalalau/H3LEnhanced/commit/df4c247d61419d4f5ae34dc4eb376f3ce4ee5939);
-- [Conserto na função de spawn (agora sempre funciona)](https://github.com/xalalau/H3LEnhanced/commit/4222d8b1378d24b098598632cd3f8e2eaa9ff958);
-- [Implementação](https://github.com/xalalau/H3LEnhanced/commit/4b49ee2881e7b7d63f664ed0c91904bd1699ddbf) [[+](https://github.com/xalalau/H3LEnhanced/commit/1383f0e57bea6bf9f7b36925e7940e7e4dcbf563)] [[+](https://github.com/xalalau/H3LEnhanced/commit/a8e766a73fc10d89ca5245a09b094cded6b297fb)].
-</p></details>
-
-<!-- ################# -->
-<details>
-<summary>monster_cockroach</summary><p>
-<br/><i>Ratazanas crocantes.</i>
+Modificações:
+- Possui 2 modelos de botijão de gás, escolhidos aleatoriamente.
+- Possui vários sons de OLHA O GÁS! etc.;
+- Pega um player qualquer e spawna aleatoriamente em um info_target que esteja entre 100 e 450 unidades desse;
+- Já nasce olhando para o jogador sorteado;
+- Corre atrás do jogador selecionado para tentar se explodir nele;
+- Pode ser morto com tiros;
+- Explode sozinho se demorar mais de 15 segundos correndo pelo mapa.
 
 Arquivos:
-- game/server/entities/NPCs/CRoach.cpp.
-
-Commits:
-- [Modificada para o modo cooperativo](https://github.com/xalalau/H3LEnhanced/commit/772d22d70902f82cbbed0b0b7f15a6084c293def).
+- [game/server/entities/NPCs/CMonsterMaker.cpp](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/entities/NPCs/CMonsterMaker.cpp);
+- [game/server/entities/NPCs/CButano.cpp](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/entities/NPCs/CButano.cpp);
+- [game/server/entities/NPCs/CButano.h](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/entities/NPCs/CButano.h);
 </p></details>
 
 <!-- ################# -->
 <details>
 <summary>monster_generic_god</summary><p>
-<br/><i>Essa função é um atalho fácil para criarmos monstros com sangue estupidamente alto, praticamente imortais.</i>
+<br/><i>Essa função é um atalho nosso antigo e fácil para criarmos seres imorríveis, imatáveis, indestruíveis.</i>
+
+Modificações:
+- Criar um monstro com sangue tão estupidamente alto que ele poder considerado imortal.
 
 Arquivos:
-- game/server/entities/NPCs/CGenericMonsterGod.cpp;.
-
-Commits:
-- [Implementação](https://github.com/xalalau/H3LEnhanced/commit/f28aae86e32d3222dd2a8ffb61f8a73c44a87153).
+- [game/server/entities/NPCs/CGenericMonsterGod.cpp](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/entities/NPCs/CGenericMonsterGod.cpp).
 </p></details>
 
 <!-- ################# -->
@@ -942,11 +894,11 @@ Commits:
 <summary>monster_houndeye</summary><p>
 <br/><i>Bicho Banana Hu3 - Animal da fauna acreana.</i>
 
-Arquivos:
-- game/server/entities/NPCs/CHoundeye.cpp.
+Modificações:
+- Solta anéis verdes ao invés de azuis. BR.
 
-Commits:
-- [Solta anéis verdes ao invés de azuis](https://github.com/xalalau/H3LEnhanced/commit/919758c4edaea7c29280277d85311e75514369c2).
+Arquivos:
+- [game/server/entities/NPCs/CHoundeye.cpp](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/entities/NPCs/CHoundeye.cpp).
 </p></details>
 
 <!-- ################# -->
