@@ -242,7 +242,7 @@ Arquivos:
 Modificações:
 - Suporte a mira de terceira pessoa do Hu3-Life;
 - Suporte a mensagens de chat client-side do Hu3-Life;
-- Sistema de qualidade de 1 até 9, onde 1 é péssimo. As chances de defeito variam em proporção a isso;
+- Sistema de qualidade de 1 até 9, onde 1 é péssimo. __Todas as porcentagens de mal funcionamento variam em proporção a isso!__;
 - Possíveis efeitos de defeitos:
    - Dano físico;
    - Faíscas;
@@ -262,11 +262,11 @@ Modificações:
 - Chances constantes:
    - Entre 4 e 7 segundos tem entre 10% e 30% de chance da arma atirar sozinha. Leva 12 segundos para isso começar a rodar inicialmente. 30% de chance de levar dano de 1 a 5 por estilhaços (causa efeitos);
 - Quantidade de balas atiradas (convertendo a qualidade de 1 a 9 para de 0% e 100%):
-   - até 25%, inclusive: 1;
-   - entre 25% e 50%, inclusive: 1 ou 2;
-   - entre 50% e 75%, inclusive: de 1 a 4;
-   - entre 75% e 100%, inclusive: de 2 a 7.
-- Qualidades baixas desviam mais o ângulo de tiro do que as altas, portanto erram mais os alvos. É difícil dizer exatamente o quanto a arma é ruim porque existem bugs no HL quanto a essa distribuição, mas funciona bem o suficiente para o Hu3-Life.
+   - até 25%, inclusive: 1 bala;
+   - entre 25% e 50%, inclusive: 1 ou 2 balas;
+   - entre 50% e 75%, inclusive: de 1 a 4 balas;
+   - entre 75% e 100%, inclusive: de 2 a 7 balas.
+- Qualidades baixas desviam mais o ângulo de tiro do que as altas, portanto erram mais os alvos. É difícil dizer exatamente o quanto a arma é ruim nessa parte porque existem bugs no HL nela, mas tudo funciona bem o suficiente para o Hu3-Life.
 
 Arquivos:
 - [game/server/entities/weapons/CFlyingTourosSecondary.cpp](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/entities/weapons/CFlyingTourosSecondary.cpp);
@@ -288,12 +288,14 @@ Comandos (auxiliares, sem efeitos se usados manualmente):
 <summary>weapon_gauss</summary><p>
 <br/><i>Cajado Maçom Supremo - Uma relíquia mágica da maçonaria com grande poder de destruição.</i>
 
-Arquivos:
-- game/shared/entities/weapons/CGauss.cpp;
-- game/shared/entities/weapons/CGauss.h.
+Modificações:
+- Suporte a mira de terceira pessoa do Hu3-Life;
+- O tiro primário continua sendo o laser amarelo, mas agora ele causa explosões nos alvos. Também foi aumentada a máxima quantidade de ricocheteios e o ângulo mínimo para que isso aconteça - caso o jogador acerte o mapa;
+- O tiro secundário foi modificado de forma que o jogador, ao segurar o botão direito do mouse, carrega a arma até que ela atire. A composição disso consta de 3 estágios de emissões diferentes de anéis de força (cada um com sua cor, área e dano a NPCs), que terminam em um tiro de laser vermelho com dano altíssimo (o qual fere e vareja para trás o próprio jogador, pisca a tela na cor vermelha e solta um infame som de "BRASIL IL IL IL!").
 
-Commits:
-- [Implementação](https://github.com/xalalau/H3LEnhanced/commit/f95a4935513a9680e049c10a32046a99c22e4fde).
+Arquivos:
+- [game/shared/entities/weapons/CGauss.cpp](https://github.com/Xalalau/H3LEnhanced/tree/master/game/shared/entities/weapons/CGauss.cpp);
+- [game/shared/entities/weapons/CGauss.h](https://github.com/Xalalau/H3LEnhanced/tree/master/game/shared/entities/weapons/CGauss.h).
 </p></details>
 
 <!-- ################# -->
@@ -301,11 +303,12 @@ Commits:
 <summary>weapon_glock</summary><p>
 <br/><i>Arma Pistola Gangster - Objeto digno de um gangster e manipulado por um deus (Gordon). Obviamente ela é sacada e usada na altura da cabeça, pois isso dá estilo às mortes dos inimigos.</i>
 
-Arquivos:
-- game/shared/entities/weapons/CGlock.cpp.
+Modificações:
+- Suporte a mira de terceira pessoa do Hu3-Life;
+- Tempo de recarga alterado para bater com as novas animações.
 
-Commits:
-- [Tempo de recarga ajustado](https://github.com/xalalau/H3LEnhanced/commit/96bb65a2fc09454dcac8cad820ff940e6228a4c1).
+Arquivos:
+- [game/shared/entities/weapons/CGlock.cpp](https://github.com/Xalalau/H3LEnhanced/tree/master/game/shared/entities/weapons/CGlock.cpp).
 </p></details>
 
 <!-- ################# -->
@@ -313,31 +316,34 @@ Commits:
 <summary>weapon_handgrenade</summary><p>
 <br/><i>Feijoada - Um produto brasileiro.</i>
 
-Arquivos:
-- game/shared/entities/weapons/CHandGrenade.cpp.
+Modificações:
+- Suporte a mira de terceira pessoa do Hu3-Life;
+- Tempos de ações ajustados para as novas animações;
+- Adicionado o som "AH, QUE DELICIA" no ataque primário.
 
-Commits:
-- [Som "AH, QUE DELICIA" ao jogar](https://github.com/xalalau/H3LEnhanced/commit/f1901f2bd35809fdd33e54f45ef9bef9d07dcb8a).
+Arquivos:
+- [game/shared/entities/weapons/CHandGrenade.cpp](https://github.com/Xalalau/H3LEnhanced/tree/master/game/shared/entities/weapons/CHandGrenade.cpp).
 </p></details>
 
 <!-- ################# -->
 <details>
 <summary>weapon_knife</summary><p>
-<br/><i>Latinha da Pichação profissional.</i>
+<br/><i>A Latinha da Pichação profissional dos vagabundos.</i>
+
+Modificações:
+- Suporte a mira de terceira pessoa do Hu3-Life;
+- Tempos de ações ajustados para as novas animações;
+- Ataque primário posiciona decalques no mapa. São bolinhas que em sequência formam linhas, aproximadamente;
+- Ataque secundário alterna entre vários decalques para variar as cores e fazer fundos;
+- Adicionados novos sons;
+- 3% de executar o som "Eu pichava sim e curtia muito..." durante ataque primário ou secundário.
 
 Arquivos:
-- game/client/ui/hud/CHudAmmo.cpp;
-- game/client/ui/hud/CHudAmmo.h;
-- game/server/Decals.cpp;
-- game/shared/entities/weapons/CKnife.cpp;
-- game/shared/entities/weapons/CKnife.h.
-
-Commits:
-- [Melhorias nos tempos de animação](https://github.com/xalalau/H3LEnhanced/commit/44c5608591c06eebf0cbcb984e206930eb5c046c);
-- [Refinamentos](https://github.com/xalalau/H3LEnhanced/commit/477e379af208e1a005c177b7e24c31e2a24b609c);
-- [Melhorias](https://github.com/xalalau/H3LEnhanced/commit/511bdde32a7882970c03ccc66c2d9468ba6e0858);
-- [Finalização](https://github.com/xalalau/H3LEnhanced/commit/ba70c487789aacbda12a8ecc4023788803768345);
-- [Implementação](https://github.com/xalalau/H3LEnhanced/commit/7b58bd542e1134c1ff8bf22694b0d49999b1baf3).
+- [game/client/ui/hud/CHudAmmo.cpp](https://github.com/Xalalau/H3LEnhanced/tree/master/game/client/ui/hud/CHudAmmo.cpp);
+- [game/client/ui/hud/CHudAmmo.h](https://github.com/Xalalau/H3LEnhanced/tree/master/game/client/ui/hud/CHudAmmo.h);
+- [game/server/Decals.cpp](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/Decals.cpp);
+- [game/shared/entities/weapons/CKnife.cpp](https://github.com/Xalalau/H3LEnhanced/tree/master/game/shared/entities/weapons/CKnife.cpp);
+- [game/shared/entities/weapons/CKnife.h](https://github.com/Xalalau/H3LEnhanced/tree/master/game/shared/entities/weapons/CKnife.h).
 </p></details>
 
 <!-- ################# -->
@@ -345,23 +351,26 @@ Commits:
 <summary>weapon_pipewrench</summary><p>
 <br/><i>Vassouras nos lembram Feminismo e Exército Brasileiro.</i>
 
-Arquivos:
-- game/shared/entities/weapons/CPipewrench.cpp;
+Modificações:
+- Tempos de ações ajustados para as novas animações;
+- Ataque primário desfere golpes de vassoura;
+- 10% de chance de reproduzir o som "Varre varre vassourinha!!";
+- Ataque secundário joga o oponente bem longe. Caso o jogador segure o botão do mouse, o ataque se mantém preparado.
 
-Commits:
-- [Modificações](https://github.com/xalalau/H3LEnhanced/commit/4f1f8df10c08baa98f97a0e442575991258aa6e7).
+Arquivos:
+- [game/shared/entities/weapons/CPipewrench.cpp](https://github.com/Xalalau/H3LEnhanced/tree/master/game/shared/entities/weapons/CPipewrench.cpp);
 </p></details>
 
 <!-- ################# -->
 <details>
 <summary>weapon_satchel</summary><p>
-<br/><i>Churrasqueira Controle Remoto - Aperta o número 1, liga.</i>
+<br/><i>Churrasqueira Controle Remoto.</i>
+
+Modificações:
+- Adicionado o som "Aperta o número 1, liga".
 
 Arquivos:
-- game/shared/entities/weapons/CSatchel.cpp.
-
-Commits:
-- [Adicionados sons do Faustão](https://github.com/xalalau/H3LEnhanced/commit/5ee392c32f6521657837a4c72bd92cfb3021ed34).
+- [game/shared/entities/weapons/CSatchel.cpp](https://github.com/Xalalau/H3LEnhanced/tree/master/game/shared/entities/weapons/CSatchel.cpp).
 </p></details>
 
 <!-- ################# -->
@@ -369,11 +378,13 @@ Commits:
 <summary>weapon_tripmine</summary><p>
 <br/><i>Mina Pênis de Parede.</i>
 
-Arquivos:
-- game/shared/entities/weapons/CTripmine.cpp.
+Modificações:
+- Jato de porra ao invés de laser; (kkkkkkkk)
+- Mancha de porra na parede;
+- Utilização de modelo um extra para bom suporte ao modo world.
 
-Commits:
-- [Modificações penianas](https://github.com/xalalau/H3LEnhanced/commit/7f4d8f89d7a3e12da554a9abd5e9aa9220e26d10).
+Arquivos:
+- [game/shared/entities/weapons/CTripmine.cpp](https://github.com/Xalalau/H3LEnhanced/tree/master/game/shared/entities/weapons/CTripmine.cpp).
 </p></details>
 
 <!-- ############################################################ -->
@@ -385,11 +396,11 @@ Commits:
 <summary>beam</summary><p>
 <br/><i>Os lasers do HL no geral.</i>
 
-Arquivos:
-- game/server/entities/effects/CBeam.cpp.
+Mudanças:
+- Foram engrossados em 50 unidades. Não tem miserinha com laser nesse mod não!
 
-Commits:
-- [Foram engrossados em 50 unidades por padrão](https://github.com/xalalau/H3LEnhanced/commit/76d93cd4f51c7a94cf7df3388754927219102d9f).
+Arquivos:
+- [game/server/entities/effects/CBeam.cpp](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/entities/effects/CBeam.cpp).
 </p></details>
 
 <!-- ################# -->
@@ -397,25 +408,25 @@ Commits:
 <summary>foodshooter</summary><p>
 <br/><i>Espalha comidas brasileiras pelo ambiente.</i>
 
-Arquivos:
-- game/server/entities/effects/CFoodShooter.cpp;
-- game/server/entities/effects/CFoodShooter.h;
-- game/server/entities/effects/CMakeLists.txt.
+Modificações:
+- Atira comidas brasileiras.
 
-Commits:
-- [Implementação](https://github.com/xalalau/H3LEnhanced/commit/982305a7bb622efa96aebace37c3e9994bf589a5).
+Arquivos:
+- [game/server/entities/effects/CFoodShooter.cpp](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/entities/effects/CFoodShooter.cpp);
+- [game/server/entities/effects/CFoodShooter.h](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/entities/effects/CFoodShooter.h);
+- [game/server/entities/effects/CMakeLists.txt](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/entities/effects/CMakeLists.txt).
 </p></details>
 
 <!-- ################# -->
 <details>
-<summary>func_friction </summary><p>
+<summary>func_friction</summary><p>
 <br/><i>Altera o atrito do jogador.</i>
 
-Arquivos:
-- game/server/entities/triggers/CFrictionModifier.cpp;
+Modificações:
+- Desativada no modo cooperativo devido a bugs. Não nos interessa consertar isso.
 
-Commits:
-- [Desativada no modo cooperativo devido a bugs](https://github.com/xalalau/H3LEnhanced/commit/1799194c13de4945241e41d9772f34d3314c1571).
+Arquivos:
+- [game/server/entities/triggers/CFrictionModifier.cpp](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/entities/triggers/CFrictionModifier.cpp);
 </p></details>
 
 <!-- ################# -->
@@ -423,12 +434,11 @@ Commits:
 <summary>func_healthcharger</summary><p>
 <br/><i>Unidade de Parede do SUS - O governo não cuida de você só na vida real, ele cuida de você no Hu3-Life também! Ao usar essa entidade, o player perde 7 de vida por pulso!</i>
 
-Arquivos:
-- game/server/entities/items/CWallHealth.cpp.
+Modificações:
+- Causa 7 pontos de dano no jogador a cada interação até que o HP chegue a 1 ou não tenha mais carga, portanto ela não mata.
 
-Commits:
-- [Conserto: estava matando jogadores com sangue múltiplo de 7](https://github.com/xalalau/H3LEnhanced/commit/28cbc26b3276a4b9692c85e5f1d3749fd6bfb172);
-- [Agora tira 7 de vida por pulso](https://github.com/xalalau/H3LEnhanced/commit/b18ceee9bccd4c4c6e21cd2292751b56465a8a78).
+Arquivos:
+- [game/server/entities/items/CWallHealth.cpp](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/entities/items/CWallHealth.cpp).
 </p></details>
 
 <!-- ################# -->
