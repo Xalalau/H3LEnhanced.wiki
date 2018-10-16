@@ -6,11 +6,10 @@
 <summary></summary><p>
 <br/><i></i>
 
-Arquivos:
-- ;
+modificações:
 - .
 
-Commits:
+Arquivos:
 - []();
 - []().
 </p></details>
@@ -43,51 +42,54 @@ Fique à vontade para ler e explorar essa hu3ragem!
 <!-- ################# -->
 <details>
 <summary>Deploy automático do código fonte</summary><p>
-<br/><i>Usamos o Travis para Linus e Mac e o AppVeyor para o Windows.</i>
+<br/><i>Nada melhor do que ver as nossas alterações sendo compiladas automaticamente para os três grandes sistemas operacionais.</i>
+
+Modificações:
+- Adaptamos a automação do repositório upstream para nós mesmos. O Travis compila para Linus e Mac e o AppVeyor para Windows.
 
 Arquivos:
-- appveyor.yml;
-- appveyor_install_dependencies.ps1;
-- .travis.yml;
-- travis_install_dependencies.sh.
+- [appveyor.yml](https://github.com/Xalalau/H3LEnhanced/tree/master/appveyor.yml);
+- [appveyor_install_dependencies.ps1](https://github.com/Xalalau/H3LEnhanced/tree/master/appveyor_install_dependencies.ps1);
+- [.travis.yml](https://github.com/Xalalau/H3LEnhanced/tree/master/.travis.yml);
+- [travis_install_dependencies.sh](https://github.com/Xalalau/H3LEnhanced/tree/master/travis_install_dependencies.sh).
 </p></details>
 
 <!-- ################# -->
 <details>
 <summary>NPCs agora podem ficar imortais com a flag "Godmode"</summary><p>
-<br/><i>Para fazer um monstro imortal nós usávamos nossa entidade monster_generic_god, mas aí fizemos essa flag e ficou melhor.</i>
+<br/><i>Alguns NPCs não devem morrer.</i>
+
+Modificações:
+- Para fazer um monstro imortal nós usávamos nossa entidade monster_generic_god, mas aí criamos essa flag para expandir a funcionalidade.
 
 Arquivos:
-- game/server/entities/NPCs/CTalkMonster.cpp.
-
-Commits:
-- [Alteração](https://github.com/xalalau/H3LEnhanced/commit/0e9b02e9ad79cbbea02174f567dd2815b3262afd) [[+](https://github.com/xalalau/H3LEnhanced/commit/b3547180b37f77fa88f4f7ecbd833889bc4244ac)].
+- [game/server/entities/NPCs/CTalkMonster.cpp](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/entities/NPCs/CTalkMonster.cpp).
 </p></details>
 
 <!-- ################# -->
 <details>
-<summary>Sincronia de campos do jogador via client->server</summary><p>
-<br/><i>A única forma de mandar informações do cliente para o servidor é através de comandos, então um genérico para usarmos quando for preciso trocar algum campo do jogador.</i>
+<summary>Sincronia de campos do jogador na direção client->server</summary><p>
+<br/><i>Usado para gerir nossos campos personalizados.</i>
+
+Modificações:
+- A única forma de mandar informações do cliente para o servidor é através de comandos, então fizemos um genérico para usarmos quando for preciso sincronizar algum campo do jogador.
 
 Como usar:
 - Por exemplo, em "game/client/renderer/in_camera.cpp" nós temos:
 
-gEngfuncs.pfnServerCmd(UTIL_VarArgs("hu3_sync_ply_var cam_hu3_crosshair %f\n", cam_hu3->value));
+```gEngfuncs.pfnServerCmd(UTIL_VarArgs("hu3_sync_ply_var cam_hu3_crosshair %f\n", cam_hu3->value));```
 
 - onde:
-1) gEngfuncs.pfnServerCmd(...) manda um comando para o servidor;
-2) UTIL_VarArgs(...) junta uma string com um texto sem precisar criar variáveis;
-3) "hu3_sync_ply_var" é o comando de server que criamos;
-4) "cam_hu3_crosshair" é o campo do jogador que queremos alterar;
-5) cam_hu3->value é o valor que queremos sincronizar.
+1) ```gEngfuncs.pfnServerCmd``` manda um comando para o servidor;
+2) ```UTIL_VarArgs``` junta uma string com valores sem precisar de novas variáveis;
+3) ```hu3_sync_ply_var``` é o comando de server que criamos para fazer a sincronia;
+4) ```cam_hu3_crosshair``` é o campo do jogador que queremos alterar;
+5) ```cam_hu3->value``` é o valor que queremos sincronizar.
 
-Note que no passo 4 deve haver um tratamento desse campo por parte de hu3_sync_ply_var, não basta apenas escrever essa linha de código e achar que os valores serão atualizados.
+Note que no passo 4 deve haver um tratamento desse campo por parte de ```hu3_sync_ply_var```, não basta apenas escrever essa linha de código e achar que os valores serão atualizados.
 
 Arquivos:
-- game/server/CServerGameInterface.cpp.
-
-Commits:
-- [Implementação](https://github.com/Xalalau/H3LEnhanced/commit/c85839a661fe51da1881695f3a407709751ba4ec).
+- [game/server/CServerGameInterface.cpp](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/CServerGameInterface.cpp).
 </p></details>
 
 <!-- ############################################################ -->
@@ -173,13 +175,13 @@ Arquivos:
 <!-- ################# -->
 <details>
 <summary>Aliens espirram sangue amarelo</summary><p>
-<br/><i>Nós sempre gostamos dos filetes de sangue que saíam do Nihilanth quando o acertávamos, então estendemos isso para todos os inimigos.</i>
+<br/><i>Defeitos especiais.</i>
+
+Modificações:
+- Nós sempre gostamos dos filetes de sangue que saíam do Nihilanth quando o acertávamos, então estendemos isso para todos os inimigos!
 
 Arquivos:
-- game/server/Weapons.cpp;
-
-Commits:
-- [Alteração](https://github.com/xalalau/H3LEnhanced/commit/61e4677e86452e9739e3f7c454dc126b82862e8b).
+- [game/server/Weapons.cpp](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/Weapons.cpp);
 </p></details>
 
 <!-- ################# -->
@@ -196,7 +198,7 @@ Arquivos:
 - [game/server/entities/player/CBasePlayer.server.game.cpp](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/entities/player/CBasePlayer.server.game.cpp).
 
 Como usar:
-- **mp_hu3_strip** = remove todas as armas e itens de todos os jogadores (1) e automaticamente se desliga (0).
+- ```mp_hu3_strip``` = remove todas as armas e itens de todos os jogadores (1) e automaticamente se desliga (0).
 </p></details>
 
 <!-- ################# -->
@@ -205,68 +207,58 @@ Como usar:
 <br/><i>Não estamos nem aí que o HL não foi projetado para a terceira pessoa.</i>
 
 Modificações:
-- Torna a terceira pessoa utilizável "consertando" o modo como ela age e adicionando uma mira que dá noção de profundidade. Implementamos três modos diferentes no total: (1) Terceira pessoa normal: consta da câmera atrás do jogador o seguindo com suavidade; (2) Terceira pessoa com câmera solta: o jogador pode movimentar a câmera ao redor de seu corpo enquanto está parado; (3) Terceira pessoa com jogador solto: a câmera permanece presa na posição e jogador pode mover seu corpo, mas ela torna a o seguir assim que ele sai do lugar.
+- Torna a terceira pessoa utilizável "consertando" o modo como ela age e adicionando uma mira no ponto exato do mapa em que o jogador está olhando. Para isso, esses são os modos de uso disponíveis:
+   - (1) **Terceira pessoa normal**: consta da câmera atrás do jogador o seguindo com suavidade;
+   - (2) **Terceira pessoa com câmera solta**: o jogador pode movimentar a câmera ao redor de seu corpo enquanto está parado;
+   - (3) **Terceira pessoa com jogador solto**: a câmera permanece presa na posição e jogador pode mover seu corpo, mas ela torna a o seguir assim que ele sai do lugar.
 
 Arquivos:
-- game/client/ui/hud/CHudAmmo.cpp;
-- game/server/entities/CHu3XSpot.h
-- game/server/entities/CHu3XSpot.cpp;
-- game/client/input/input.cpp;
-- game/client/renderer/in_camera.cpp;
-- game/client/ui/hud/CHudAmmo.cpp;
-- game/client/ui/hud/CHudAmmo.h;
-- game/server/CServerGameInterface.cpp;
-- game/shared/entities/player/CBasePlayer.h;
-- game/shared/entities/weapons/CBasePlayerWeapon.shared.cpp;
-- game/shared/entities/weapons/CBarnacleGrapple.cpp;
-- game/shared/entities/weapons/CBarnacleGrapple.h;
-- game/shared/entities/weapons/CCrossbow.cpp;
-- game/shared/entities/weapons/CCrossbow.h;
-- game/shared/entities/weapons/CDisplacer.cpp;
-- game/shared/entities/weapons/CDisplacer.h;
-- game/shared/entities/weapons/CEgon.cpp;
-- game/shared/entities/weapons/CEgon.h;
-- game/shared/entities/weapons/CGauss.cpp;
-- game/shared/entities/weapons/CGauss.h;
-- game/shared/entities/weapons/CGlock.cpp;
-- game/shared/entities/weapons/CGlock.h;
-- game/shared/entities/weapons/CHornetG;un.cpp;
-- game/shared/entities/weapons/CHornetGun.h;
-- game/shared/entities/weapons/CM249.cpp;
-- game/shared/entities/weapons/CM249.h;
-- game/shared/entities/weapons/CMP5.cpp;
-- game/shared/entities/weapons/CMP5.h;
-- game/shared/entities/weapons/CPython.cpp;
-- game/shared/entities/weapons/CPython.h;
-- game/shared/entities/weapons/CShockRifle.cpp;
-- game/shared/entities/weapons/CShockRifle.h;
-- game/shared/entities/weapons/CShotgun.cpp;
-- game/shared/entities/weapons/CShotgun.h;
-- game/shared/entities/weapons/CSniperRifle.cpp;
-- game/shared/entities/weapons/CSniperRifle.h;
-- game/shared/entities/weapons/CSporeLauncher.cpp;
-- game/shared/entities/weapons/CSporeLauncher.h.
+- [game/client/ui/hud/CHudAmmo.cpp](https://github.com/Xalalau/H3LEnhanced/tree/master/game/client/ui/hud/CHudAmmo.cpp);
+- [game/server/entities/CHu3XSpot.h](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/entities/CHu3XSpot.h);
+- [game/server/entities/CHu3XSpot.cpp](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/entities/CHu3XSpot.cpp);
+- [game/client/input/input.cpp](https://github.com/Xalalau/H3LEnhanced/tree/master/);
+- [game/client/renderer/in_camera.cpp](https://github.com/Xalalau/H3LEnhanced/tree/master/game/client/renderer/in_camera.cpp);
+- [game/client/ui/hud/CHudAmmo.cpp](https://github.com/Xalalau/H3LEnhanced/tree/master/game/client/ui/hud/CHudAmmo.cpp);
+- [game/client/ui/hud/CHudAmmo.h](https://github.com/Xalalau/H3LEnhanced/tree/master/game/client/ui/hud/CHudAmmo.h);
+- [game/server/CServerGameInterface.cpp](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/CServerGameInterface.cpp);
+- [game/shared/entities/player/CBasePlayer.h](https://github.com/Xalalau/H3LEnhanced/tree/master/game/shared/entities/player/CBasePlayer.h);
+- [game/shared/entities/weapons/CBasePlayerWeapon.shared.cpp](https://github.com/Xalalau/H3LEnhanced/tree/master/game/shared/entities/weapons/CBasePlayerWeapon.shared.cpp);
+- [game/shared/entities/weapons/CBarnacleGrapple.cpp](https://github.com/Xalalau/H3LEnhanced/tree/master/game/shared/entities/weapons/CBarnacleGrapple.cpp);
+- [game/shared/entities/weapons/CBarnacleGrapple.h](https://github.com/Xalalau/H3LEnhanced/tree/master/game/shared/entities/weapons/CBarnacleGrapple.h);
+- [game/shared/entities/weapons/CCrossbow.cpp](https://github.com/Xalalau/H3LEnhanced/tree/master/game/shared/entities/weapons/CCrossbow.cpp);
+- [game/shared/entities/weapons/CCrossbow.h](https://github.com/Xalalau/H3LEnhanced/tree/master/game/shared/entities/weapons/CCrossbow.h);
+- [game/shared/entities/weapons/CDisplacer.cpp](https://github.com/Xalalau/H3LEnhanced/tree/master/game/shared/entities/weapons/CDisplacer.cpp);
+- [game/shared/entities/weapons/CDisplacer.h](https://github.com/Xalalau/H3LEnhanced/tree/master/game/shared/entities/weapons/CDisplacer.h);
+- [game/shared/entities/weapons/CEgon.cpp](https://github.com/Xalalau/H3LEnhanced/tree/master/game/shared/entities/weapons/CEgon.cpp);
+- [game/shared/entities/weapons/CEgon.h](https://github.com/Xalalau/H3LEnhanced/tree/master/game/shared/entities/weapons/CEgon.h);
+- [game/shared/entities/weapons/CGauss.cpp](https://github.com/Xalalau/H3LEnhanced/tree/master/game/shared/entities/weapons/CGauss.cpp);
+- [game/shared/entities/weapons/CGauss.h](https://github.com/Xalalau/H3LEnhanced/tree/master/game/shared/entities/weapons/CGauss.h);
+- [game/shared/entities/weapons/CGlock.cpp](https://github.com/Xalalau/H3LEnhanced/tree/master/game/shared/entities/weapons/CGlock.cpp);
+- [game/shared/entities/weapons/CGlock.h](https://github.com/Xalalau/H3LEnhanced/tree/master/game/shared/entities/weapons/CGlock.h);
+- [game/shared/entities/weapons/CHornetGun.cpp](https://github.com/Xalalau/H3LEnhanced/tree/master/game/shared/entities/weapons/CHornetGun.cpp);
+- [game/shared/entities/weapons/CHornetGun.h](https://github.com/Xalalau/H3LEnhanced/tree/master/game/shared/entities/weapons/CHornetGun.h);
+- [game/shared/entities/weapons/CM249.cpp](https://github.com/Xalalau/H3LEnhanced/tree/master/game/shared/entities/weapons/CM249.cpp);
+- [game/shared/entities/weapons/CM249.h](https://github.com/Xalalau/H3LEnhanced/tree/master/game/shared/entities/weapons/CM249.h);
+- [game/shared/entities/weapons/CMP5.cpp](https://github.com/Xalalau/H3LEnhanced/tree/master/game/shared/entities/weapons/CMP5.cpp);
+- [game/shared/entities/weapons/CMP5.h](https://github.com/Xalalau/H3LEnhanced/tree/master/game/shared/entities/weapons/CMP5.h);
+- [game/shared/entities/weapons/CPython.cpp](https://github.com/Xalalau/H3LEnhanced/tree/master/game/shared/entities/weapons/CPython.cpp);
+- [game/shared/entities/weapons/CPython.h](https://github.com/Xalalau/H3LEnhanced/tree/master/game/shared/entities/weapons/CPython.h);
+- [game/shared/entities/weapons/CShockRifle.cpp](https://github.com/Xalalau/H3LEnhanced/tree/master/game/shared/entities/weapons/CShockRifle.cpp);
+- [game/shared/entities/weapons/CShockRifle.h](https://github.com/Xalalau/H3LEnhanced/tree/master/game/shared/entities/weapons/CShockRifle.h);
+- [game/shared/entities/weapons/CShotgun.cpp](https://github.com/Xalalau/H3LEnhanced/tree/master/game/shared/entities/weapons/CShotgun.cpp);
+- [game/shared/entities/weapons/CShotgun.h](https://github.com/Xalalau/H3LEnhanced/tree/master/game/shared/entities/weapons/CShotgun.h);
+- [game/shared/entities/weapons/CSniperRifle.cpp](https://github.com/Xalalau/H3LEnhanced/tree/master/game/shared/entities/weapons/CSniperRifle.cpp);
+- [game/shared/entities/weapons/CSniperRifle.h](https://github.com/Xalalau/H3LEnhanced/tree/master/game/shared/entities/weapons/CSniperRifle.h);
+- [game/shared/entities/weapons/CSporeLauncher.cpp](https://github.com/Xalalau/H3LEnhanced/tree/master/game/shared/entities/weapons/CSporeLauncher.cpp);
+- [game/shared/entities/weapons/CSporeLauncher.h](https://github.com/Xalalau/H3LEnhanced/tree/master/game/shared/entities/weapons/CSporeLauncher.h).
 
 Pré-configurações necessárias:
-- cam_idealyaw 0
-- cam_idealpitch 13
+- ```cam_idealyaw 0```
+- ```cam_idealpitch 13```
 
 Como usar:
-- cam_hu3 = alterna entre primeira pessoa (0) e modos de terceira pessoa (1, 2 e 3);
-- cam_hu3_alternar = incrementa o valor do comando cam_hu3. Ao passar de 3, volta para 0.
-
-Commits:
-- [Limpeza, -bugs, multiplayer OK e melhorias](https://github.com/Xalalau/H3LEnhanced/commit/c85839a661fe51da1881695f3a407709751ba4ec);
-- [Limpezas e consertos devido merges](https://github.com/xalalau/H3LEnhanced/commit/ae5c9a2a0949ad6621155c4f6ebe37ff976af27f#diff-0e3949ab507bd9b8b0f67fe5df0e2c10);
-- [Mira refeita na forma antiga](https://github.com/xalalau/H3LEnhanced/commit/e5d77b8cd07ded1934588c909372b4795a1e240e);
-- [Nova mensagem de reload](https://github.com/xalalau/H3LEnhanced/commit/4b2308f19047966cd8ea74c1d6ed4e5af113f4f0);
-- [Aviso de arma recarregando durante a terceira pessoa](https://github.com/xalalau/H3LEnhanced/commit/1ec0909a3d2797bfefcc4569733a0c5d4204f905);
-- [Consertos no respawn](https://github.com/xalalau/H3LEnhanced/commit/f9e7d83dbebfdecfb4e5f9713c8a3a66a4874c83);
-- [Suporte estendido para armas necessárias](https://github.com/xalalau/H3LEnhanced/commit/7dbcb3ba7b17f90b85571ad81359a7428aedb145);
-- [UpdateSpot() reposicionado](https://github.com/xalalau/H3LEnhanced/commit/8f1e753e7c5ed418b54661aa3ece325fed555a94);
-- [Fortes atualizações](https://github.com/xalalau/H3LEnhanced/commit/91b01842539cc49a90fce80bac420df22313c0a0);
-- [Mira de terceira pessoa da AK47](https://github.com/xalalau/H3LEnhanced/commit/934c0d5db7e896370350a842182c7c87a0f2171b);
-- [Implementação](https://github.com/xalalau/H3LEnhanced/commit/168d1d0dbbf454d16d7087a9f7dbe2e5452338f0).
+- ```cam_hu3``` = alterna entre primeira pessoa (0) e modos de terceira pessoa (1, 2 e 3);
+- ```cam_hu3_alternar``` = incrementa o valor do comando cam_hu3. Ao passar de 3, volta para 0.
 </p></details>
 
 <!-- ################# -->
@@ -280,10 +272,10 @@ Lista explicada de arquivos modificados:
 
 Comandos (usados nos arquivos .xml dos mapas):
 
-- remove_in_coop "entidadeA;EntidadeB;Assimpordiante" = Remove entidades no modo cooperativo;
-- remove_in_sp "entidadeA;EntidadeB;Assimpordiante" = Remove entidades no singleplayer;
-- disable_physics "entidadeA;EntidadeB;Assimpordiante" = Deixa as entidades com transparência e efeitos físicos (sem modificar o seu funcionamento);
-- mp_hu3_trainspawnpoint "nome_de_um_trem" = Faz o modo cooperativo procurar pelo dito func_tracktrain e spawnar os jogadores dentro dele.
+- ```remove_in_coop "entidadeA;EntidadeB;Assimpordiante"``` = Remove entidades no modo cooperativo;
+- ```remove_in_sp "entidadeA;EntidadeB;Assimpordiante"``` = Remove entidades no singleplayer;
+- ```disable_physics "entidadeA;EntidadeB;Assimpordiante"``` = Deixa as entidades com transparência e efeitos físicos (sem modificar o seu funcionamento);
+- ```mp_hu3_trainspawnpoint "nome_de_um_trem"``` = Faz o modo cooperativo procurar pelo dito func_tracktrain e spawnar os jogadores dentro dele.
 
 Ordem de (re)spawn dos jogadores:
 
@@ -331,40 +323,43 @@ Commits:
 <!-- ################# -->
 <details>
 <summary>Física de tripas cagadas e sangrentas</summary><p>
-<br/><i>As tripas voam enlouquecidamente do mapa cagando tudo de sangue. Elas começam a sumir quando atingem a velocidade máxima.</i>
+<br/><i>As tripas voam enlouquecidamente pelo mapa cagando tudo de sangue..</i>
+
+Modificações:
+- Quantidade de tripas liberadas foi aumentada;
+- Quantidade de decalques de sangue posicionados foi aumentado;
+- No modo cooperativo a sanguinolência é diminuída para evitar lag;
+- Quando as tripas são soltas elas aceleram em vez de desacelerar;
+- Quando as tripas atingem a velocidade máxima, elas começam a sumir aos poucos.
 
 Arquivos:
-- game/server/entities/CBaseEntity.combat.cpp;
-- game/server/entities/NPCs/CBaseMonster.combat.cpp;
-- game/server/entities/effects/CGib.cpp.
-
-Commits:
-- [Menos tripas no modo cooperativo](https://github.com/xalalau/H3LEnhanced/commit/01aa69d5ce02e02b04aef56947331e19f7b9eb47);
-- [Alterações](https://github.com/xalalau/H3LEnhanced/commit/7da64efd5156602762e19c40e36aaab72b96e39e).
+- [game/server/entities/CBaseEntity.combat.cpp](https://github.com/xalalau/H3LEnhanced/blob/master/game/server/entities/CBaseEntity.combat.cpp);
+- [game/server/entities/NPCs/CBaseMonster.combat.cpp](https://github.com/xalalau/H3LEnhanced/blob/master/game/server/entities/NPCs/CBaseMonster.combat.cpp);
+- [game/server/entities/effects/CGib.cpp](https://github.com/xalalau/H3LEnhanced/blob/master/game/server/entities/effects/CGib.cpp).
 </p></details>
 
 <!-- ################# -->
 <details>
 <summary>NPCs podem ser arremessados ao morrerem</summary><p>
-<br/><i>Eles podem ser arremessados para o lado oposto a frente do jogador com um ângulo aleatório de 0 até 45º iniciando no nível do chão para cima e com uma força aleatória entre 0 e 800 unidades.</i>
+<br/><i>Essa é mais uma tentativa de dar um ar único para o mod.</i>
+
+Modificações:
+- Os NPCs podem ser arremessados para o lado oposto a frente do jogador com um ângulo aleatório de 0 até 45º iniciando no nível do chão para cima e com uma força aleatória entre 0 e 800 unidades.
 
 Arquivos:
-- game/server/entities/NPCs/CBaseMonster.combat.cpp.
-
-Commits:
-- [Alterações](https://github.com/xalalau/H3LEnhanced/commit/708cda9aee301fcac9d33fec10bfb6b5f0901367).
+- [game/server/entities/NPCs/CBaseMonster.combat.cpp](https://github.com/xalalau/H3LEnhanced/blob/master/game/server/entities/NPCs/CBaseMonster.combat.cpp).
 </p></details>
 
 <!-- ################# -->
 <details>
 <summary>Wall jumping</summary><p>
-<br/><i>Ao pular contra paredes e começar a escorregar por elas, o player pode, antes de tocar no chão, apertar os botões movimentação para direções diferentes e tornar a pular. Isso possibilita escalar becos e pontos altos do mapa.</i>
+<br/><i>Pegamos isso [daqui](http://articles.thewavelength.net/226/) e portamos para o nosso mod.</i>
+
+Modificações:
+- Ao pular contra paredes e começar a escorregar por elas, o player pode, antes de tocar no chão, apertar os botões movimentação para direções diferentes e tornar a pular como se estive se impulsionando nela. Isso é muito interessante pois possibilita escalar becos e locais bizarros nos mapas.
 
 Arquivos:
-- pm_shared/pm_shared.cpp.
-
-Commits:
-- [Implementação](https://github.com/xalalau/H3LEnhanced/commit/75e087e3d290b917a54ee1415f0db318bd9ed3a8)
+- [pm_shared/pm_shared.cpp](https://github.com/xalalau/H3LEnhanced/blob/master/pm_shared/pm_shared.cpp).
 </p></details>
 
 <!-- ############################################################ -->
@@ -533,9 +528,9 @@ Arquivos:
 - [game/shared/entities/weapons/CDesertEagle.h](https://github.com/Xalalau/H3LEnhanced/tree/master/game/shared/entities/weapons/CDesertEagle.h).
 
 Comandos (auxiliares, sem efeitos se usados manualmente):
-- **hu3_touros_qualidade_inicial** =  Sincronida da qualidade inicial;
-- **hu3_touros_municao_inicial** = Sincronida da municao primaria inicial;
-- **hu3_touros_municao_sync** = Sincronida da municao primaria continuamente.
+- ```hu3_touros_qualidade_inicial``` =  Sincronida da qualidade inicial;
+- ```hu3_touros_municao_inicial``` = Sincronida da municao primaria inicial;
+- ```hu3_touros_municao_sync``` = Sincronida da municao primaria continuamente.
 </p></details>
 
 <!-- ################# -->
@@ -663,7 +658,7 @@ Arquivos:
 <br/><i>Espalha comidas brasileiras pelo ambiente.</i>
 
 Modificações:
-- Atira comidas brasileiras.
+- É apenas uma cópia do gibshooter mas que carrega os nossos modelos de comida.
 
 Arquivos:
 - [game/server/entities/effects/CFoodShooter.cpp](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/entities/effects/CFoodShooter.cpp);
