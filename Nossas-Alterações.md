@@ -35,18 +35,6 @@ Fique à vontade para ler e explorar essa hu3ragem!
 
 <!-- ################# -->
 <details>
-<summary>A recarga de armadura estava hardcoded²</summary><p>
-<br/><i>Havia um arquivo que simplesmente reescrevia o valor da armadura ao invés de usar a variável global...</i>
-
-Arquivos:
-- game/server/entities/items/CRecharge.cpp.
-
-Commits:
-- [Alteração](https://github.com/xalalau/H3LEnhanced/commit/119f53f1173a8217b7438e9366edae0068cbba02).
-</p></details>
-
-<!-- ################# -->
-<details>
 <summary>Consertos no Half-Life 1</summary><p>
 <br/><i>Bugs do próprio jogo. Corrigimos ou contornamos...</i>
 
@@ -54,7 +42,9 @@ Commits:
 - [Arquivo renomeado para poder compilar no Linux](https://github.com/xalalau/H3LEnhanced/commit/bfeaf15f645a291d2bfa6e43ec42cd965423eae3);
 - [Problema na impressão dos créditos iniciais contornado](https://github.com/xalalau/H3LEnhanced/commit/4c0e5a737ee6594e8d82a73a71f048268740eb13);
 - [DelayedUse não estava passando uma variável corretamente](https://github.com/xalalau/H3LEnhanced/commit/9547db612622b058698ab39cac628ab4c5ed65fd) [[+]](https://github.com/xalalau/H3LEnhanced/commit/9c90fd4b6fe474d292ec21a1c73c5756a4ababec);
-- [Conserto na movimentação do jogador](https://github.com/xalalau/H3LEnhanced/commit/6216c84d4603a03bfb4ad02114a701414fa8710f).
+- [Conserto na movimentação do jogador](https://github.com/xalalau/H3LEnhanced/commit/6216c84d4603a03bfb4ad02114a701414fa8710f);
+- [A recarga de armadura estava hardcoded²](https://github.com/xalalau/H3LEnhanced/commit/119f53f1173a8217b7438e9366edae0068cbba02);
+- [O monstermaker não contava corretamente os NPCs mortos](https://github.com/xalalau/H3LEnhanced/commit/acd8c7be04461afe7510d564f4273393912c1460).
 </p></details>
 
 <!-- ################# -->
@@ -336,7 +326,7 @@ Modificações:
 - Ataque primário posiciona decalques no mapa. São bolinhas que em sequência formam linhas, aproximadamente;
 - Ataque secundário alterna entre vários decalques para variar as cores e fazer fundos;
 - Adicionados novos sons;
-- 3% de executar o som "Eu pichava sim e curtia muito..." durante ataque primário ou secundário.
+- 3% de chance de executar o som "Eu pichava sim e curtia muito..." durante ataque primário ou secundário.
 
 Arquivos:
 - [game/client/ui/hud/CHudAmmo.cpp](https://github.com/Xalalau/H3LEnhanced/tree/master/game/client/ui/hud/CHudAmmo.cpp);
@@ -414,7 +404,6 @@ Modificações:
 Arquivos:
 - [game/server/entities/effects/CFoodShooter.cpp](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/entities/effects/CFoodShooter.cpp);
 - [game/server/entities/effects/CFoodShooter.h](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/entities/effects/CFoodShooter.h);
-- [game/server/entities/effects/CMakeLists.txt](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/entities/effects/CMakeLists.txt).
 </p></details>
 
 <!-- ################# -->
@@ -444,17 +433,14 @@ Arquivos:
 <!-- ################# -->
 <details>
 <summary>func_parent</summary><p>
-<br/><i>Fizemos essa entidade para que ao se mover ela arraste consigo até 16 outras entidades. Ex: parede de espinhos mortal.</i>
+<br/><i>Uma classe criada pelo nosso time.</i>
+
+Modificações:
+- Ao se mover, essa entidade arrasta consigo até 16 outras entidades. Ex: parede de espinhos mortal, que é composta por várias partes.
 
 Arquivos:
-- game/server/entities/CMakeLists.txt;
-- game/server/entities/CFuncParent.cpp;
-- game/server/entities/CFuncParent.h.
-
-Commits:
-- [Limpeza e suporte a mais entidades](https://github.com/xalalau/H3LEnhanced/commit/dad1169c083894833d65519e402b1304eff0fe7f);
-- [Código refeito](https://github.com/xalalau/H3LEnhanced/commit/2fe3ca91c0fef167e52e352d613eaf8e4fe7fd39);
-- [Implementação](https://github.com/xalalau/H3LEnhanced/commit/bcfc971484a50a09fd91d1e7b98145d9467a61f3).
+- [game/server/entities/CFuncParent.cpp](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/entities/CFuncParent.cpp);
+- [game/server/entities/CFuncParent.h](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/entities/CFuncParent.h).
 </p></details>
 
 <!-- ################# -->
@@ -462,37 +448,24 @@ Commits:
 <summary>info_player_coop</summary><p>
 <br/><i>Um dos nossos spawns especiais para o modo cooperativo.</i>
 
-Arquivos:
-- game/server/entities/spawnpoints/CInfoPlayerCoop.cpp;
-- game/server/entities/spawnpoints/CInfoPlayerCoop.h;
-- game/server/entities/spawnpoints/CMakeLists.txt.
+Modificações:
+- Essa é uma entidade citada pelo código da Valve porém não implementada. Em ordem para ter um modo cooperativo funcional, nós clonamos o info_player_start e apenas trocamos seu nome.
 
-Commits:
-- [Implementação](https://github.com/xalalau/H3LEnhanced/commit/2dc83305257f2d25edb35abaf3e495e947235482).
+Arquivos:
+- [game/server/entities/spawnpoints/CInfoPlayerCoop.cpp](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/entities/spawnpoints/CInfoPlayerCoop.cpp);
+- [game/server/entities/spawnpoints/CInfoPlayerCoop.h](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/entities/spawnpoints/CInfoPlayerCoop.h);
 </p></details>
 
 <!-- ################# -->
 <details>
 <summary>item_sodacan</summary><p>
-<br/><i>No Hu3-Life os refrigerantes fazem muito bem.</i>
+<br/><i>No Hu3-Life os refrigerantes fazem muito bem!</i>
+
+Mudanças:
+- Agora as latinhas recuperam 50 de vida - é pura saúde!
 
 Arquivos:
-- game/server/entities/effects/CItemSoda.cpp.
-
-Commits:
-- [Latinhas recuperam 50 de vida](https://github.com/xalalau/H3LEnhanced/commit/5bc446c88ddb025d681317053974b29bd3c562dd).
-</p></details>
-
-<!-- ################# -->
-<details>
-<summary>monstermaker</summary><p>
-<br/><i>Função da Valve de criar monstros.</i>
-
-Arquivos:
-- game/server/entities/NPCs/CMonsterMaker.cpp.
-
-Commits:
-- [Conserto na contagem de NPCs mortos](https://github.com/xalalau/H3LEnhanced/commit/acd8c7be04461afe7510d564f4273393912c1460).
+- [game/server/entities/effects/CItemSoda.cpp](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/entities/effects/CItemSoda.cpp).
 </p></details>
 
 <!-- ################# -->
@@ -500,123 +473,107 @@ Commits:
 <summary>item_suit</summary><p>
 <br/><i>Vulgo Hu3-Suit: o melhor uniforme de futebol interdimensional que existe!</i>
 
-Arquivos:
-- game/server/entities/items/CRecharge.cpp;
-- game/shared/WeaponsConst.h;
-- game/server/entities/player/CBasePlayer.server.cpp.
+Modificações:
+- Armadura máxima alterada para 666;
+- Sangue máximo do jogador aumentado para 169.
 
-Commits:
-- [Armadura máxima alterada para 666](https://github.com/xalalau/H3LEnhanced/commit/119f53f1173a8217b7438e9366edae0068cbba02);
-- [Sangue máximo do jogador aumentado para 169](https://github.com/xalalau/H3LEnhanced/commit/4caf239c1b28ae9a5235807ec607aabea00b3855).
+Arquivos:
+- [game/server/entities/items/CRecharge.cpp](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/entities/items/CRecharge.cpp);
+- [game/shared/WeaponsConst.h](https://github.com/Xalalau/H3LEnhanced/tree/master/game/shared/WeaponsConst.h);
+- [game/server/entities/player/CBasePlayer.server.cpp](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/entities/player/CBasePlayer.server.cpp).
 </p></details>
 
 <!-- ################# -->
 <details>
 <summary>point_cmd</summary><p>
-<br/><i>Executa comandos de console de acordo com um target escolhido e depois se destrói. É ativada por outra entidade (via target).
+<br/><i>Uma classe criada pelo nosso time.</i>
 
-Parâmetros:
+Mudanças:
+- Executa comandos de console de acordo com um target escolhido e depois se destrói. É ativada por outra entidade (via target).
+
+Argumentos:
 
 <pre>
 command: comando a ser executado
 
-hu3target: escolher uma das seguintes opções, que faz o comando rodar...:
+hu3target: escolher uma das seguintes opções, que faz o comando rodar [...]:
 "clients" = em cada jogador;
 "server" = no servidor;
 "random client" = em um jogador qualquer.
-</pre></i>
+</pre>
 
 Arquivos:
-- game/server/entities/CMakeLists.txt;
-- game/server/entities/CPointCMD.cpp;
-- game/server/entities/CPointCMD.h.
-
-Commits:
-- [Melhoria na seleção aleatória de jogadores](https://github.com/xalalau/H3LEnhanced/commit/220f7ab72d23b1fac34d929a8f8db5b3cb26156b);
-- [Correções](https://github.com/xalalau/H3LEnhanced/commit/895caeb6f658684bc57948f6da134384cec3bdc3) [[+]](https://github.com/xalalau/H3LEnhanced/commit/3ee03c43cb4e10f121619f8cee1572c33e4db64a); 
-- [Entidade refeita](https://github.com/xalalau/H3LEnhanced/commit/5c1c33804782be1d442ba1f33b7b216c20b368b9);
-- [Conserto para compilar no Linux](https://github.com/xalalau/H3LEnhanced/commit/3d70d5c273b20099e396662a08f38fd6aa8bee65);
-- [Implementação](https://github.com/xalalau/H3LEnhanced/commit/f264c451589194faf4628f38fef2c8ad91198e93).
+- [game/server/entities/CPointCMD.cpp](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/entities/CPointCMD.cpp);
+- [game/server/entities/CPointCMD.h](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/entities/CPointCMD.h).
 </p></details>
 
 <!-- ################# -->
 <details>
 <summary>point_counter</summary><p>
-<br/><i>Incrementa um número inteiro até que ele atinja certo valor e então ativa outra entidade selecionada.</i>
+<br/><i>Uma classe criada pelo nosso time.</i>
+
+Modificações:
+- Incrementa um número inteiro até que ele atinja certo valor e então ativa outra entidade selecionada;
+- A contagem é exibida no HUD.
 
 Arquivos:
-- game/server/entities/CMakeLists.txt;
-- game/server/entities/CPointCounter.cpp;
-- game/server/entities/CPointCounter.h.
-
-Commits:
-- [Mostrar informações no HUD e + melhorias](https://github.com/xalalau/H3LEnhanced/commit/427d99391a23cda4e8cd15005391ec62ef1fdc2a);
-- [Implementação](https://github.com/xalalau/H3LEnhanced/commit/b1ef14ef3d5b40ea360653649f4eea8ff7840c9b) [[+](https://github.com/xalalau/H3LEnhanced/commit/160fbae5296c71e83f9a85f247c93d580bcbfffa)].
+- [game/server/entities/CPointCounter.cpp](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/entities/CPointCounter.cpp);
+- [game/server/entities/CPointCounter.h](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/entities/CPointCounter.h).
 </p></details>
 
 <!-- ################# -->
 <details>
 <summary>point_timer</summary><p>
-<br/><i>Temporizador de disparo de entidades.</i>
+<br/><i>Uma classe criada pelo nosso time.</i>
+
+Modificações:
+- Ativa entidades após certo tempo;
+- A contagem é exibida no HUD.
 
 Arquivos:
-- game/server/entities/CMakeLists.txt;
-- game/server/entities/CPointTimer.cpp;
-- game/server/entities/CPointTimer.h.
-
-Commits:
-- [Mostrar informações no HUD e + melhorias](https://github.com/xalalau/H3LEnhanced/commit/427d99391a23cda4e8cd15005391ec62ef1fdc2a);
-- [Implementação](https://github.com/xalalau/H3LEnhanced/commit/678002393f1c7917dd27bb135cd687945bb701b8).
+- [game/server/entities/CPointTimer.cpp](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/entities/CPointTimer.cpp);
+- [game/server/entities/CPointTimer.h](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/entities/CPointTimer.h).
 </p></details>
 
 <!-- ################# -->
 <details>
 <summary>trigger_cmd</summary><p>
-<br/><i>Executa comandos de console de acordo com um target escolhido e depois se destrói. É ativada quando o jogador entra em contato com ela.
+<br/><i>Uma classe criada pelo nosso time.</i>
 
-Parâmetros:
+Modificações:
+- Executa comandos de console de acordo com um target escolhido e depois se destrói. É ativada quando o jogador entra em contato com ela.
+
+Argumentos:
 
 <pre>
 command: comando a ser executado
 
-hu3target: escolher uma das seguintes opções, que faz o comando rodar...:
+hu3target: escolher uma das seguintes opções, que faz o comando rodar [...]:
 "clients" = em cada jogador;
 "server" = no servidor;
 "activator" = no jogador que ativou o trigger;
 "random client" = em um jogador qualquer.
-</pre></i>
+</pre>
 
 Arquivos:
-- game/server/entities/triggers/CMakeLists.txt;
-- game/server/entities/triggers/CTriggerCMD.cpp;
-- game/server/entities/triggers/CTriggerCMD.h.
-
-Commits:
-- [Melhoria na seleção aleatória de jogadores](https://github.com/xalalau/H3LEnhanced/commit/d321a4aae71a191715ef779b86ffa2d31b6688a1);
-- [Correções](https://github.com/xalalau/H3LEnhanced/commit/895caeb6f658684bc57948f6da134384cec3bdc3) [[+]](https://github.com/xalalau/H3LEnhanced/commit/3ee03c43cb4e10f121619f8cee1572c33e4db64a); 
-- [Entidade refeita](https://github.com/xalalau/H3LEnhanced/commit/5c1c33804782be1d442ba1f33b7b216c20b368b9);
-- [Conserto para compilar no Linux](https://github.com/xalalau/H3LEnhanced/commit/3d70d5c273b20099e396662a08f38fd6aa8bee65);
-- [Implementação](https://github.com/xalalau/H3LEnhanced/commit/acfc54b35f39244bd1f9aaa6a199d76fe9a91b56).
+- [game/server/entities/triggers/CTriggerCMD.cpp](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/entities/triggers/CTriggerCMD.cpp);
+- [game/server/entities/triggers/CTriggerCMD.h](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/entities/triggers/CTriggerCMD.h).
 </p></details>
 
 <!-- ################# -->
 <details>
 <summary>trigger_weapon_condition</summary><p>
-<br/><i>Detecta se algum jogador esta armado. Se sim, executa uma primeira entidade apontada, se não, executa uma segunda.</i>
+<br/><i>Uma classe criada pelo nosso time.</i>
+
+Modificações:
+- Ao ser tocada ou ativada por target, ela reage às condições de armamento presente:
+   - Se qualquer dos jogadores tiver uma arma com munição, ativamos uma primeira entidade apontada;
+   - Se no máximo os jogadores tiverem armas mas sem munição, ativamos uma segunda entidade apontada;
+   - Se ninguém tiver armas, ativamos uma terceira entidade apontada.
 
 Arquivos:
-- game/server/entities/triggers/CMakeLists.txt;
-- game/server/entities/triggers/CTriggerWeaponCondition.cpp;
-- game/server/entities/triggers/CTriggerWeaponCondition.h.
-
-Commits:
-- [Não estava funcionando no singleplayer](https://github.com/Xalalau/H3LEnhanced/commit/3cd55d50d0003bbd6083f113a7f6e18cacc6b0c3);
-- [Melhorias na detecção de armas](https://github.com/xalalau/H3LEnhanced/commit/98b8b2dec38400829fe70acd6c378da43ae7b52d);
-- [Nome das variáveis reduzidos](https://github.com/xalalau/H3LEnhanced/commit/b85e8e7c97af8ad2ed6e89f0eba2fc01970963c4);
-- [Limpezas e consertos devido merges](https://github.com/xalalau/H3LEnhanced/commit/ae5c9a2a0949ad6621155c4f6ebe37ff976af27f#diff-0e3949ab507bd9b8b0f67fe5df0e2c10);
-- [Boas melhorias na forma do código](https://github.com/xalalau/H3LEnhanced/commit/b273f370057942a20ccedcf9cceb84de023bdd2e);
-- [Adicionada uma terceira verificação](https://github.com/xalalau/H3LEnhanced/commit/bfb0ef3c794c75eeaa32b004773d574924d87e32);
-- [Implementação](https://github.com/xalalau/H3LEnhanced/commit/14f2afe89ddd71836db3b5f7eb5e01b86884fb27) [[+](https://github.com/xalalau/H3LEnhanced/commit/2f3f3256fd56e4a7c7edfae89a28380d5f381cf2)].
+- [game/server/entities/triggers/CTriggerWeaponCondition.cpp](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/entities/triggers/CTriggerWeaponCondition.cpp);
+- [game/server/entities/triggers/CTriggerWeaponCondition.h](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/entities/triggers/CTriggerWeaponCondition.h).
 </p></details>
 
 <!-- ############################################################ -->
@@ -630,7 +587,6 @@ Commits:
 Arquivos:
 - game/server/entities/NPCs/CAirBope.cpp;
 - game/server/entities/NPCs/CAirBope.h;
-- game/server/entities/NPCs/CMakeLists.txt.
 
 Commits:
 - [Implementação](https://github.com/xalalau/H3LEnhanced/commit/b4be219d114fb6e7447997ed73c9181a5073af7f).
@@ -689,7 +645,6 @@ Arquivos:
 - game/server/entities/NPCs/CMonsterMaker.cpp;
 - game/server/entities/NPCs/CButano.cpp;
 - game/server/entities/NPCs/CButano.h;
-- game/server/entities/NPCs/CMakeLists.txt.
 
 Commits:
 - [Conserto na contagem de NPCs mortos](https://github.com/xalalau/H3LEnhanced/commit/acd8c7be04461afe7510d564f4273393912c1460);
@@ -741,7 +696,6 @@ Commits:
 <br/><i>Pavões do Acre com sede de sangue. Eles voam.</i>
 
 Arquivos:
-- game/server/entities/NPCs/CMakeLists.txt;
 - game/server/entities/NPCs/CPeacock.cpp;
 - game/server/entities/NPCs/CPeacock.h.
 
@@ -758,7 +712,6 @@ Commits:
 Arquivos:
 - game/server/entities/NPCs/CGloriousBreasts.cpp;
 - game/server/entities/NPCs/CGloriousBreasts.h;
-- game/server/entities/NPCs/CMakeLists.txt.
 
 Commits:
 - [Conserto nas variáveis](https://github.com/xalalau/H3LEnhanced/commit/1520ba3f7585b99b1110ff49db7dd167af369675);
@@ -771,7 +724,6 @@ Commits:
 <br/><i>monster_pedestre_1 ao 3 - Nossos cidadãos do morro.</i>
 
 Arquivos:
-- game/server/entities/NPCs/CMakeLists.txt;
 - game/server/entities/NPCs/CPedestrian1.cpp;
 - game/server/entities/NPCs/CPedestrian1.h;
 - game/server/entities/NPCs/CPedestrian2.cpp;
@@ -793,7 +745,6 @@ Commits:
 <br/><i>Planta Carnívora da Receita Federal</i>
 
 Arquivos:
-- game/server/entities/NPCs/CMakeLists.txt;
 - game/server/entities/NPCs/CPlant.cpp;
 - game/server/entities/NPCs/CPlant.h.
 
@@ -815,7 +766,6 @@ Arquivos:
 - game/server/entities/NPCs/CBitch3.h;
 - game/server/entities/NPCs/CBitch4.cpp;
 - game/server/entities/NPCs/CBitch4.h;
-- game/server/entities/NPCs/CMakeLists.txt.
 
 Commits:
 - [Limpezas e consertos devido merges](https://github.com/xalalau/H3LEnhanced/commit/ae5c9a2a0949ad6621155c4f6ebe37ff976af27f#diff-0e3949ab507bd9b8b0f67fe5df0e2c10) [[+](https://github.com/xalalau/H3LEnhanced/commit/225737aa656462ef4f6e54d934e4879b21574a41)];
@@ -848,7 +798,6 @@ Commits:
 Arquivos:
 - game/server/entities/NPCs/CScientistParaguai.cpp;
 - game/server/entities/NPCs/CScientistParaguai.h;
-- game/server/entities/NPCs/CMakeLists.txt.
 
 Commits:
 - [Conserto nas variáveis](https://github.com/xalalau/H3LEnhanced/commit/1520ba3f7585b99b1110ff49db7dd167af369675);
@@ -863,7 +812,6 @@ Commits:
 Arquivos:
 - game/server/entities/NPCs/CScientistGiant.cpp;
 - game/server/entities/NPCs/CScientistGiant.h;
-- game/server/entities/NPCs/CMakeLists.txt.
 
 Commits:
 - [Conserto nas variáveis](https://github.com/xalalau/H3LEnhanced/commit/1520ba3f7585b99b1110ff49db7dd167af369675);
