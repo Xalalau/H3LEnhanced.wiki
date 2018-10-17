@@ -96,12 +96,13 @@ Arquivos:
 <!-- ############################################################ -->
 ## Consertos no Half-Life 1
 
-- [Arquivo renomeado para poder compilar no Linux](https://github.com/xalalau/H3LEnhanced/commit/bfeaf15f645a291d2bfa6e43ec42cd965423eae3)
-- [Problema na impressão dos créditos iniciais](https://github.com/xalalau/H3LEnhanced/commit/4c0e5a737ee6594e8d82a73a71f048268740eb13)
-- [DelayedUse não estava passando uma variável corretamente](https://github.com/xalalau/H3LEnhanced/commit/9547db612622b058698ab39cac628ab4c5ed65fd) [[+]](https://github.com/xalalau/H3LEnhanced/commit/9c90fd4b6fe474d292ec21a1c73c5756a4ababec)
-- [Conserto na movimentação do jogador](https://github.com/xalalau/H3LEnhanced/commit/6216c84d4603a03bfb4ad02114a701414fa8710f)
 - [A recarga de armadura estava hardcoded²](https://github.com/xalalau/H3LEnhanced/commit/119f53f1173a8217b7438e9366edae0068cbba02)
+- [Arquivo renomeado para poder compilar no Linux](https://github.com/xalalau/H3LEnhanced/commit/bfeaf15f645a291d2bfa6e43ec42cd965423eae3)
+- [Conserto na movimentação do jogador](https://github.com/xalalau/H3LEnhanced/commit/6216c84d4603a03bfb4ad02114a701414fa8710f)
+- [DelayedUse não estava passando uma variável corretamente](https://github.com/xalalau/H3LEnhanced/commit/9547db612622b058698ab39cac628ab4c5ed65fd) [[+]](https://github.com/xalalau/H3LEnhanced/commit/9c90fd4b6fe474d292ec21a1c73c5756a4ababec)
+[Flag gag não funcionava nos cientistas](https://github.com/xalalau/H3LEnhanced/commit/9c5a34ede52e56bcc0cf301c867764b369998021) [[+]](https://github.com/xalalau/H3LEnhanced/commit/bc7dbfba70b10a2385c31073639b82e2ac338d65)
 - [O monstermaker não contava corretamente os NPCs mortos](https://github.com/xalalau/H3LEnhanced/commit/acd8c7be04461afe7510d564f4273393912c1460)
+- [Problema na impressão dos créditos iniciais](https://github.com/xalalau/H3LEnhanced/commit/4c0e5a737ee6594e8d82a73a71f048268740eb13)
 
 <!-- ############################################################ -->
 <!-- ############################################################ -->
@@ -906,13 +907,15 @@ Arquivos:
 <summary>monster_peacock</summary><p>
 <br/><i>Pavões do Acre com sede de sangue. Eles voam.</i>
 
-Arquivos:
-- game/server/entities/NPCs/CPeacock.cpp;
-- game/server/entities/NPCs/CPeacock.h.
+Modificações:
+- Extremamente hostis, atacam qualquer ser vivo;
+- Normalmente erram o golpe, voando por cima das pessoas;
+- Dão o mesmo dano de um headcrab;
+- São cheios de sons, para todas as situações.
 
-Commits:
-- [Limpezas e consertos devido merges](https://github.com/xalalau/H3LEnhanced/commit/ae5c9a2a0949ad6621155c4f6ebe37ff976af27f#diff-0e3949ab507bd9b8b0f67fe5df0e2c10) [[+](https://github.com/xalalau/H3LEnhanced/commit/225737aa656462ef4f6e54d934e4879b21574a41)];
-- [Implementação](https://github.com/xalalau/H3LEnhanced/commit/494138b48fe7d89f720b9f035ceaa8bed65a0c81).
+Arquivos:
+- [game/server/entities/NPCs/CPeacock.cpp](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/entities/NPCs/CPeacock.cpp);
+- [game/server/entities/NPCs/CPeacock.h](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/entities/NPCs/CPeacock.h).
 </p></details>
 
 <!-- ################# -->
@@ -920,13 +923,12 @@ Commits:
 <summary>monster_peitos_gloriosos</summary><p>
 <br/><i>Uma moça de peitos muito especiais e digitalmente animados.</i>
 
-Arquivos:
-- game/server/entities/NPCs/CGloriousBreasts.cpp;
-- game/server/entities/NPCs/CGloriousBreasts.h;
+Modificações:
+- É um clone do cientista porém modificado para carregar o modelo da peitos_gloriosos e gemer bastante.
 
-Commits:
-- [Conserto nas variáveis](https://github.com/xalalau/H3LEnhanced/commit/1520ba3f7585b99b1110ff49db7dd167af369675);
-- [Implementação](https://github.com/xalalau/H3LEnhanced/commit/bebd4eb44f6a69dd50abec23485276945e572a8a).
+Arquivos:
+- [game/server/entities/NPCs/CGloriousBreasts.cpp](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/entities/NPCs/CGloriousBreasts.cpp);
+- [game/server/entities/NPCs/CGloriousBreasts.h](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/entities/NPCs/CGloriousBreasts.h);
 </p></details>
 
 <!-- ################# -->
@@ -934,99 +936,74 @@ Commits:
 <summary>monster_pedestre_*</summary><p>
 <br/><i>monster_pedestre_1 ao 3 - Nossos cidadãos do morro.</i>
 
-Arquivos:
-- game/server/entities/NPCs/CPedestrian1.cpp;
-- game/server/entities/NPCs/CPedestrian1.h;
-- game/server/entities/NPCs/CPedestrian2.cpp;
-- game/server/entities/NPCs/CPedestrian2.h;
-- game/server/entities/NPCs/CPedestrian3.cpp;
-- game/server/entities/NPCs/CPedestrian3.h.
+Modificações:
+- São clones do cientista porém modificados para carregarem modelos de pedestres e falarem merdas diferentes.
 
-Commits:
-- [Limpezas e consertos devido merges](https://github.com/xalalau/H3LEnhanced/commit/ae5c9a2a0949ad6621155c4f6ebe37ff976af27f#diff-0e3949ab507bd9b8b0f67fe5df0e2c10) [[+](https://github.com/xalalau/H3LEnhanced/commit/225737aa656462ef4f6e54d934e4879b21574a41)];
-- [Conserto: Função StartTask não estava dando override](https://github.com/xalalau/H3LEnhanced/commit/cf079b5127297e5ee53c4c71ddc2b9f7457aaabb);
-- [Conserto: flag gag não estava cortando respostas](https://github.com/xalalau/H3LEnhanced/commit/bc7dbfba70b10a2385c31073639b82e2ac338d65);
-- [Conserto nas variáveis](https://github.com/xalalau/H3LEnhanced/commit/c0470d3d4dda45f25e95309a47752e20fc2fdfd9);
-- [Implementação](https://github.com/xalalau/H3LEnhanced/commit/bbdc345e9afd810a2ded1655972eb2d8eba83ab8).
+Arquivos:
+- [game/server/entities/NPCs/CPedestrian1.cpp](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/entities/NPCs/CPedestrian1.cpp);
+- [game/server/entities/NPCs/CPedestrian1.h](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/entities/NPCs/CPedestrian1.h);
+- [game/server/entities/NPCs/CPedestrian2.cpp](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/entities/NPCs/CPedestrian2.cpp);
+- [game/server/entities/NPCs/CPedestrian2.h](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/entities/NPCs/CPedestrian2.h);
+- [game/server/entities/NPCs/CPedestrian3.cpp](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/entities/NPCs/CPedestrian3.cpp);
+- [game/server/entities/NPCs/CPedestrian3.h](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/entities/NPCs/CPedestrian3.h).
 </p></details>
 
 <!-- ################# -->
 <details>
 <summary>monster_planta</summary><p>
-<br/><i>Planta Carnívora da Receita Federal</i>
+<br/><i>Planta Carnívora da Receita Federal.</i>
+
+Modificações:
+- É um clone do zombie com modelo trocado para a dita planta.
 
 Arquivos:
-- game/server/entities/NPCs/CPlant.cpp;
-- game/server/entities/NPCs/CPlant.h.
-
-Commits:
-- [Implementação](https://github.com/xalalau/H3LEnhanced/commit/9d54d284269e1b67a3bc8853374937761d1b6f2b).
+- [game/server/entities/NPCs/CPlant.cpp](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/entities/NPCs/CPlant.cpp);
+- [game/server/entities/NPCs/CPlant.h](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/entities/NPCs/CPlant.h).
 </p></details>
 
 <!-- ################# -->
 <details>
 <summary>monster_puta_*</summary><p>
-<br/><i>Do monster_puta_1 ao monster_puta_4 - Putas que gemem bastante no gameplay.</i>
+<br/><i>Do monster_puta_1 ao monster_puta_4, putas.</i>
+
+Modificações:
+- São clones do cientista porém modificados para carregar o modelos de putas e gemerem bastante.
 
 Arquivos:
-- game/server/entities/NPCs/CBitch1.cpp;
-- game/server/entities/NPCs/CBitch1.h;
-- game/server/entities/NPCs/CBitch2.cpp;
-- game/server/entities/NPCs/CBitch2.h;
-- game/server/entities/NPCs/CBitch3.cpp;
-- game/server/entities/NPCs/CBitch3.h;
-- game/server/entities/NPCs/CBitch4.cpp;
-- game/server/entities/NPCs/CBitch4.h;
-
-Commits:
-- [Limpezas e consertos devido merges](https://github.com/xalalau/H3LEnhanced/commit/ae5c9a2a0949ad6621155c4f6ebe37ff976af27f#diff-0e3949ab507bd9b8b0f67fe5df0e2c10) [[+](https://github.com/xalalau/H3LEnhanced/commit/225737aa656462ef4f6e54d934e4879b21574a41)];
-- [Conserto: Função StartTask não estava dando override](https://github.com/xalalau/H3LEnhanced/commit/cf079b5127297e5ee53c4c71ddc2b9f7457aaabb);
-- [Conserto: flag gag não estava cortando respostas](https://github.com/xalalau/H3LEnhanced/commit/bc7dbfba70b10a2385c31073639b82e2ac338d65);
-- [Conserto nas variáveis](https://github.com/xalalau/H3LEnhanced/commit/c0470d3d4dda45f25e95309a47752e20fc2fdfd9);
-- [Adicionados monster_puta_2 até 4](https://github.com/xalalau/H3LEnhanced/commit/7e277bb9ea5be39e8b6c6923477c962d2f34ff69);
-- [Adicionado monster_puta_1](https://github.com/xalalau/H3LEnhanced/commit/f703837fa1cf2719514a75dff2babd0535239ee4).
-</p></details>
-
-<!-- ################# -->
-<details>
-<summary>monster_scientist</summary><p>
-<br/><i>Cientistas Corinthianos - Porque futebol é ciência.</i>
-
-Arquivos:
-- game/server/entities/NPCs/CScientist.cpp.
-
-Commits:
-- [Conserto: flag gag não estava cortando respostas](https://github.com/xalalau/H3LEnhanced/commit/bc7dbfba70b10a2385c31073639b82e2ac338d65);
-- [Conserto nas variáveis](https://github.com/xalalau/H3LEnhanced/commit/c0470d3d4dda45f25e95309a47752e20fc2fdfd9);
-- [Flag gag agora corta respostas](https://github.com/xalalau/H3LEnhanced/commit/9c5a34ede52e56bcc0cf301c867764b369998021).
+- [game/server/entities/NPCs/CBitch1.cpp](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/entities/NPCs/CBitch1.cpp);
+- [game/server/entities/NPCs/CBitch1.h](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/entities/NPCs/CBitch1.h);
+- [game/server/entities/NPCs/CBitch2.cpp](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/entities/NPCs/CBitch2.cpp);
+- [game/server/entities/NPCs/CBitch2.h](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/entities/NPCs/CBitch2.h);
+- [game/server/entities/NPCs/CBitch3.cpp](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/entities/NPCs/CBitch3.cpp);
+- [game/server/entities/NPCs/CBitch3.h](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/entities/NPCs/CBitch3.h);
+- [game/server/entities/NPCs/CBitch4.cpp](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/entities/NPCs/CBitch4.cpp);
+- [game/server/entities/NPCs/CBitch4.h](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/entities/NPCs/CBitch4.h).
 </p></details>
 
 <!-- ################# -->
 <details>
 <summary>monster_scientist_falsificado</summary><p>
-<br/><i>Quando por alguma razão o nosso cientista faz o jogo dar pau, usamos essa falsificação no lugar.</i>
+<br/><i>Às vezes o cientista normal crasha o jogo, então "resolvemos" o problema usando essa falsificação no lugar.</i>
+
+Modificações:
+- Carrega um modelo de cientista menos exigente para a engine.
 
 Arquivos:
-- game/server/entities/NPCs/CScientistParaguai.cpp;
-- game/server/entities/NPCs/CScientistParaguai.h;
-
-Commits:
-- [Conserto nas variáveis](https://github.com/xalalau/H3LEnhanced/commit/1520ba3f7585b99b1110ff49db7dd167af369675);
-- [implementação](https://github.com/xalalau/H3LEnhanced/commit/0d7b0ddb4b5991eaafb4099b1733f3e8a41db071).
+- [game/server/entities/NPCs/CScientistParaguai.cpp](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/entities/NPCs/CScientistParaguai.cpp);
+- [game/server/entities/NPCs/CScientistParaguai.h](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/entities/NPCs/CScientistParaguai.h);
 </p></details>
 
 <!-- ################# -->
 <details>
 <summary>monster_scientist_giant</summary><p>
-<br/><i>Versão gigantesca do nosso cientista normal.</i>
+<br/><i>Uma versão gigantesca do nosso cientista normal.</i>
+
+Modificações:
+- Carrega um modelo de cientista aumentado em 10x.
 
 Arquivos:
-- game/server/entities/NPCs/CScientistGiant.cpp;
-- game/server/entities/NPCs/CScientistGiant.h;
-
-Commits:
-- [Conserto nas variáveis](https://github.com/xalalau/H3LEnhanced/commit/1520ba3f7585b99b1110ff49db7dd167af369675);
-- [implementação](https://github.com/xalalau/H3LEnhanced/commit/d073d89f3c6e3e2afaac54278c01ff5d974a6710).
+- [game/server/entities/NPCs/CScientistGiant.cpp](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/entities/NPCs/CScientistGiant.cpp);
+- [game/server/entities/NPCs/CScientistGiant.h](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/entities/NPCs/CScientistGiant.h);
 </p></details>
 
 <!-- ################# -->
@@ -1034,23 +1011,23 @@ Commits:
 <summary>monster_snark</summary><p>
 <br/><i>Barriguinha Mole - O melhor leite para o consumo é o pasteurizado.</i>
 
-Arquivos:
-- game/server/entities/weapons/CSqueakGrenade.cpp.
+Modificações:
+- Não morre mais por tempo.
 
-Commits:
-- [Não morre mais por tempo](https://github.com/xalalau/H3LEnhanced/commit/61c74c321fcf844d8454f32db79d24e0d55f4510).
+Arquivos:
+- [game/server/entities/weapons/CSqueakGrenade.cpp](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/entities/weapons/CSqueakGrenade.cpp).
 </p></details>
 
 <!-- ################# -->
 <details>
 <summary>monster_tripmine</summary><p>
-<br/><i>Mina Pênis de Parede.</i>
+<br/><i>É um modelo world que criamos para a arma Mina Pênis de Parede.</i>
+
+Modificações:
+- A descrição diz tudo.
 
 Arquivos:
-- game/server/entities/weapons/CTripmineGrenade.cpp.
-
-Commits:
-- [Modificações](https://github.com/xalalau/H3LEnhanced/commit/7f4d8f89d7a3e12da554a9abd5e9aa9220e26d10).
+- [game/server/entities/weapons/CTripmineGrenade.cpp](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/entities/weapons/CTripmineGrenade.cpp).
 </p></details>
 
 <br/>
