@@ -47,14 +47,14 @@ E para ver o máximo de outputs possível, inicie o jogo pelo modo de depuraçã
 
 RASCUNHO
 
-Lembrete: adicionar a imagem final na seção CMake do Windows
+Até agora, na nossa experiência, esse erro só ocorre quando uma das bibliotecas não consegue encontrar alguma de suas dependências.
 
-Até agora, na nossa experiência, esse ocorre quando uma dessas bibliotecas não consegue encontrar alguma de suas dependências.
-
+No Linux dá para ver a linkagem com esse comando:
 
 LD_LIBRARY_PATH=".steam/bin32/steam-runtime/i386/usr/lib/i386-linux-gnu" ldd '.steam/steam/steamapps/common/Half-Life/Hu3-Life/cl_dlls/client.so' | grep "not found"
 
 LD_LIBRARY_PATH=".steam/bin32/steam-runtime/i386/usr/lib/i386-linux-gnu" ldd '.steam/steam/steamapps/common/Half-Life/Hu3-Life/dlls/hl.so' | grep "not found"
 
-Conserto rápido:
-Criar pasta [...]/common/lib/public, onde public é um symlink para []/common/Half-Life
+Na atual situação do mod, os nossos arquivos .so fazem umas conexões absolutas incorretas. Uma solução rápida pode ser criar pasta [...]/common/lib/public, onde public é um symlink para []/common/Half-Life, mas nem sempre esse é o caso. Tem que ver o ldd.
+
+Esse problema vai persistir até o repositório upstream decidir investigá-lo, não vamos nos ocupar com isso.
