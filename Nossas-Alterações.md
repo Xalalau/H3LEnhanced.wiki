@@ -24,6 +24,8 @@ Aqui nós estamos agrupando nossas alterações sob títulos como "NPCs", "Coman
 Fique à vontade para ler e explorar essa hu3ragem!
 </div>
 
+---
+
 <!-- ############################################################ -->
 <!-- ############################################################ -->
 <!-- ############################################################ -->
@@ -161,6 +163,8 @@ Arquivos:
 - [game/client/ui/hud/CHudTextMessage.cpp](https://github.com/Xalalau/H3LEnhanced/tree/master/game/client/ui/hud/CHudTextMessage.cpp);
 - [game/client/ui/hud/CHudTextMessage.h](https://github.com/Xalalau/H3LEnhanced/tree/master/game/client/ui/hud/CHudTextMessage.h).
 </p></details>
+
+---
 
 <!-- ############################################################ -->
 <!-- ############################################################ -->
