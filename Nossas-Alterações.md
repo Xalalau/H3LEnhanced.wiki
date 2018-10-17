@@ -334,7 +334,8 @@ Arquivos (explicados, devido a complexidade desse sistema):
    - Quantidade de tripas largadas reduzidas nos NPCs para aliviar possíveis lags.
 - [game/server/entities/triggers/CFrictionModifier.cpp](https://github.com/xalalau/H3LEnhanced/blob/master/game/server/entities/triggers/CFrictionModifier.cpp):
    - Entidade desativada no modo cooperativo devido a bugs. Não nos interessa consertar isso.
-
+- [game/shared/entities/weapons/CKnife.cpp](https://github.com/xalalau/H3LEnhanced/blob/master/game/shared/entities/weapons/CKnife.cpp)
+   - No cooperativo a latinha não salva o sprite selecionado após um changelevel.
 </p></details>
 
 <!-- ############################################################ -->
@@ -659,6 +660,7 @@ Modificações:
 - Suporte a mira de terceira pessoa do Hu3-Life;
 - Tempos de ações ajustados para as novas animações;
 - Ataque primário posiciona decalques no mapa. São bolinhas que em sequência formam linhas, aproximadamente;
+- Ataque primário também causa dano nos inimigos;
 - Ataque secundário alterna entre vários decalques para variar as cores e fazer fundos;
 - Adicionados novos sons;
 - 3% de chance de executar o som "Eu pichava sim e curtia muito..." durante ataque primário ou secundário.
