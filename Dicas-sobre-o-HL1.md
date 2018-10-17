@@ -49,12 +49,12 @@ RASCUNHO
 
 Até agora, na nossa experiência, esse erro só ocorre quando uma das bibliotecas não consegue encontrar alguma de suas dependências.
 
-No Linux dá para ver a linkagem com esse comando:
+No Linux dá para ver os erros de linkagem com esses comandos:
 
 LD_LIBRARY_PATH=".steam/bin32/steam-runtime/i386/usr/lib/i386-linux-gnu" ldd '.steam/steam/steamapps/common/Half-Life/Hu3-Life/cl_dlls/client.so' | grep "not found"
 
 LD_LIBRARY_PATH=".steam/bin32/steam-runtime/i386/usr/lib/i386-linux-gnu" ldd '.steam/steam/steamapps/common/Half-Life/Hu3-Life/dlls/hl.so' | grep "not found"
 
-Na atual situação do mod, os nossos arquivos .so fazem umas conexões absolutas incorretas. Uma solução rápida pode ser criar pasta [...]/common/lib/public, onde public é um symlink para []/common/Half-Life, mas nem sempre esse é o caso. Tem que ver o ldd.
+Na atual situação do mod, os nossos arquivos .so fazem umas conexões absolutas incorretas. Uma solução rápida pode ser criar essas pastas problemáticas como symlinks para os locais corretos ou posicionar os arquivos onde eles estão sendo buscados.
 
-Esse problema vai persistir até o repositório upstream decidir investigá-lo, não vamos nos ocupar com isso.
+Esse problema vai persistir até os desenvolvedores no repositório upstream decidirem investigá-lo, não vamos nos ocupar com isso.
