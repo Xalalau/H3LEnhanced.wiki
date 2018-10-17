@@ -297,9 +297,35 @@ Comandos (usamos nos arquivos .xml dos mapas):
 - ```disable_physics "entidadeA;EntidadeB;Assimpordiante"``` = Deixa as entidades com transparência e sem efeitos físicos (não modifica o funcionamento dela);
 - ```mp_hu3_trainspawnpoint "nome_de_um_trem"``` = Faz o modo cooperativo procurar pelo dito func_tracktrain e spawnar os jogadores dentro dele.
 
-Arquivos:
+Arquivos (explicados, devido a complexidade desse sistema):
+- [game/server/gamerules/CHalfLifeCoop.cpp](https://github.com/xalalau/H3LEnhanced/blob/master/game/server/gamerules/CHalfLifeCoop.cpp):
+   - Aqui fica o modo cooperativo em si.
+- [game/server/entities/triggers/CChangeLevel.cpp](https://github.com/xalalau/H3LEnhanced/blob/master/game/server/entities/triggers/CChangeLevel.cpp):
+   - É conectada com a função ChangeLevelCoop().
+- [game/server/gamerules/CGameRules.h](https://github.com/xalalau/H3LEnhanced/blob/master/game/server/gamerules/CGameRules.h); e
+- [game/server/gamerules/CGameRules.cpp](https://github.com/xalalau/H3LEnhanced/blob/master/game/server/gamerules/CGameRules.cpp):
+   - Uso vazio e generalizado do changelevel do modo coop.
+- [game/server/gamerules/CHu3LifeCoop.h](https://github.com/xalalau/H3LEnhanced/blob/master/game/server/gamerules/CHu3LifeCoop.h); e
+- [game/server/gamerules/CHu3LifeCoop.cpp](https://github.com/xalalau/H3LEnhanced/blob/master/game/server/gamerules/CHu3LifeCoop.cpp):
+   - Guarda as variáveis do modo coop que precisam ser acessadas e modificadas em diversos arquivos.
+- [game/server/gamerules/GameRules.h](https://github.com/xalalau/H3LEnhanced/blob/master/game/server/gamerules/GameRules.h); e
+- [game/server/gamerules/GameRules.cpp](https://github.com/xalalau/H3LEnhanced/blob/master/game/server/gamerules/GameRules.cpp):
+   - A seleção original do modo coop foi modificada para suportar nossos códigos.
+- [game/shared/entities/NPCs/CRoach.cpp](https://github.com/xalalau/H3LEnhanced/blob/master/game/shared/entities/NPCs/CRoach.cpp):
+   - Uma chamada de GetLightLevel() estava crashando o modo coop e por isso foi bloqueada.
+- [game/shared/entities/CWorld.cpp](https://github.com/xalalau/H3LEnhanced/blob/master/game/shared/entities/CWorld.cpp):
+   - Precache do sprite do changelevel.
+- [game/server/CGlobalState.cpp](https://github.com/xalalau/H3LEnhanced/blob/master/game/server/CGlobalState.cpp):
+   - Desativei o keyvalue "globalname".
+- [game/server/gamerules/CHalfLifeRules.cpp](https://github.com/xalalau/H3LEnhanced/blob/master/game/server/gamerules/CHalfLifeRules.cpp):
+   - Adicionado comando remove_in_sp.
+- [game/shared/entities/plats/CFuncTrackTrain.cpp](https://github.com/xalalau/H3LEnhanced/blob/master/game/shared/entities/plats/CFuncTrackTrain.cpp):
+   - Adicionado delay no início dos func_tracktrain ("iguala" o tempo com o singleplayer).
+- [game/server/entities/NPCs/CBaseMonster.combat.cpp](https://github.com/xalalau/H3LEnhanced/blob/master/game/server/entities/NPCs/CBaseMonster.combat.cpp):
+   - Quantidade de tripas largadas reduzidas nos NPCs para aliviar possíveis lags.
+- [game/server/entities/triggers/CFrictionModifier.cpp](https://github.com/xalalau/H3LEnhanced/blob/master/game/server/entities/triggers/CFrictionModifier.cpp):
+   - Entidade desativada no modo cooperativo devido a bugs. Não nos interessa consertar isso.
 
-- Graças a complexidade desse sistema, listamos mais detalhadamente seus arquivos no topo de [CHalfLifeCoop.cpp](https://github.com/xalalau/H3LEnhanced/blob/master/game/server/gamerules/CHalfLifeCoop.cpp).
 </p></details>
 
 <!-- ############################################################ -->
@@ -629,18 +655,6 @@ Modificações:
 Arquivos:
 - [game/server/entities/effects/CFoodShooter.cpp](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/entities/effects/CFoodShooter.cpp);
 - [game/server/entities/effects/CFoodShooter.h](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/entities/effects/CFoodShooter.h).
-</p></details>
-
-<!-- ################# -->
-<details>
-<summary>func_friction</summary><p>
-<br/><i>Altera o atrito do jogador.</i>
-
-Modificações:
-- Desativada no modo cooperativo devido a bugs. Não nos interessa consertar isso.
-
-Arquivos:
-- [game/server/entities/triggers/CFrictionModifier.cpp](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/entities/triggers/CFrictionModifier.cpp).
 </p></details>
 
 <!-- ################# -->
