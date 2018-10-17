@@ -174,6 +174,9 @@ Arquivos:
 ## Gerais
 
 <!-- ################# -->
+
+- [Jogo alterado de Half-Life para Hu3-Life no server browser](https://github.com/Xalalau/H3LEnhanced/commit/98ca0c80e2e912c366db219078ae01295fcb310c#diff-9209805afb8af3b71a2ec899a792584a)
+
 <details>
 <summary>Aliens espirram sangue amarelo</summary><p>
 <br/><i>"Defeitos especiais".</i>
@@ -451,6 +454,18 @@ Arquivos:
 
 <!-- ################# -->
 <details>
+<summary>weapon_357</summary><p>
+<br/><i>Arma ainda indefinida.</i>
+
+modificações:
+- Suporte a mira em terceira pessoa.
+
+Arquivos:
+- [game/shared/entities/weapons/CPython.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/shared/entities/weapons/CPython.cpp).
+</p></details>
+
+<!-- ################# -->
+<details>
 <summary>weapon_crossbow</summary><p>
 <br/><i>Arma Relógio 4:20 - Nossos atiradores de elite utilizam esse equipamento.</i>
 
@@ -475,6 +490,18 @@ Arquivos:
 - [game/shared/entities/weapons/CCrowbar.h](https://github.com/Xalalau/H3LEnhanced/tree/master/game/shared/entities/weapons/CCrowbar.h)
 - [game/server/entities/weapons/CFlyingCrowbar.cpp](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/entities/weapons/CFlyingCrowbar.cpp);
 - [game/server/entities/weapons/CFlyingCrowbar.h](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/entities/weapons/CFlyingCrowbar.h).
+</p></details>
+
+<!-- ################# -->
+<details>
+<summary>weapon_displacer</summary><p>
+<br/><i>Arma ainda indefinida.</i>
+
+modificações:
+- Suporte a mira em terceira pessoa.
+
+Arquivos:
+- [game/shared/entities/weapons/CDisplacer.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/shared/entities/weapons/CDisplacer.cpp).
 </p></details>
 
 <!-- ################# -->
@@ -543,6 +570,18 @@ Arquivos:
 
 <!-- ################# -->
 <details>
+<summary>weapon_egon</summary><p>
+<br/><i>Arma ainda indefinida.</i>
+
+modificações:
+- Suporte a mira em terceira pessoa.
+
+Arquivos:
+- [game/shared/entities/weapons/CEgon.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/shared/entities/weapons/CEgon.cpp).
+</p></details>
+
+<!-- ################# -->
+<details>
 <summary>weapon_glock</summary><p>
 <br/><i>Arma Pistola Gangster - Objeto digno de um gangster e manipulado por um deus (Gordon). Obviamente ela é sacada e usada na altura da cabeça, pois isso dá estilo às mortes dos inimigos.</i>
 
@@ -556,6 +595,18 @@ Arquivos:
 
 <!-- ################# -->
 <details>
+<summary>weapon_grapple</summary><p>
+<br/><i>Arma ainda indefinida.</i>
+
+modificações:
+- Suporte a mira em terceira pessoa.
+
+Arquivos:
+- [game/shared/entities/weapons/CBarnacleGrapple.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/shared/entities/weapons/CBarnacleGrapple.cpp).
+</p></details>
+
+<!-- ################# -->
+<details>
 <summary>weapon_handgrenade</summary><p>
 <br/><i>Feijoada - Um produto brasileiro.</i>
 
@@ -565,6 +616,18 @@ Modificações:
 
 Arquivos:
 - [game/shared/entities/weapons/CHandGrenade.cpp](https://github.com/Xalalau/H3LEnhanced/tree/master/game/shared/entities/weapons/CHandGrenade.cpp).
+</p></details>
+
+<!-- ################# -->
+<details>
+<summary>weapon_hornetgun</summary><p>
+<br/><i>Arma ainda indefinida.</i>
+
+modificações:
+- Suporte a mira em terceira pessoa.
+
+Arquivos:
+- [game/shared/entities/weapons/CHornetGun.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/shared/entities/weapons/CHornetGun.cpp).
 </p></details>
 
 <!-- ################# -->
@@ -586,6 +649,30 @@ Arquivos:
 - [game/server/Decals.cpp](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/Decals.cpp);
 - [game/shared/entities/weapons/CKnife.cpp](https://github.com/Xalalau/H3LEnhanced/tree/master/game/shared/entities/weapons/CKnife.cpp);
 - [game/shared/entities/weapons/CKnife.h](https://github.com/Xalalau/H3LEnhanced/tree/master/game/shared/entities/weapons/CKnife.h).
+</p></details>
+
+<!-- ################# -->
+<details>
+<summary>weapon_m249</summary><p>
+<br/><i>Arma ainda indefinida.</i>
+
+modificações:
+- Suporte a mira em terceira pessoa.
+
+Arquivos:
+- [game/shared/entities/weapons/CM249.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/shared/entities/weapons/CM249.cpp).
+</p></details>
+
+<!-- ################# -->
+<details>
+<summary>weapon_mp5</summary><p>
+<br/><i>Arma ainda indefinida.</i>
+
+modificações:
+- Suporte a mira em terceira pessoa.
+
+Arquivos:
+- [game/shared/entities/weapons/CMP5.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/shared/entities/weapons/CMP5.cpp).
 </p></details>
 
 <!-- ################# -->
@@ -613,6 +700,54 @@ Modificações:
 
 Arquivos:
 - [game/shared/entities/weapons/CSatchel.cpp](https://github.com/Xalalau/H3LEnhanced/tree/master/game/shared/entities/weapons/CSatchel.cpp).
+</p></details>
+
+<!-- ################# -->
+<details>
+<summary>weapon_shockrifle</summary><p>
+<br/><i>Arma ainda indefinida.</i>
+
+modificações:
+- Suporte a mira em terceira pessoa.
+
+Arquivos:
+- [game/shared/entities/weapons/CShockRifle.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/shared/entities/weapons/CShockRifle.cpp).
+</p></details>
+
+<!-- ################# -->
+<details>
+<summary>weapon_shotgun</summary><p>
+<br/><i>Arma ainda indefinida.</i>
+
+modificações:
+- Suporte a mira em terceira pessoa.
+
+Arquivos:
+- [game/shared/entities/weapons/CShotgun.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/shared/entities/weapons/CShotgun.cpp).
+</p></details>
+
+<!-- ################# -->
+<details>
+<summary>weapon_sniperrifle</summary><p>
+<br/><i>Arma ainda indefinida.</i>
+
+modificações:
+- Suporte a mira em terceira pessoa.
+
+Arquivos:
+- [game/shared/entities/weapons/CSniperRifle.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/shared/entities/weapons/CSniperRifle.cpp).
+</p></details>
+
+<!-- ################# -->
+<details>
+<summary>weapon_sporelauncher</summary><p>
+<br/><i>Arma ainda indefinida.</i>
+
+modificações:
+- Suporte a mira em terceira pessoa.
+
+Arquivos:
+- [game/shared/entities/weapons/CSporeLauncher.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/shared/entities/weapons/CSporeLauncher.cpp).
 </p></details>
 
 <!-- ################# -->
