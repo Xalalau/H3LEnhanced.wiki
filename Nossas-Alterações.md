@@ -100,7 +100,7 @@ Arquivos:
 - [Arquivo renomeado para poder compilar no Linux](https://github.com/xalalau/H3LEnhanced/commit/bfeaf15f645a291d2bfa6e43ec42cd965423eae3)
 - [Conserto na movimentação do jogador](https://github.com/xalalau/H3LEnhanced/commit/6216c84d4603a03bfb4ad02114a701414fa8710f)
 - [DelayedUse não estava passando uma variável corretamente](https://github.com/xalalau/H3LEnhanced/commit/9547db612622b058698ab39cac628ab4c5ed65fd) [[+]](https://github.com/xalalau/H3LEnhanced/commit/9c90fd4b6fe474d292ec21a1c73c5756a4ababec)
-[Flag gag não funcionava nos cientistas](https://github.com/xalalau/H3LEnhanced/commit/9c5a34ede52e56bcc0cf301c867764b369998021) [[+]](https://github.com/xalalau/H3LEnhanced/commit/bc7dbfba70b10a2385c31073639b82e2ac338d65)
+- [Flag gag não funcionava nos cientistas](https://github.com/xalalau/H3LEnhanced/commit/9c5a34ede52e56bcc0cf301c867764b369998021) [[+]](https://github.com/xalalau/H3LEnhanced/commit/bc7dbfba70b10a2385c31073639b82e2ac338d65)
 - [O monstermaker não contava corretamente os NPCs mortos](https://github.com/xalalau/H3LEnhanced/commit/acd8c7be04461afe7510d564f4273393912c1460)
 - [Problema na impressão dos créditos iniciais](https://github.com/xalalau/H3LEnhanced/commit/4c0e5a737ee6594e8d82a73a71f048268740eb13)
 
@@ -193,13 +193,13 @@ Arquivos:
 Modificações:
 - Remove todas as armas e itens do todos os jogadores.
 
+Como usar:
+- ```mp_hu3_strip 1``` = remove todas as armas e itens de todos os jogadores e automaticamente volta a valer 0.
+
 Arquivos:
 - [game/server/Server.cpp](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/Server.cpp);
 - [game/server/Server.h](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/Server.h);
 - [game/server/entities/player/CBasePlayer.server.game.cpp](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/entities/player/CBasePlayer.server.game.cpp).
-
-Como usar:
-- ```mp_hu3_strip 1``` = remove todas as armas e itens de todos os jogadores e automaticamente volta a valer 0.
 </p></details>
 
 <!-- ################# -->
@@ -213,6 +213,14 @@ Modificações:
    - (1) **Terceira pessoa normal**: consta da câmera atrás do jogador o seguindo com suavidade;
    - (2) **Terceira pessoa com câmera solta**: o jogador pode movimentar a câmera ao redor de seu corpo enquanto está parado;
    - (3) **Terceira pessoa com jogador solto**: a câmera permanece presa na posição e o jogador pode mover seu corpo, mas ela torna a segui-lo assim que ele sai do lugar.
+
+Pré-configurações necessárias:
+- ```cam_idealyaw 0```
+- ```cam_idealpitch 13```
+
+Como usar:
+- ```cam_hu3 VALOR``` = alterne a câmera substituindo VALOR por 0, 1, 2 ou 3. Esses modos já foram explicados acima;
+- ```cam_hu3_alternar``` = incrementa o valor do comando cam_hu3 em 1. Este volta para 0 ao passar de 3.
 
 Arquivos:
 - [game/client/ui/hud/CHudAmmo.cpp](https://github.com/Xalalau/H3LEnhanced/tree/master/game/client/ui/hud/CHudAmmo.cpp);
@@ -253,14 +261,6 @@ Arquivos:
 - [game/shared/entities/weapons/CSniperRifle.h](https://github.com/Xalalau/H3LEnhanced/tree/master/game/shared/entities/weapons/CSniperRifle.h);
 - [game/shared/entities/weapons/CSporeLauncher.cpp](https://github.com/Xalalau/H3LEnhanced/tree/master/game/shared/entities/weapons/CSporeLauncher.cpp);
 - [game/shared/entities/weapons/CSporeLauncher.h](https://github.com/Xalalau/H3LEnhanced/tree/master/game/shared/entities/weapons/CSporeLauncher.h).
-
-Pré-configurações necessárias:
-- ```cam_idealyaw 0```
-- ```cam_idealpitch 13```
-
-Como usar:
-- ```cam_hu3 VALOR``` = alterne a câmera substituindo VALOR por 0, 1, 2 ou 3. Esses modos já foram explicados acima;
-- ```cam_hu3_alternar``` = incrementa o valor do comando cam_hu3 em 1. Este volta para 0 ao passar de 3.
 </p></details>
 
 <!-- ################# -->
@@ -357,8 +357,11 @@ Arquivos:
 <summary>Chat dos jogadores</summary><p>
 <br/><i>O local certo para praticar spam!</i>
 
-Alterações:
-- A ideia aqui é diversificar os tipos de mensagens de chat e suas cores.
+Modificações:
+- A ideia aqui é diversificar os tipos de mensagens de chat e suas cores, que são explicadas mais abaixo;
+- O limite de mensagens na tela subiu de 5 para 8;
+- O chat foi movido para esquerda embaixo, que é um lugar familiar para ele;
+- Removida a proteção contra spam. Isso aqui é Hu3-Life!
 
 Suporte para impressão com mais cores - modos disponíveis:
 - Mensagens de função:
@@ -381,17 +384,9 @@ Controle da cor:
 - Não é possível usar a cor amarela nas mensagens de função.
 
 Arquivos:
-- game/server/client.cpp;
-- game/client/ui/hud/CHudSayText.h;
-- game/client/ui/hud/CHudSayText.cpp.
-
-Commits:
-- [Conserto](https://github.com/xalalau/H3LEnhanced/commit/890b1b241c3c18586813eee10de863e165a52d22);
-- [Parte de digitação movida para local mais adequado](https://github.com/xalalau/H3LEnhanced/commit/3e36e5ed6e0edd34a643518e09851de6976a8d1e);
-- [Suporte para impressões coloridas](https://github.com/xalalau/H3LEnhanced/commit/ff77ff3262b151f2d0fbc602b7ff9f653636b050);
-- [Limite de mensagens aumentado de 5 para 8](https://github.com/xalalau/H3LEnhanced/commit/47b00cad43fb36747461e06f7697ae64b7961d73);
-- [Reposicionado na tela](https://github.com/xalalau/H3LEnhanced/commit/eff978f86738c6acbb9dd865d70d418311034e98);
-- [Removido limite de tempo contra spam](https://github.com/xalalau/H3LEnhanced/commit/eee94f3c3d8b790c40b75e62a339d0bf14f868e4).
+- [game/server/client.cpp](https://github.com/xalalau/H3LEnhanced/blob/master/game/server/client.cpp);
+- [game/client/ui/hud/CHudSayText.h](https://github.com/xalalau/H3LEnhanced/blob/master/game/client/ui/hud/CHudSayText.h);
+- [game/client/ui/hud/CHudSayText.cpp](https://github.com/xalalau/H3LEnhanced/blob/master/game/client/ui/hud/CHudSayText.cpp).
 </p></details>
 
 <!-- ################# -->
@@ -490,6 +485,11 @@ Modificações:
    - entre 75% e 100%, inclusive: de 2 a 7 balas.
 - Qualidades baixas desviam mais o ângulo de tiro do que as altas, portanto erram mais os alvos. É difícil dizer exatamente o quanto a arma é ruim nessa parte porque existem bugs no HL nela, mas tudo funciona bem o suficiente para o Hu3-Life.
 
+Comandos (auxiliares, sem efeitos se usados manualmente):
+- ```hu3_touros_qualidade_inicial``` =  Sincronida da qualidade inicial;
+- ```hu3_touros_municao_inicial``` = Sincronida da municao primaria inicial;
+- ```hu3_touros_municao_sync``` = Sincronida da municao primaria continuamente.
+
 Arquivos:
 - [game/server/entities/weapons/CFlyingTourosSecondary.cpp](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/entities/weapons/CFlyingTourosSecondary.cpp);
 - [game/server/entities/weapons/CFlyingTourosSecondary.h](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/entities/weapons/CFlyingTourosSecondary.h);
@@ -498,11 +498,6 @@ Arquivos:
 - [game/server/entities/weapons/CFlyingTouros.h](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/entities/weapons/CFlyingTouros.h);
 - [game/shared/entities/weapons/CDesertEagle.cpp](https://github.com/Xalalau/H3LEnhanced/tree/master/game/shared/entities/weapons/CDesertEagle.cpp);
 - [game/shared/entities/weapons/CDesertEagle.h](https://github.com/Xalalau/H3LEnhanced/tree/master/game/shared/entities/weapons/CDesertEagle.h).
-
-Comandos (auxiliares, sem efeitos se usados manualmente):
-- ```hu3_touros_qualidade_inicial``` =  Sincronida da qualidade inicial;
-- ```hu3_touros_municao_inicial``` = Sincronida da municao primaria inicial;
-- ```hu3_touros_municao_sync``` = Sincronida da municao primaria continuamente.
 </p></details>
 
 <!-- ################# -->
@@ -579,7 +574,7 @@ Modificações:
 - Ataque secundário joga o oponente bem longe. Caso o jogador segure o botão do mouse, o ataque se mantém preparado.
 
 Arquivos:
-- [game/shared/entities/weapons/CPipewrench.cpp](https://github.com/Xalalau/H3LEnhanced/tree/master/game/shared/entities/weapons/CPipewrench.cpp);
+- [game/shared/entities/weapons/CPipewrench.cpp](https://github.com/Xalalau/H3LEnhanced/tree/master/game/shared/entities/weapons/CPipewrench.cpp).
 </p></details>
 
 <!-- ################# -->
@@ -616,7 +611,7 @@ Arquivos:
 <summary>beam</summary><p>
 <br/><i>Os lasers do HL no geral.</i>
 
-Mudanças:
+Modificações:
 - Foram engrossados em 50 unidades. Não tem miserinha com laser nesse mod não!
 
 Arquivos:
@@ -633,7 +628,7 @@ Modificações:
 
 Arquivos:
 - [game/server/entities/effects/CFoodShooter.cpp](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/entities/effects/CFoodShooter.cpp);
-- [game/server/entities/effects/CFoodShooter.h](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/entities/effects/CFoodShooter.h);
+- [game/server/entities/effects/CFoodShooter.h](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/entities/effects/CFoodShooter.h).
 </p></details>
 
 <!-- ################# -->
@@ -645,7 +640,7 @@ Modificações:
 - Desativada no modo cooperativo devido a bugs. Não nos interessa consertar isso.
 
 Arquivos:
-- [game/server/entities/triggers/CFrictionModifier.cpp](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/entities/triggers/CFrictionModifier.cpp);
+- [game/server/entities/triggers/CFrictionModifier.cpp](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/entities/triggers/CFrictionModifier.cpp).
 </p></details>
 
 <!-- ################# -->
@@ -683,7 +678,7 @@ Modificações:
 
 Arquivos:
 - [game/server/entities/spawnpoints/CInfoPlayerCoop.cpp](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/entities/spawnpoints/CInfoPlayerCoop.cpp);
-- [game/server/entities/spawnpoints/CInfoPlayerCoop.h](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/entities/spawnpoints/CInfoPlayerCoop.h);
+- [game/server/entities/spawnpoints/CInfoPlayerCoop.h](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/entities/spawnpoints/CInfoPlayerCoop.h).
 </p></details>
 
 <!-- ################# -->
@@ -811,7 +806,7 @@ Modificações:
 
 Arquivos:
 - [game/server/entities/NPCs/CAirBope.cpp](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/entities/NPCs/CAirBope.cpp);
-- [game/server/entities/NPCs/CAirBope.h](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/entities/NPCs/CAirBope.h);
+- [game/server/entities/NPCs/CAirBope.h](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/entities/NPCs/CAirBope.h).
 </p></details>
 
 <!-- ################# -->
@@ -875,7 +870,7 @@ Modificações:
 Arquivos:
 - [game/server/entities/NPCs/CMonsterMaker.cpp](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/entities/NPCs/CMonsterMaker.cpp);
 - [game/server/entities/NPCs/CButano.cpp](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/entities/NPCs/CButano.cpp);
-- [game/server/entities/NPCs/CButano.h](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/entities/NPCs/CButano.h);
+- [game/server/entities/NPCs/CButano.h](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/entities/NPCs/CButano.h).
 </p></details>
 
 <!-- ################# -->
@@ -928,7 +923,7 @@ Modificações:
 
 Arquivos:
 - [game/server/entities/NPCs/CGloriousBreasts.cpp](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/entities/NPCs/CGloriousBreasts.cpp);
-- [game/server/entities/NPCs/CGloriousBreasts.h](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/entities/NPCs/CGloriousBreasts.h);
+- [game/server/entities/NPCs/CGloriousBreasts.h](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/entities/NPCs/CGloriousBreasts.h).
 </p></details>
 
 <!-- ################# -->
@@ -990,7 +985,7 @@ Modificações:
 
 Arquivos:
 - [game/server/entities/NPCs/CScientistParaguai.cpp](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/entities/NPCs/CScientistParaguai.cpp);
-- [game/server/entities/NPCs/CScientistParaguai.h](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/entities/NPCs/CScientistParaguai.h);
+- [game/server/entities/NPCs/CScientistParaguai.h](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/entities/NPCs/CScientistParaguai.h).
 </p></details>
 
 <!-- ################# -->
@@ -1003,7 +998,7 @@ Modificações:
 
 Arquivos:
 - [game/server/entities/NPCs/CScientistGiant.cpp](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/entities/NPCs/CScientistGiant.cpp);
-- [game/server/entities/NPCs/CScientistGiant.h](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/entities/NPCs/CScientistGiant.h);
+- [game/server/entities/NPCs/CScientistGiant.h](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/entities/NPCs/CScientistGiant.h).
 </p></details>
 
 <!-- ################# -->
