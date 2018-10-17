@@ -216,7 +216,8 @@ Modificações:
    - (1) **Terceira pessoa normal**: consta da câmera atrás do jogador o seguindo com suavidade;
    - (2) **Terceira pessoa com câmera solta**: o jogador pode movimentar a câmera ao redor de seu corpo enquanto está parado;
    - (3) **Terceira pessoa com jogador solto**: a câmera permanece presa na posição e o jogador pode mover seu corpo, mas ela torna a segui-lo assim que ele sai do lugar.
-- Quando o jogador recarrega, a mira some e aparecem 3 pontinhos em cima de sua cabeça até acabar a ação.
+- Quando o jogador recarrega, a mira some e aparecem 3 pontinhos em cima de sua cabeça até acabar a ação;
+- Toda alternância de modos de câmera imprime uma mensagem no HUD informando qual deles foi selecionado.
 
 Pré-configurações necessárias:
 - ```cam_idealyaw 0```
