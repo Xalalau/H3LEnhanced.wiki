@@ -1043,7 +1043,7 @@ Arquivos:
 <br/><i>Essa função é um atalho nosso antigo e fácil para criarmos seres imorríveis, imatáveis, indestruíveis.</i>
 
 Modificações:
-- Criar um monstro com sangue tão estupidamente alto que ele poder considerado imortal.
+- Cria um monstro com sangue tão estupidamente alto que ele pode ser considerado imortal.
 
 Arquivos:
 - [game/server/entities/NPCs/CGenericMonsterGod.cpp](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/entities/NPCs/CGenericMonsterGod.cpp).
