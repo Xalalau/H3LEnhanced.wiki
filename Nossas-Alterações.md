@@ -216,6 +216,7 @@ Modificações:
    - (1) **Terceira pessoa normal**: consta da câmera atrás do jogador o seguindo com suavidade;
    - (2) **Terceira pessoa com câmera solta**: o jogador pode movimentar a câmera ao redor de seu corpo enquanto está parado;
    - (3) **Terceira pessoa com jogador solto**: a câmera permanece presa na posição e o jogador pode mover seu corpo, mas ela torna a segui-lo assim que ele sai do lugar.
+- Quando o jogador recarrega, a mira some e aparecem 3 pontinhos em cima de sua cabeça até acabar a ação.
 
 Pré-configurações necessárias:
 - ```cam_idealyaw 0```
@@ -422,6 +423,20 @@ Arquivos:
 <details>
 <summary>HUD do hu3-suit</summary><p>
 <br/><i>O visor do hu3-suit jamais poderia ser igual ao do hev-suit!</i>
+
+Modificações:
+- Adicionado cores branca, um tico cinza e cinza;
+- Diversas partes do HUD foram recoloridas;
+- Adicionadas configurações para colocar o menu de armas na esquerda, centro ou esquerda;
+- Menu de armas movido para a esquerda;
+- Espaços dos números redimensionados para melhor exibição;
+- Movi o ícone e o número de sangue para cima;
+- Movi o ícone e o número armadura para o antigo local do sangue;
+- O ícone da lanterna foi movido para a antiga região do ícone da armadura;
+- O sprite da lanterna desligada foi escondido;
+- O traço que separa o sangue da armadura foi deletado;
+- Os ícones de dano foram reposicionados acima da nova região do sangue;
+- Inverti a ordem de exibição dos ícones de itens e armas coletados (começa por cima agora).
 
 Arquivos:
 - [common/Color.h](https://github.com/xalalau/H3LEnhanced/blob/master/common/Color.h);
