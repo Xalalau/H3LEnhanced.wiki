@@ -37,9 +37,9 @@ Fique à vontade para ler e explorar essa hu3ragem!
 <!-- ############################################################ -->
 ## Gerais
 
-- [Estrutura do cvar_t alterada](https://github.com/xalalau/H3LEnhanced/commit/783a2e03c08bfd0c9b951010eef32559d676f0f1)
-- [Jogo preparado para processar sangue negativo](https://github.com/xalalau/H3LEnhanced/commit/4e826eeabea7c3104af6a3a648ebbe5c5a826a63) [[+]](https://github.com/xalalau/H3LEnhanced/commit/ae5c9a2a0949ad6621155c4f6ebe37ff976af27f)
-- [Pasta base do mod alterada](https://github.com/xalalau/H3LEnhanced/commit/15049376b54b030f70b9c881fa5a95757559e0ac)
+- [Estrutura do cvar_t alterada](https://github.com/Xalalau/H3LEnhanced/commit/783a2e03c08bfd0c9b951010eef32559d676f0f1)
+- [Jogo preparado para processar sangue negativo](https://github.com/Xalalau/H3LEnhanced/commit/4e826eeabea7c3104af6a3a648ebbe5c5a826a63) [[+]](https://github.com/Xalalau/H3LEnhanced/commit/ae5c9a2a0949ad6621155c4f6ebe37ff976af27f)
+- [Pasta base do mod alterada](https://github.com/Xalalau/H3LEnhanced/commit/15049376b54b030f70b9c881fa5a95757559e0ac)
 
 <!-- ################# -->
 <details>
@@ -50,10 +50,10 @@ Modificações:
 - Adaptamos a automação upstream para nós mesmos. O Travis compila para Linus e Mac e o AppVeyor para Windows.
 
 Arquivos:
-- [appveyor.yml](https://github.com/Xalalau/H3LEnhanced/tree/master/appveyor.yml);
-- [appveyor_install_dependencies.ps1](https://github.com/Xalalau/H3LEnhanced/tree/master/appveyor_install_dependencies.ps1);
-- [.travis.yml](https://github.com/Xalalau/H3LEnhanced/tree/master/.travis.yml);
-- [travis_install_dependencies.sh](https://github.com/Xalalau/H3LEnhanced/tree/master/travis_install_dependencies.sh).
+- [appveyor.yml](https://github.com/Xalalau/H3LEnhanced/blob/master/appveyor.yml);
+- [appveyor_install_dependencies.ps1](https://github.com/Xalalau/H3LEnhanced/blob/master/appveyor_install_dependencies.ps1);
+- [.travis.yml](https://github.com/Xalalau/H3LEnhanced/blob/master/.travis.yml);
+- [travis_install_dependencies.sh](https://github.com/Xalalau/H3LEnhanced/blob/master/travis_install_dependencies.sh).
 </p></details>
 
 <!-- ################# -->
@@ -65,7 +65,7 @@ Modificações:
 - Para fazer um monstro imortal nós usávamos nossa entidade monster_generic_god, mas conforme ficamos melhores acabamos criando essa flag para expandir tal funcionalidade.
 
 Arquivos:
-- [game/server/entities/NPCs/CTalkMonster.cpp](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/entities/NPCs/CTalkMonster.cpp).
+- [game/server/entities/NPCs/CTalkMonster.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/entities/NPCs/CTalkMonster.cpp).
 </p></details>
 
 <!-- ################# -->
@@ -91,20 +91,20 @@ Como usar:
 Note que para usar o ```hu3_sync_ply_var``` não basta apenas escrever essa linha de código e achar que os valores serão atualizados, é necessário acessar o arquivo onde ele foi implementado e criar uma nova entrada de modificação de campo de usuário conforme as suas necessidades.
 
 Arquivos:
-- [game/server/CServerGameInterface.cpp](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/CServerGameInterface.cpp).
+- [game/server/CServerGameInterface.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/CServerGameInterface.cpp).
 </p></details>
 
 <!-- ############################################################ -->
 <!-- ############################################################ -->
 ## Consertos no Half-Life 1
 
-- [A recarga de armadura estava hardcoded²](https://github.com/xalalau/H3LEnhanced/commit/119f53f1173a8217b7438e9366edae0068cbba02)
-- [Arquivo renomeado para poder compilar no Linux](https://github.com/xalalau/H3LEnhanced/commit/bfeaf15f645a291d2bfa6e43ec42cd965423eae3)
-- [Conserto na movimentação do jogador](https://github.com/xalalau/H3LEnhanced/commit/6216c84d4603a03bfb4ad02114a701414fa8710f)
-- [DelayedUse não estava passando uma variável corretamente](https://github.com/xalalau/H3LEnhanced/commit/9547db612622b058698ab39cac628ab4c5ed65fd) [[+]](https://github.com/xalalau/H3LEnhanced/commit/9c90fd4b6fe474d292ec21a1c73c5756a4ababec)
-- [Flag gag não funcionava nos cientistas](https://github.com/xalalau/H3LEnhanced/commit/9c5a34ede52e56bcc0cf301c867764b369998021) [[+]](https://github.com/xalalau/H3LEnhanced/commit/bc7dbfba70b10a2385c31073639b82e2ac338d65)
-- [O monstermaker não contava corretamente os NPCs mortos](https://github.com/xalalau/H3LEnhanced/commit/acd8c7be04461afe7510d564f4273393912c1460)
-- [Problema na impressão dos créditos iniciais](https://github.com/xalalau/H3LEnhanced/commit/4c0e5a737ee6594e8d82a73a71f048268740eb13)
+- [A recarga de armadura estava hardcoded²](https://github.com/Xalalau/H3LEnhanced/commit/119f53f1173a8217b7438e9366edae0068cbba02)
+- [Arquivo renomeado para poder compilar no Linux](https://github.com/Xalalau/H3LEnhanced/commit/bfeaf15f645a291d2bfa6e43ec42cd965423eae3)
+- [Conserto na movimentação do jogador](https://github.com/Xalalau/H3LEnhanced/commit/6216c84d4603a03bfb4ad02114a701414fa8710f)
+- [DelayedUse não estava passando uma variável corretamente](https://github.com/Xalalau/H3LEnhanced/commit/9547db612622b058698ab39cac628ab4c5ed65fd) [[+]](https://github.com/Xalalau/H3LEnhanced/commit/9c90fd4b6fe474d292ec21a1c73c5756a4ababec)
+- [Flag gag não funcionava nos cientistas](https://github.com/Xalalau/H3LEnhanced/commit/9c5a34ede52e56bcc0cf301c867764b369998021) [[+]](https://github.com/Xalalau/H3LEnhanced/commit/bc7dbfba70b10a2385c31073639b82e2ac338d65)
+- [O monstermaker não contava corretamente os NPCs mortos](https://github.com/Xalalau/H3LEnhanced/commit/acd8c7be04461afe7510d564f4273393912c1460)
+- [Problema na impressão dos créditos iniciais](https://github.com/Xalalau/H3LEnhanced/commit/4c0e5a737ee6594e8d82a73a71f048268740eb13)
 
 <!-- ############################################################ -->
 <!-- ############################################################ -->
@@ -123,8 +123,8 @@ Retorno:
 - false = não possui munição.
 
 Arquivos:
-- [game/shared/entities/player/CBasePlayer.shared.cpp](https://github.com/Xalalau/H3LEnhanced/tree/master/game/shared/entities/player/CBasePlayer.shared.cpp);
-- [game/shared/entities/player/CBasePlayer.h](https://github.com/Xalalau/H3LEnhanced/tree/master/game/shared/entities/player/CBasePlayer.h).
+- [game/shared/entities/player/CBasePlayer.shared.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/shared/entities/player/CBasePlayer.shared.cpp);
+- [game/shared/entities/player/CBasePlayer.h](https://github.com/Xalalau/H3LEnhanced/blob/master/game/shared/entities/player/CBasePlayer.h).
 </p></details>
 
 <!-- ################# -->
@@ -136,7 +136,7 @@ Modificações:
 - Simplesmente pedaços bugados de escombros são jogados muito toscamente para todos os lados e depois somem.
 
 Arquivos:
-- [game/server/Weapons.cpp](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/Weapons.cpp).
+- [game/server/Weapons.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/Weapons.cpp).
 </p></details>
 
 <!-- ################# -->
@@ -148,7 +148,7 @@ Modificações:
 - A descrição já diz tudo.
 
 Arquivos:
-- [game/server/util.cpp](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/util.cpp).
+- [game/server/util.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/util.cpp).
 </p></details>
 
 <!-- ################# -->
@@ -160,8 +160,8 @@ Modificações:
 - Facilita a impressão de mensagens client-side no console, chat ou meio da tela.
 
 Arquivos:
-- [game/client/ui/hud/CHudTextMessage.cpp](https://github.com/Xalalau/H3LEnhanced/tree/master/game/client/ui/hud/CHudTextMessage.cpp);
-- [game/client/ui/hud/CHudTextMessage.h](https://github.com/Xalalau/H3LEnhanced/tree/master/game/client/ui/hud/CHudTextMessage.h).
+- [game/client/ui/hud/CHudTextMessage.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/client/ui/hud/CHudTextMessage.cpp);
+- [game/client/ui/hud/CHudTextMessage.h](https://github.com/Xalalau/H3LEnhanced/blob/master/game/client/ui/hud/CHudTextMessage.h).
 </p></details>
 
 ---
@@ -189,7 +189,7 @@ Modificações:
 - Nós sempre gostamos dos filetes de sangue que saíam do Nihilanth quando o acertávamos, então estendemos isso para todos os inimigos!
 
 Arquivos:
-- [game/server/Weapons.cpp](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/Weapons.cpp);
+- [game/server/Weapons.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/Weapons.cpp);
 </p></details>
 
 <!-- ################# -->
@@ -204,9 +204,9 @@ Como usar:
 - ```mp_hu3_strip 1``` = remove todas as armas e itens de todos os jogadores e automaticamente volta a valer 0.
 
 Arquivos:
-- [game/server/Server.cpp](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/Server.cpp);
-- [game/server/Server.h](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/Server.h);
-- [game/server/entities/player/CBasePlayer.server.game.cpp](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/entities/player/CBasePlayer.server.game.cpp).
+- [game/server/Server.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/Server.cpp);
+- [game/server/Server.h](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/Server.h);
+- [game/server/entities/player/CBasePlayer.server.game.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/entities/player/CBasePlayer.server.game.cpp).
 </p></details>
 
 <!-- ################# -->
@@ -232,44 +232,44 @@ Como usar:
 - ```cam_hu3_alternar``` = incrementa o valor do comando cam_hu3 em 1. Este volta para 0 ao passar de 3.
 
 Arquivos:
-- [game/client/ui/hud/CHudAmmo.cpp](https://github.com/Xalalau/H3LEnhanced/tree/master/game/client/ui/hud/CHudAmmo.cpp);
-- [game/server/entities/CHu3XSpot.h](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/entities/CHu3XSpot.h);
-- [game/server/entities/CHu3XSpot.cpp](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/entities/CHu3XSpot.cpp);
-- [game/client/input/input.cpp](https://github.com/Xalalau/H3LEnhanced/tree/master/);
-- [game/client/renderer/in_camera.cpp](https://github.com/Xalalau/H3LEnhanced/tree/master/game/client/renderer/in_camera.cpp);
-- [game/client/ui/hud/CHudAmmo.cpp](https://github.com/Xalalau/H3LEnhanced/tree/master/game/client/ui/hud/CHudAmmo.cpp);
-- [game/client/ui/hud/CHudAmmo.h](https://github.com/Xalalau/H3LEnhanced/tree/master/game/client/ui/hud/CHudAmmo.h);
-- [game/server/CServerGameInterface.cpp](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/CServerGameInterface.cpp);
-- [game/shared/entities/player/CBasePlayer.h](https://github.com/Xalalau/H3LEnhanced/tree/master/game/shared/entities/player/CBasePlayer.h);
-- [game/shared/entities/weapons/CBasePlayerWeapon.shared.cpp](https://github.com/Xalalau/H3LEnhanced/tree/master/game/shared/entities/weapons/CBasePlayerWeapon.shared.cpp);
-- [game/shared/entities/weapons/CBarnacleGrapple.cpp](https://github.com/Xalalau/H3LEnhanced/tree/master/game/shared/entities/weapons/CBarnacleGrapple.cpp);
-- [game/shared/entities/weapons/CBarnacleGrapple.h](https://github.com/Xalalau/H3LEnhanced/tree/master/game/shared/entities/weapons/CBarnacleGrapple.h);
-- [game/shared/entities/weapons/CCrossbow.cpp](https://github.com/Xalalau/H3LEnhanced/tree/master/game/shared/entities/weapons/CCrossbow.cpp);
-- [game/shared/entities/weapons/CCrossbow.h](https://github.com/Xalalau/H3LEnhanced/tree/master/game/shared/entities/weapons/CCrossbow.h);
-- [game/shared/entities/weapons/CDisplacer.cpp](https://github.com/Xalalau/H3LEnhanced/tree/master/game/shared/entities/weapons/CDisplacer.cpp);
-- [game/shared/entities/weapons/CDisplacer.h](https://github.com/Xalalau/H3LEnhanced/tree/master/game/shared/entities/weapons/CDisplacer.h);
-- [game/shared/entities/weapons/CEgon.cpp](https://github.com/Xalalau/H3LEnhanced/tree/master/game/shared/entities/weapons/CEgon.cpp);
-- [game/shared/entities/weapons/CEgon.h](https://github.com/Xalalau/H3LEnhanced/tree/master/game/shared/entities/weapons/CEgon.h);
-- [game/shared/entities/weapons/CGauss.cpp](https://github.com/Xalalau/H3LEnhanced/tree/master/game/shared/entities/weapons/CGauss.cpp);
-- [game/shared/entities/weapons/CGauss.h](https://github.com/Xalalau/H3LEnhanced/tree/master/game/shared/entities/weapons/CGauss.h);
-- [game/shared/entities/weapons/CGlock.cpp](https://github.com/Xalalau/H3LEnhanced/tree/master/game/shared/entities/weapons/CGlock.cpp);
-- [game/shared/entities/weapons/CGlock.h](https://github.com/Xalalau/H3LEnhanced/tree/master/game/shared/entities/weapons/CGlock.h);
-- [game/shared/entities/weapons/CHornetGun.cpp](https://github.com/Xalalau/H3LEnhanced/tree/master/game/shared/entities/weapons/CHornetGun.cpp);
-- [game/shared/entities/weapons/CHornetGun.h](https://github.com/Xalalau/H3LEnhanced/tree/master/game/shared/entities/weapons/CHornetGun.h);
-- [game/shared/entities/weapons/CM249.cpp](https://github.com/Xalalau/H3LEnhanced/tree/master/game/shared/entities/weapons/CM249.cpp);
-- [game/shared/entities/weapons/CM249.h](https://github.com/Xalalau/H3LEnhanced/tree/master/game/shared/entities/weapons/CM249.h);
-- [game/shared/entities/weapons/CMP5.cpp](https://github.com/Xalalau/H3LEnhanced/tree/master/game/shared/entities/weapons/CMP5.cpp);
-- [game/shared/entities/weapons/CMP5.h](https://github.com/Xalalau/H3LEnhanced/tree/master/game/shared/entities/weapons/CMP5.h);
-- [game/shared/entities/weapons/CPython.cpp](https://github.com/Xalalau/H3LEnhanced/tree/master/game/shared/entities/weapons/CPython.cpp);
-- [game/shared/entities/weapons/CPython.h](https://github.com/Xalalau/H3LEnhanced/tree/master/game/shared/entities/weapons/CPython.h);
-- [game/shared/entities/weapons/CShockRifle.cpp](https://github.com/Xalalau/H3LEnhanced/tree/master/game/shared/entities/weapons/CShockRifle.cpp);
-- [game/shared/entities/weapons/CShockRifle.h](https://github.com/Xalalau/H3LEnhanced/tree/master/game/shared/entities/weapons/CShockRifle.h);
-- [game/shared/entities/weapons/CShotgun.cpp](https://github.com/Xalalau/H3LEnhanced/tree/master/game/shared/entities/weapons/CShotgun.cpp);
-- [game/shared/entities/weapons/CShotgun.h](https://github.com/Xalalau/H3LEnhanced/tree/master/game/shared/entities/weapons/CShotgun.h);
-- [game/shared/entities/weapons/CSniperRifle.cpp](https://github.com/Xalalau/H3LEnhanced/tree/master/game/shared/entities/weapons/CSniperRifle.cpp);
-- [game/shared/entities/weapons/CSniperRifle.h](https://github.com/Xalalau/H3LEnhanced/tree/master/game/shared/entities/weapons/CSniperRifle.h);
-- [game/shared/entities/weapons/CSporeLauncher.cpp](https://github.com/Xalalau/H3LEnhanced/tree/master/game/shared/entities/weapons/CSporeLauncher.cpp);
-- [game/shared/entities/weapons/CSporeLauncher.h](https://github.com/Xalalau/H3LEnhanced/tree/master/game/shared/entities/weapons/CSporeLauncher.h).
+- [game/client/ui/hud/CHudAmmo.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/client/ui/hud/CHudAmmo.cpp);
+- [game/server/entities/CHu3XSpot.h](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/entities/CHu3XSpot.h);
+- [game/server/entities/CHu3XSpot.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/entities/CHu3XSpot.cpp);
+- [game/client/input/input.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/);
+- [game/client/renderer/in_camera.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/client/renderer/in_camera.cpp);
+- [game/client/ui/hud/CHudAmmo.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/client/ui/hud/CHudAmmo.cpp);
+- [game/client/ui/hud/CHudAmmo.h](https://github.com/Xalalau/H3LEnhanced/blob/master/game/client/ui/hud/CHudAmmo.h);
+- [game/server/CServerGameInterface.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/CServerGameInterface.cpp);
+- [game/shared/entities/player/CBasePlayer.h](https://github.com/Xalalau/H3LEnhanced/blob/master/game/shared/entities/player/CBasePlayer.h);
+- [game/shared/entities/weapons/CBasePlayerWeapon.shared.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/shared/entities/weapons/CBasePlayerWeapon.shared.cpp);
+- [game/shared/entities/weapons/CBarnacleGrapple.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/shared/entities/weapons/CBarnacleGrapple.cpp);
+- [game/shared/entities/weapons/CBarnacleGrapple.h](https://github.com/Xalalau/H3LEnhanced/blob/master/game/shared/entities/weapons/CBarnacleGrapple.h);
+- [game/shared/entities/weapons/CCrossbow.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/shared/entities/weapons/CCrossbow.cpp);
+- [game/shared/entities/weapons/CCrossbow.h](https://github.com/Xalalau/H3LEnhanced/blob/master/game/shared/entities/weapons/CCrossbow.h);
+- [game/shared/entities/weapons/CDisplacer.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/shared/entities/weapons/CDisplacer.cpp);
+- [game/shared/entities/weapons/CDisplacer.h](https://github.com/Xalalau/H3LEnhanced/blob/master/game/shared/entities/weapons/CDisplacer.h);
+- [game/shared/entities/weapons/CEgon.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/shared/entities/weapons/CEgon.cpp);
+- [game/shared/entities/weapons/CEgon.h](https://github.com/Xalalau/H3LEnhanced/blob/master/game/shared/entities/weapons/CEgon.h);
+- [game/shared/entities/weapons/CGauss.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/shared/entities/weapons/CGauss.cpp);
+- [game/shared/entities/weapons/CGauss.h](https://github.com/Xalalau/H3LEnhanced/blob/master/game/shared/entities/weapons/CGauss.h);
+- [game/shared/entities/weapons/CGlock.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/shared/entities/weapons/CGlock.cpp);
+- [game/shared/entities/weapons/CGlock.h](https://github.com/Xalalau/H3LEnhanced/blob/master/game/shared/entities/weapons/CGlock.h);
+- [game/shared/entities/weapons/CHornetGun.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/shared/entities/weapons/CHornetGun.cpp);
+- [game/shared/entities/weapons/CHornetGun.h](https://github.com/Xalalau/H3LEnhanced/blob/master/game/shared/entities/weapons/CHornetGun.h);
+- [game/shared/entities/weapons/CM249.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/shared/entities/weapons/CM249.cpp);
+- [game/shared/entities/weapons/CM249.h](https://github.com/Xalalau/H3LEnhanced/blob/master/game/shared/entities/weapons/CM249.h);
+- [game/shared/entities/weapons/CMP5.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/shared/entities/weapons/CMP5.cpp);
+- [game/shared/entities/weapons/CMP5.h](https://github.com/Xalalau/H3LEnhanced/blob/master/game/shared/entities/weapons/CMP5.h);
+- [game/shared/entities/weapons/CPython.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/shared/entities/weapons/CPython.cpp);
+- [game/shared/entities/weapons/CPython.h](https://github.com/Xalalau/H3LEnhanced/blob/master/game/shared/entities/weapons/CPython.h);
+- [game/shared/entities/weapons/CShockRifle.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/shared/entities/weapons/CShockRifle.cpp);
+- [game/shared/entities/weapons/CShockRifle.h](https://github.com/Xalalau/H3LEnhanced/blob/master/game/shared/entities/weapons/CShockRifle.h);
+- [game/shared/entities/weapons/CShotgun.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/shared/entities/weapons/CShotgun.cpp);
+- [game/shared/entities/weapons/CShotgun.h](https://github.com/Xalalau/H3LEnhanced/blob/master/game/shared/entities/weapons/CShotgun.h);
+- [game/shared/entities/weapons/CSniperRifle.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/shared/entities/weapons/CSniperRifle.cpp);
+- [game/shared/entities/weapons/CSniperRifle.h](https://github.com/Xalalau/H3LEnhanced/blob/master/game/shared/entities/weapons/CSniperRifle.h);
+- [game/shared/entities/weapons/CSporeLauncher.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/shared/entities/weapons/CSporeLauncher.cpp);
+- [game/shared/entities/weapons/CSporeLauncher.h](https://github.com/Xalalau/H3LEnhanced/blob/master/game/shared/entities/weapons/CSporeLauncher.h).
 </p></details>
 
 <!-- ################# -->
@@ -308,38 +308,38 @@ Comandos (usamos nos arquivos .xml dos mapas):
 - ```mp_hu3_trainspawnpoint "nome_de_um_trem"``` = Faz o modo cooperativo procurar pelo func_tracktrain de targetname escolhido e spawnar os jogadores dentro dele.
 
 Arquivos (explicados, devido a complexidade desse sistema):
-- [game/server/gamerules/CHalfLifeCoop.cpp](https://github.com/xalalau/H3LEnhanced/blob/master/game/server/gamerules/CHalfLifeCoop.cpp):
+- [game/server/gamerules/CHalfLifeCoop.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/gamerules/CHalfLifeCoop.cpp):
    - Aqui fica o modo cooperativo em si.
-- [game/server/entities/triggers/CChangeLevel.cpp](https://github.com/xalalau/H3LEnhanced/blob/master/game/server/entities/triggers/CChangeLevel.cpp):
+- [game/server/entities/triggers/CChangeLevel.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/entities/triggers/CChangeLevel.cpp):
    - É conectada com a função ChangeLevelCoop().
-- [game/server/gamerules/CGameRules.h](https://github.com/xalalau/H3LEnhanced/blob/master/game/server/gamerules/CGameRules.h); e
-- [game/server/gamerules/CGameRules.cpp](https://github.com/xalalau/H3LEnhanced/blob/master/game/server/gamerules/CGameRules.cpp):
+- [game/server/gamerules/CGameRules.h](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/gamerules/CGameRules.h); e
+- [game/server/gamerules/CGameRules.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/gamerules/CGameRules.cpp):
    - Uso vazio e generalizado do changelevel do modo coop.
-- [game/server/gamerules/CHu3LifeCoop.h](https://github.com/xalalau/H3LEnhanced/blob/master/game/server/gamerules/CHu3LifeCoop.h); e
-- [game/server/gamerules/CHu3LifeCoop.cpp](https://github.com/xalalau/H3LEnhanced/blob/master/game/server/gamerules/CHu3LifeCoop.cpp):
+- [game/server/gamerules/CHu3LifeCoop.h](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/gamerules/CHu3LifeCoop.h); e
+- [game/server/gamerules/CHu3LifeCoop.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/gamerules/CHu3LifeCoop.cpp):
    - Guarda as variáveis do modo coop que precisam ser acessadas e modificadas em diversos arquivos.
-- [game/server/gamerules/GameRules.h](https://github.com/xalalau/H3LEnhanced/blob/master/game/server/gamerules/GameRules.h); e
-- [game/server/gamerules/GameRules.cpp](https://github.com/xalalau/H3LEnhanced/blob/master/game/server/gamerules/GameRules.cpp):
+- [game/server/gamerules/GameRules.h](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/gamerules/GameRules.h); e
+- [game/server/gamerules/GameRules.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/gamerules/GameRules.cpp):
    - A seleção original do modo coop foi modificada para suportar nossos códigos.
-- [game/shared/entities/NPCs/CRoach.cpp](https://github.com/xalalau/H3LEnhanced/blob/master/game/shared/entities/NPCs/CRoach.cpp):
+- [game/shared/entities/NPCs/CRoach.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/shared/entities/NPCs/CRoach.cpp):
    - Uma chamada de GetLightLevel() estava crashando o modo coop e por isso foi bloqueada.
-- [game/shared/entities/CWorld.cpp](https://github.com/xalalau/H3LEnhanced/blob/master/game/shared/entities/CWorld.cpp):
+- [game/shared/entities/CWorld.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/shared/entities/CWorld.cpp):
    - Precache do sprite do changelevel.
-- [game/server/CGlobalState.cpp](https://github.com/xalalau/H3LEnhanced/blob/master/game/server/CGlobalState.cpp):
+- [game/server/CGlobalState.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/CGlobalState.cpp):
    - Desativei o keyvalue "globalname".
-- [game/server/gamerules/CHalfLifeRules.cpp](https://github.com/xalalau/H3LEnhanced/blob/master/game/server/gamerules/CHalfLifeRules.cpp):
+- [game/server/gamerules/CHalfLifeRules.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/gamerules/CHalfLifeRules.cpp):
    - Adicionado comando remove_in_sp.
-- [game/shared/entities/plats/CFuncTrackTrain.cpp](https://github.com/xalalau/H3LEnhanced/blob/master/game/shared/entities/plats/CFuncTrackTrain.cpp):
+- [game/server/entities/plats/CFuncTrackTrain.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/entities/plats/CFuncTrackTrain.cpp):
    - Adicionado delay no início dos func_tracktrain ("iguala" o tempo com o singleplayer).
-- [game/server/entities/NPCs/CBaseMonster.combat.cpp](https://github.com/xalalau/H3LEnhanced/blob/master/game/server/entities/NPCs/CBaseMonster.combat.cpp):
+- [game/server/entities/NPCs/CBaseMonster.combat.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/entities/NPCs/CBaseMonster.combat.cpp):
    - Quantidade de tripas largadas reduzidas nos NPCs para aliviar possíveis lags.
-- [game/server/entities/triggers/CFrictionModifier.cpp](https://github.com/xalalau/H3LEnhanced/blob/master/game/server/entities/triggers/CFrictionModifier.cpp):
+- [game/server/entities/triggers/CFrictionModifier.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/entities/triggers/CFrictionModifier.cpp):
    - Entidade desativada no modo cooperativo devido a bugs. Não nos interessa consertar isso.
-- [game/shared/entities/weapons/CKnife.cpp](https://github.com/xalalau/H3LEnhanced/blob/master/game/shared/entities/weapons/CKnife.cpp); e
-- [game/shared/entities/weapons/CKnife.h](https://github.com/xalalau/H3LEnhanced/blob/master/game/shared/entities/weapons/CKnife.h)
+- [game/shared/entities/weapons/CKnife.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/shared/entities/weapons/CKnife.cpp); e
+- [game/shared/entities/weapons/CKnife.h](https://github.com/Xalalau/H3LEnhanced/blob/master/game/shared/entities/weapons/CKnife.h)
    - No cooperativo a latinha não salva o sprite selecionado após um changelevel.
-- [game/server/entities/triggers/CBaseTrigger.cpp](https://github.com/xalalau/H3LEnhanced/blob/master/game/server/entities/triggers/CBaseTrigger.cpp); e
-- [game/server/entities/triggers/CBaseTrigger.h](https://github.com/xalalau/H3LEnhanced/blob/master/game/server/entities/triggers/CBaseTrigger.h):
+- [game/server/entities/triggers/CBaseTrigger.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/entities/triggers/CBaseTrigger.cpp); e
+- [game/server/entities/triggers/CBaseTrigger.h](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/entities/triggers/CBaseTrigger.h):
    - Tratamento especial a teletransportes que precisam carregar todos os jogadores de uma vez. Esses arquivos processam o comando "teleport_all_in_coop".
 </p></details>
 
@@ -360,9 +360,9 @@ Modificações:
 - Quando as tripas atingem a velocidade máxima, elas começam a sumir aos poucos.
 
 Arquivos:
-- [game/server/entities/CBaseEntity.combat.cpp](https://github.com/xalalau/H3LEnhanced/blob/master/game/server/entities/CBaseEntity.combat.cpp);
-- [game/server/entities/NPCs/CBaseMonster.combat.cpp](https://github.com/xalalau/H3LEnhanced/blob/master/game/server/entities/NPCs/CBaseMonster.combat.cpp);
-- [game/server/entities/effects/CGib.cpp](https://github.com/xalalau/H3LEnhanced/blob/master/game/server/entities/effects/CGib.cpp).
+- [game/server/entities/CBaseEntity.combat.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/entities/CBaseEntity.combat.cpp);
+- [game/server/entities/NPCs/CBaseMonster.combat.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/entities/NPCs/CBaseMonster.combat.cpp);
+- [game/server/entities/effects/CGib.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/entities/effects/CGib.cpp).
 
 Comandos:
 
@@ -378,7 +378,7 @@ Modificações:
 - Os NPCs podem ser arremessados para o lado oposto a frente do jogador com um ângulo aleatório de 0 até 45º iniciando no nível do chão para cima. A força disso é aleatória, ficando entre 0 e 800 unidades.
 
 Arquivos:
-- [game/server/entities/NPCs/CBaseMonster.combat.cpp](https://github.com/xalalau/H3LEnhanced/blob/master/game/server/entities/NPCs/CBaseMonster.combat.cpp).
+- [game/server/entities/NPCs/CBaseMonster.combat.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/entities/NPCs/CBaseMonster.combat.cpp).
 </p></details>
 
 <!-- ################# -->
@@ -390,7 +390,7 @@ Modificações:
 - Ao pular contra paredes e começar a escorregar por elas, o player pode, antes de tocar no chão, apertar os botões movimentação para direções diferentes e tornar a pular como se estive se impulsionando nela. Isso é muito interessante pois possibilita escalar becos e locais bizarros nos mapas.
 
 Arquivos:
-- [pm_shared/pm_shared.cpp](https://github.com/xalalau/H3LEnhanced/blob/master/pm_shared/pm_shared.cpp).
+- [pm_shared/pm_shared.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/pm_shared/pm_shared.cpp).
 </p></details>
 
 <!-- ############################################################ -->
@@ -429,9 +429,9 @@ Controle da cor:
 - Não é possível usar a cor amarela nas mensagens de função.
 
 Arquivos:
-- [game/server/client.cpp](https://github.com/xalalau/H3LEnhanced/blob/master/game/server/client.cpp);
-- [game/client/ui/hud/CHudSayText.h](https://github.com/xalalau/H3LEnhanced/blob/master/game/client/ui/hud/CHudSayText.h);
-- [game/client/ui/hud/CHudSayText.cpp](https://github.com/xalalau/H3LEnhanced/blob/master/game/client/ui/hud/CHudSayText.cpp).
+- [game/server/client.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/client.cpp);
+- [game/client/ui/hud/CHudSayText.h](https://github.com/Xalalau/H3LEnhanced/blob/master/game/client/ui/hud/CHudSayText.h);
+- [game/client/ui/hud/CHudSayText.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/client/ui/hud/CHudSayText.cpp).
 </p></details>
 
 <!-- ################# -->
@@ -454,13 +454,13 @@ Modificações:
 - Inverti a ordem de exibição dos ícones de itens e armas coletados (começa por cima agora).
 
 Arquivos:
-- [common/Color.h](https://github.com/xalalau/H3LEnhanced/blob/master/common/Color.h);
-- [game/client/ui/hud/CHudAmmo.cpp](https://github.com/xalalau/H3LEnhanced/blob/master/game/client/ui/hud/CHudAmmo.cpp);
-- [game/client/ui/hud/CHudBattery.cpp](https://github.com/xalalau/H3LEnhanced/blob/master/game/client/ui/hud/CHudBattery.cpp);
-- [game/client/ui/hud/CHudFlashlight.cpp](https://github.com/xalalau/H3LEnhanced/blob/master/game/client/ui/hud/CHudFlashlight.cpp);
-- [game/client/ui/hud/CHudHealth.cpp](https://github.com/xalalau/H3LEnhanced/blob/master/game/client/ui/hud/CHudHealth.cpp);
-- [game/client/ui/hud/ammohistory.cpp](https://github.com/xalalau/H3LEnhanced/blob/master/game/client/ui/hud/ammohistory.cpp);
-- [game/client/ui/hud/ammohistory.h](https://github.com/xalalau/H3LEnhanced/blob/master/game/client/ui/hud/ammohistory.h).
+- [common/Color.h](https://github.com/Xalalau/H3LEnhanced/blob/master/common/Color.h);
+- [game/client/ui/hud/CHudAmmo.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/client/ui/hud/CHudAmmo.cpp);
+- [game/client/ui/hud/CHudBattery.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/client/ui/hud/CHudBattery.cpp);
+- [game/client/ui/hud/CHudFlashlight.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/client/ui/hud/CHudFlashlight.cpp);
+- [game/client/ui/hud/CHudHealth.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/client/ui/hud/CHudHealth.cpp);
+- [game/client/ui/hud/ammohistory.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/client/ui/hud/ammohistory.cpp);
+- [game/client/ui/hud/ammohistory.h](https://github.com/Xalalau/H3LEnhanced/blob/master/game/client/ui/hud/ammohistory.h).
 </p></details>
 
 <!-- ################# -->
@@ -472,7 +472,7 @@ Modificações:
 - **Esse item é um rascunho**! A ideia é expor os textos em arquivos XML no futuro.
 
 Arquivos:
-- [game/server/CServerGameInterface.cpp](https://github.com/xalalau/H3LEnhanced/blob/master/game/server/CServerGameInterface.cpp).
+- [game/server/CServerGameInterface.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/CServerGameInterface.cpp).
 </p></details>
 
 <!-- ############################################################ -->
@@ -504,7 +504,7 @@ Modificações:
 - Projéteis saem com velocidades aleatórias, que vão de quase parando a instantânea.
 
 Arquivos:
-- [game/shared/entities/weapons/CCrossbow.cpp](https://github.com/Xalalau/H3LEnhanced/tree/master/game/shared/entities/weapons/CCrossbow.cpp)
+- [game/shared/entities/weapons/CCrossbow.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/shared/entities/weapons/CCrossbow.cpp)
 </p></details>
 
 <!-- ################# -->
@@ -516,10 +516,10 @@ Modificações:
 - Foi adicionado o tiro secundário, que é a capacidade do jogador varejar a banana em alguém.
 
 Arquivos:
-- [game/shared/entities/weapons/CCrowbar.cpp](https://github.com/Xalalau/H3LEnhanced/tree/master/game/shared/entities/weapons/CCrowbar.cpp);
-- [game/shared/entities/weapons/CCrowbar.h](https://github.com/Xalalau/H3LEnhanced/tree/master/game/shared/entities/weapons/CCrowbar.h)
-- [game/server/entities/weapons/CFlyingCrowbar.cpp](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/entities/weapons/CFlyingCrowbar.cpp);
-- [game/server/entities/weapons/CFlyingCrowbar.h](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/entities/weapons/CFlyingCrowbar.h).
+- [game/shared/entities/weapons/CCrowbar.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/shared/entities/weapons/CCrowbar.cpp);
+- [game/shared/entities/weapons/CCrowbar.h](https://github.com/Xalalau/H3LEnhanced/blob/master/game/shared/entities/weapons/CCrowbar.h)
+- [game/server/entities/weapons/CFlyingCrowbar.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/entities/weapons/CFlyingCrowbar.cpp);
+- [game/server/entities/weapons/CFlyingCrowbar.h](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/entities/weapons/CFlyingCrowbar.h).
 </p></details>
 
 <!-- ################# -->
@@ -574,13 +574,13 @@ Comandos (auxiliares, sem efeitos se usados manualmente):
 - ```hu3_touros_municao_sync``` = Sincronida da municao primaria continuamente.
 
 Arquivos:
-- [game/server/entities/weapons/CFlyingTourosSecondary.cpp](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/entities/weapons/CFlyingTourosSecondary.cpp);
-- [game/server/entities/weapons/CFlyingTourosSecondary.h](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/entities/weapons/CFlyingTourosSecondary.h);
-- [game/server/entities/weapons/CWeaponBox.cpp](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/entities/weapons/CWeaponBox.cpp);
-- [game/server/entities/weapons/CFlyingTouros.cpp](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/entities/weapons/CFlyingTouros.cpp);
-- [game/server/entities/weapons/CFlyingTouros.h](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/entities/weapons/CFlyingTouros.h);
-- [game/shared/entities/weapons/CDesertEagle.cpp](https://github.com/Xalalau/H3LEnhanced/tree/master/game/shared/entities/weapons/CDesertEagle.cpp);
-- [game/shared/entities/weapons/CDesertEagle.h](https://github.com/Xalalau/H3LEnhanced/tree/master/game/shared/entities/weapons/CDesertEagle.h).
+- [game/server/entities/weapons/CFlyingTourosSecondary.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/entities/weapons/CFlyingTourosSecondary.cpp);
+- [game/server/entities/weapons/CFlyingTourosSecondary.h](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/entities/weapons/CFlyingTourosSecondary.h);
+- [game/server/entities/weapons/CWeaponBox.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/entities/weapons/CWeaponBox.cpp);
+- [game/server/entities/weapons/CFlyingTouros.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/entities/weapons/CFlyingTouros.cpp);
+- [game/server/entities/weapons/CFlyingTouros.h](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/entities/weapons/CFlyingTouros.h);
+- [game/shared/entities/weapons/CDesertEagle.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/shared/entities/weapons/CDesertEagle.cpp);
+- [game/shared/entities/weapons/CDesertEagle.h](https://github.com/Xalalau/H3LEnhanced/blob/master/game/shared/entities/weapons/CDesertEagle.h).
 </p></details>
 
 <!-- ################# -->
@@ -594,8 +594,8 @@ Modificações:
 - O tiro secundário foi modificado de forma que o jogador, ao segurar o botão direito do mouse, carrega a arma até que ela atire. A composição disso consta de 3 estágios de emissões diferentes de anéis de força (cada um com sua cor, área e dano a NPCs), que terminam em um tiro de laser vermelho com dano altíssimo (o qual fere e vareja para trás o próprio jogador, pisca a tela na cor vermelha e solta um infame som de "BRASIL IL IL IL!").
 
 Arquivos:
-- [game/shared/entities/weapons/CGauss.cpp](https://github.com/Xalalau/H3LEnhanced/tree/master/game/shared/entities/weapons/CGauss.cpp);
-- [game/shared/entities/weapons/CGauss.h](https://github.com/Xalalau/H3LEnhanced/tree/master/game/shared/entities/weapons/CGauss.h).
+- [game/shared/entities/weapons/CGauss.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/shared/entities/weapons/CGauss.cpp);
+- [game/shared/entities/weapons/CGauss.h](https://github.com/Xalalau/H3LEnhanced/blob/master/game/shared/entities/weapons/CGauss.h).
 </p></details>
 
 <!-- ################# -->
@@ -620,7 +620,7 @@ Modificações:
 - Tempo de recarga alterado para bater com as novas animações.
 
 Arquivos:
-- [game/shared/entities/weapons/CGlock.cpp](https://github.com/Xalalau/H3LEnhanced/tree/master/game/shared/entities/weapons/CGlock.cpp).
+- [game/shared/entities/weapons/CGlock.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/shared/entities/weapons/CGlock.cpp).
 </p></details>
 
 <!-- ################# -->
@@ -645,7 +645,7 @@ Modificações:
 - Adicionado o som "AH, QUE DELICIA" no ataque primário.
 
 Arquivos:
-- [game/shared/entities/weapons/CHandGrenade.cpp](https://github.com/Xalalau/H3LEnhanced/tree/master/game/shared/entities/weapons/CHandGrenade.cpp).
+- [game/shared/entities/weapons/CHandGrenade.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/shared/entities/weapons/CHandGrenade.cpp).
 </p></details>
 
 <!-- ################# -->
@@ -675,11 +675,11 @@ Modificações:
 - 3% de chance de executar o som "Eu pichava sim e curtia muito..." durante ataque primário ou secundário.
 
 Arquivos:
-- [game/client/ui/hud/CHudAmmo.cpp](https://github.com/Xalalau/H3LEnhanced/tree/master/game/client/ui/hud/CHudAmmo.cpp);
-- [game/client/ui/hud/CHudAmmo.h](https://github.com/Xalalau/H3LEnhanced/tree/master/game/client/ui/hud/CHudAmmo.h);
-- [game/server/Decals.cpp](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/Decals.cpp);
-- [game/shared/entities/weapons/CKnife.cpp](https://github.com/Xalalau/H3LEnhanced/tree/master/game/shared/entities/weapons/CKnife.cpp);
-- [game/shared/entities/weapons/CKnife.h](https://github.com/Xalalau/H3LEnhanced/tree/master/game/shared/entities/weapons/CKnife.h).
+- [game/client/ui/hud/CHudAmmo.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/client/ui/hud/CHudAmmo.cpp);
+- [game/client/ui/hud/CHudAmmo.h](https://github.com/Xalalau/H3LEnhanced/blob/master/game/client/ui/hud/CHudAmmo.h);
+- [game/server/Decals.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/Decals.cpp);
+- [game/shared/entities/weapons/CKnife.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/shared/entities/weapons/CKnife.cpp);
+- [game/shared/entities/weapons/CKnife.h](https://github.com/Xalalau/H3LEnhanced/blob/master/game/shared/entities/weapons/CKnife.h).
 </p></details>
 
 <!-- ################# -->
@@ -718,7 +718,7 @@ Modificações:
 - Ataque secundário joga o oponente bem longe. Caso o jogador segure o botão do mouse, o ataque se mantém preparado.
 
 Arquivos:
-- [game/shared/entities/weapons/CPipewrench.cpp](https://github.com/Xalalau/H3LEnhanced/tree/master/game/shared/entities/weapons/CPipewrench.cpp).
+- [game/shared/entities/weapons/CPipewrench.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/shared/entities/weapons/CPipewrench.cpp).
 </p></details>
 
 <!-- ################# -->
@@ -730,7 +730,7 @@ Modificações:
 - Adicionado o som "Aperta o número 1, liga".
 
 Arquivos:
-- [game/shared/entities/weapons/CSatchel.cpp](https://github.com/Xalalau/H3LEnhanced/tree/master/game/shared/entities/weapons/CSatchel.cpp).
+- [game/shared/entities/weapons/CSatchel.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/shared/entities/weapons/CSatchel.cpp).
 </p></details>
 
 <!-- ################# -->
@@ -792,7 +792,7 @@ Modificações:
 - Utilização de modelo um extra para bom suporte ao modo world.
 
 Arquivos:
-- [game/shared/entities/weapons/CTripmine.cpp](https://github.com/Xalalau/H3LEnhanced/tree/master/game/shared/entities/weapons/CTripmine.cpp).
+- [game/shared/entities/weapons/CTripmine.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/shared/entities/weapons/CTripmine.cpp).
 </p></details>
 
 <!-- ############################################################ -->
@@ -807,7 +807,7 @@ Modificações:
 - Foram engrossados em 50 unidades. Não tem miserinha com laser nesse mod não!
 
 Arquivos:
-- [game/server/entities/effects/CBeam.cpp](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/entities/effects/CBeam.cpp).
+- [game/server/entities/effects/CBeam.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/entities/effects/CBeam.cpp).
 </p></details>
 
 <!-- ################# -->
@@ -819,8 +819,8 @@ Modificações:
 - É apenas uma cópia do gibshooter mas que utiliza os nossos modelos de comida.
 
 Arquivos:
-- [game/server/entities/effects/CFoodShooter.cpp](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/entities/effects/CFoodShooter.cpp);
-- [game/server/entities/effects/CFoodShooter.h](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/entities/effects/CFoodShooter.h).
+- [game/server/entities/effects/CFoodShooter.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/entities/effects/CFoodShooter.cpp);
+- [game/server/entities/effects/CFoodShooter.h](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/entities/effects/CFoodShooter.h).
 </p></details>
 
 <!-- ################# -->
@@ -832,7 +832,7 @@ Modificações:
 - Causa 7 pontos de dano no jogador a cada pulso até que o HP chegue a 1 ou não tenha mais carga no aparelho, portanto essa entidade ferra com o jogador mas não mata ele.
 
 Arquivos:
-- [game/server/entities/items/CWallHealth.cpp](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/entities/items/CWallHealth.cpp).
+- [game/server/entities/items/CWallHealth.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/entities/items/CWallHealth.cpp).
 </p></details>
 
 <!-- ################# -->
@@ -844,8 +844,8 @@ Modificações:
 - Ao se mover, essa entidade arrasta consigo até 16 outras entidades. Ex: parede de espinhos mortal, que é composta por várias partes.
 
 Arquivos:
-- [game/server/entities/CFuncParent.cpp](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/entities/CFuncParent.cpp);
-- [game/server/entities/CFuncParent.h](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/entities/CFuncParent.h).
+- [game/server/entities/CFuncParent.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/entities/CFuncParent.cpp);
+- [game/server/entities/CFuncParent.h](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/entities/CFuncParent.h).
 </p></details>
 
 <!-- ################# -->
@@ -857,8 +857,8 @@ Modificações:
 - Essa é uma entidade citada pelo código da Valve porém não implementada. Em ordem para ter um modo cooperativo funcional, nós clonamos o info_player_start e apenas trocamos seu nome.
 
 Arquivos:
-- [game/server/entities/spawnpoints/CInfoPlayerCoop.cpp](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/entities/spawnpoints/CInfoPlayerCoop.cpp);
-- [game/server/entities/spawnpoints/CInfoPlayerCoop.h](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/entities/spawnpoints/CInfoPlayerCoop.h).
+- [game/server/entities/spawnpoints/CInfoPlayerCoop.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/entities/spawnpoints/CInfoPlayerCoop.cpp);
+- [game/server/entities/spawnpoints/CInfoPlayerCoop.h](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/entities/spawnpoints/CInfoPlayerCoop.h).
 </p></details>
 
 <!-- ################# -->
@@ -870,7 +870,7 @@ Mudanças:
 - Agora as latinhas recuperam 50 de vida - é pura saúde!
 
 Arquivos:
-- [game/server/entities/effects/CItemSoda.cpp](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/entities/effects/CItemSoda.cpp).
+- [game/server/entities/effects/CItemSoda.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/entities/effects/CItemSoda.cpp).
 </p></details>
 
 <!-- ################# -->
@@ -883,9 +883,9 @@ Modificações:
 - Sangue máximo do jogador aumentado para 169.
 
 Arquivos:
-- [game/server/entities/items/CRecharge.cpp](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/entities/items/CRecharge.cpp);
-- [game/shared/WeaponsConst.h](https://github.com/Xalalau/H3LEnhanced/tree/master/game/shared/WeaponsConst.h);
-- [game/server/entities/player/CBasePlayer.server.cpp](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/entities/player/CBasePlayer.server.cpp).
+- [game/server/entities/items/CRecharge.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/entities/items/CRecharge.cpp);
+- [game/shared/WeaponsConst.h](https://github.com/Xalalau/H3LEnhanced/blob/master/game/shared/WeaponsConst.h);
+- [game/server/entities/player/CBasePlayer.server.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/entities/player/CBasePlayer.server.cpp).
 </p></details>
 
 <!-- ################# -->
@@ -904,8 +904,8 @@ Argumentos:
    - "random client" = em um jogador qualquer.
 
 Arquivos:
-- [game/server/entities/CPointCMD.cpp](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/entities/CPointCMD.cpp);
-- [game/server/entities/CPointCMD.h](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/entities/CPointCMD.h).
+- [game/server/entities/CPointCMD.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/entities/CPointCMD.cpp);
+- [game/server/entities/CPointCMD.h](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/entities/CPointCMD.h).
 </p></details>
 
 <!-- ################# -->
@@ -918,8 +918,8 @@ Modificações:
 - A contagem é exibida no HUD.
 
 Arquivos:
-- [game/server/entities/CPointCounter.cpp](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/entities/CPointCounter.cpp);
-- [game/server/entities/CPointCounter.h](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/entities/CPointCounter.h).
+- [game/server/entities/CPointCounter.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/entities/CPointCounter.cpp);
+- [game/server/entities/CPointCounter.h](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/entities/CPointCounter.h).
 </p></details>
 
 <!-- ################# -->
@@ -932,8 +932,8 @@ Modificações:
 - A contagem é exibida no HUD.
 
 Arquivos:
-- [game/server/entities/CPointTimer.cpp](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/entities/CPointTimer.cpp);
-- [game/server/entities/CPointTimer.h](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/entities/CPointTimer.h).
+- [game/server/entities/CPointTimer.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/entities/CPointTimer.cpp);
+- [game/server/entities/CPointTimer.h](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/entities/CPointTimer.h).
 </p></details>
 
 <!-- ################# -->
@@ -953,8 +953,8 @@ Argumentos:
    - "random client" = em um jogador qualquer.
 
 Arquivos:
-- [game/server/entities/triggers/CTriggerCMD.cpp](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/entities/triggers/CTriggerCMD.cpp);
-- [game/server/entities/triggers/CTriggerCMD.h](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/entities/triggers/CTriggerCMD.h).
+- [game/server/entities/triggers/CTriggerCMD.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/entities/triggers/CTriggerCMD.cpp);
+- [game/server/entities/triggers/CTriggerCMD.h](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/entities/triggers/CTriggerCMD.h).
 </p></details>
 
 <!-- ################# -->
@@ -969,8 +969,8 @@ Modificações:
    - Se ninguém tiver armas, ativamos uma terceira entidade apontada.
 
 Arquivos:
-- [game/server/entities/triggers/CTriggerWeaponCondition.cpp](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/entities/triggers/CTriggerWeaponCondition.cpp);
-- [game/server/entities/triggers/CTriggerWeaponCondition.h](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/entities/triggers/CTriggerWeaponCondition.h).
+- [game/server/entities/triggers/CTriggerWeaponCondition.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/entities/triggers/CTriggerWeaponCondition.cpp);
+- [game/server/entities/triggers/CTriggerWeaponCondition.h](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/entities/triggers/CTriggerWeaponCondition.h).
 </p></details>
 
 <!-- ############################################################ -->
@@ -985,8 +985,8 @@ Modificações:
 - Copiamos outra entidade de avião e mudamos o modelo. Por enquanto esse helicóptero ainda tem o status de rascunho.
 
 Arquivos:
-- [game/server/entities/NPCs/CAirBope.cpp](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/entities/NPCs/CAirBope.cpp);
-- [game/server/entities/NPCs/CAirBope.h](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/entities/NPCs/CAirBope.h).
+- [game/server/entities/NPCs/CAirBope.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/entities/NPCs/CAirBope.cpp);
+- [game/server/entities/NPCs/CAirBope.h](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/entities/NPCs/CAirBope.h).
 </p></details>
 
 <!-- ################# -->
@@ -1000,8 +1000,8 @@ Modificações:
 - Ignora jogadores com godmod.
 
 Arquivos:
-- [game/server/entities/NPCs/CBarnacle.cpp](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/entities/NPCs/CBarnacle.cpp);
-- [game/server/entities/NPCs/CBarnacle.h](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/entities/NPCs/CBarnacle.h).
+- [game/server/entities/NPCs/CBarnacle.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/entities/NPCs/CBarnacle.cpp);
+- [game/server/entities/NPCs/CBarnacle.h](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/entities/NPCs/CBarnacle.h).
 </p></details>
 
 <!-- ################# -->
@@ -1015,8 +1015,8 @@ Modificações:
 - Seu nível de danos sofridos foi adequado ao Hu3-Life.
 
 Arquivos:
-- [game/server/entities/NPCs/CBigMomma.cpp](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/entities/NPCs/CBigMomma.cpp);
-- [game/server/entities/NPCs/CBigMomma.h](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/entities/NPCs/CBigMomma.h).
+- [game/server/entities/NPCs/CBigMomma.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/entities/NPCs/CBigMomma.cpp);
+- [game/server/entities/NPCs/CBigMomma.h](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/entities/NPCs/CBigMomma.h).
 </p></details>
 
 <!-- ################# -->
@@ -1029,8 +1029,8 @@ Modificações:
 - Vômito ficou rápido, grande e mais nojento.
 
 Arquivos:
-- [game/server/entities/NPCs/CBullsquid.cpp](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/entities/NPCs/CBullsquid.cpp);
-- [game/server/entities/NPCs/CSquidSpit.cpp](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/entities/NPCs/CSquidSpit.cpp).
+- [game/server/entities/NPCs/CBullsquid.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/entities/NPCs/CBullsquid.cpp);
+- [game/server/entities/NPCs/CSquidSpit.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/entities/NPCs/CSquidSpit.cpp).
 </p></details>
 
 <!-- ################# -->
@@ -1048,9 +1048,9 @@ Modificações:
 - Explode sozinho se demorar mais de 15 segundos correndo pelo mapa.
 
 Arquivos:
-- [game/server/entities/NPCs/CMonsterMaker.cpp](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/entities/NPCs/CMonsterMaker.cpp);
-- [game/server/entities/NPCs/CButano.cpp](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/entities/NPCs/CButano.cpp);
-- [game/server/entities/NPCs/CButano.h](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/entities/NPCs/CButano.h).
+- [game/server/entities/NPCs/CMonsterMaker.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/entities/NPCs/CMonsterMaker.cpp);
+- [game/server/entities/NPCs/CButano.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/entities/NPCs/CButano.cpp);
+- [game/server/entities/NPCs/CButano.h](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/entities/NPCs/CButano.h).
 </p></details>
 
 <!-- ################# -->
@@ -1062,7 +1062,7 @@ Modificações:
 - Cria um monstro com sangue tão estupidamente alto que ele pode ser considerado imortal.
 
 Arquivos:
-- [game/server/entities/NPCs/CGenericMonsterGod.cpp](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/entities/NPCs/CGenericMonsterGod.cpp).
+- [game/server/entities/NPCs/CGenericMonsterGod.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/entities/NPCs/CGenericMonsterGod.cpp).
 </p></details>
 
 <!-- ################# -->
@@ -1074,7 +1074,7 @@ Modificações:
 - Solta anéis verdes ao invés de azuis. BR.
 
 Arquivos:
-- [game/server/entities/NPCs/CHoundeye.cpp](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/entities/NPCs/CHoundeye.cpp).
+- [game/server/entities/NPCs/CHoundeye.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/entities/NPCs/CHoundeye.cpp).
 </p></details>
 
 <!-- ################# -->
@@ -1089,8 +1089,8 @@ Modificações:
 - São cheios de sons, para todas as situações.
 
 Arquivos:
-- [game/server/entities/NPCs/CPeacock.cpp](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/entities/NPCs/CPeacock.cpp);
-- [game/server/entities/NPCs/CPeacock.h](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/entities/NPCs/CPeacock.h).
+- [game/server/entities/NPCs/CPeacock.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/entities/NPCs/CPeacock.cpp);
+- [game/server/entities/NPCs/CPeacock.h](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/entities/NPCs/CPeacock.h).
 </p></details>
 
 <!-- ################# -->
@@ -1102,8 +1102,8 @@ Modificações:
 - É um clone do cientista porém modificado para carregar o modelo da peitos_gloriosos e gemer bastante.
 
 Arquivos:
-- [game/server/entities/NPCs/CGloriousBreasts.cpp](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/entities/NPCs/CGloriousBreasts.cpp);
-- [game/server/entities/NPCs/CGloriousBreasts.h](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/entities/NPCs/CGloriousBreasts.h).
+- [game/server/entities/NPCs/CGloriousBreasts.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/entities/NPCs/CGloriousBreasts.cpp);
+- [game/server/entities/NPCs/CGloriousBreasts.h](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/entities/NPCs/CGloriousBreasts.h).
 </p></details>
 
 <!-- ################# -->
@@ -1115,12 +1115,12 @@ Modificações:
 - São clones do cientista porém modificados para carregarem modelos de pedestres e falarem merdas diferentes.
 
 Arquivos:
-- [game/server/entities/NPCs/CPedestrian1.cpp](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/entities/NPCs/CPedestrian1.cpp);
-- [game/server/entities/NPCs/CPedestrian1.h](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/entities/NPCs/CPedestrian1.h);
-- [game/server/entities/NPCs/CPedestrian2.cpp](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/entities/NPCs/CPedestrian2.cpp);
-- [game/server/entities/NPCs/CPedestrian2.h](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/entities/NPCs/CPedestrian2.h);
-- [game/server/entities/NPCs/CPedestrian3.cpp](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/entities/NPCs/CPedestrian3.cpp);
-- [game/server/entities/NPCs/CPedestrian3.h](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/entities/NPCs/CPedestrian3.h).
+- [game/server/entities/NPCs/CPedestrian1.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/entities/NPCs/CPedestrian1.cpp);
+- [game/server/entities/NPCs/CPedestrian1.h](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/entities/NPCs/CPedestrian1.h);
+- [game/server/entities/NPCs/CPedestrian2.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/entities/NPCs/CPedestrian2.cpp);
+- [game/server/entities/NPCs/CPedestrian2.h](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/entities/NPCs/CPedestrian2.h);
+- [game/server/entities/NPCs/CPedestrian3.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/entities/NPCs/CPedestrian3.cpp);
+- [game/server/entities/NPCs/CPedestrian3.h](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/entities/NPCs/CPedestrian3.h).
 </p></details>
 
 <!-- ################# -->
@@ -1132,8 +1132,8 @@ Modificações:
 - É um clone do zombie com modelo trocado para a dita planta.
 
 Arquivos:
-- [game/server/entities/NPCs/CPlant.cpp](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/entities/NPCs/CPlant.cpp);
-- [game/server/entities/NPCs/CPlant.h](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/entities/NPCs/CPlant.h).
+- [game/server/entities/NPCs/CPlant.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/entities/NPCs/CPlant.cpp);
+- [game/server/entities/NPCs/CPlant.h](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/entities/NPCs/CPlant.h).
 </p></details>
 
 <!-- ################# -->
@@ -1145,14 +1145,14 @@ Modificações:
 - São clones do cientista porém modificados para carregar o modelos de putas e gemerem bastante.
 
 Arquivos:
-- [game/server/entities/NPCs/CBitch1.cpp](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/entities/NPCs/CBitch1.cpp);
-- [game/server/entities/NPCs/CBitch1.h](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/entities/NPCs/CBitch1.h);
-- [game/server/entities/NPCs/CBitch2.cpp](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/entities/NPCs/CBitch2.cpp);
-- [game/server/entities/NPCs/CBitch2.h](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/entities/NPCs/CBitch2.h);
-- [game/server/entities/NPCs/CBitch3.cpp](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/entities/NPCs/CBitch3.cpp);
-- [game/server/entities/NPCs/CBitch3.h](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/entities/NPCs/CBitch3.h);
-- [game/server/entities/NPCs/CBitch4.cpp](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/entities/NPCs/CBitch4.cpp);
-- [game/server/entities/NPCs/CBitch4.h](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/entities/NPCs/CBitch4.h).
+- [game/server/entities/NPCs/CBitch1.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/entities/NPCs/CBitch1.cpp);
+- [game/server/entities/NPCs/CBitch1.h](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/entities/NPCs/CBitch1.h);
+- [game/server/entities/NPCs/CBitch2.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/entities/NPCs/CBitch2.cpp);
+- [game/server/entities/NPCs/CBitch2.h](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/entities/NPCs/CBitch2.h);
+- [game/server/entities/NPCs/CBitch3.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/entities/NPCs/CBitch3.cpp);
+- [game/server/entities/NPCs/CBitch3.h](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/entities/NPCs/CBitch3.h);
+- [game/server/entities/NPCs/CBitch4.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/entities/NPCs/CBitch4.cpp);
+- [game/server/entities/NPCs/CBitch4.h](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/entities/NPCs/CBitch4.h).
 </p></details>
 
 <!-- ################# -->
@@ -1164,8 +1164,8 @@ Modificações:
 - Carrega um modelo de cientista menos exigente para a engine.
 
 Arquivos:
-- [game/server/entities/NPCs/CScientistParaguai.cpp](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/entities/NPCs/CScientistParaguai.cpp);
-- [game/server/entities/NPCs/CScientistParaguai.h](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/entities/NPCs/CScientistParaguai.h).
+- [game/server/entities/NPCs/CScientistParaguai.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/entities/NPCs/CScientistParaguai.cpp);
+- [game/server/entities/NPCs/CScientistParaguai.h](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/entities/NPCs/CScientistParaguai.h).
 </p></details>
 
 <!-- ################# -->
@@ -1177,8 +1177,8 @@ Modificações:
 - Carrega um modelo de cientista aumentado em 10x.
 
 Arquivos:
-- [game/server/entities/NPCs/CScientistGiant.cpp](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/entities/NPCs/CScientistGiant.cpp);
-- [game/server/entities/NPCs/CScientistGiant.h](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/entities/NPCs/CScientistGiant.h).
+- [game/server/entities/NPCs/CScientistGiant.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/entities/NPCs/CScientistGiant.cpp);
+- [game/server/entities/NPCs/CScientistGiant.h](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/entities/NPCs/CScientistGiant.h).
 </p></details>
 
 <!-- ################# -->
@@ -1190,7 +1190,7 @@ Modificações:
 - Não morre mais por tempo.
 
 Arquivos:
-- [game/server/entities/weapons/CSqueakGrenade.cpp](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/entities/weapons/CSqueakGrenade.cpp).
+- [game/server/entities/weapons/CSqueakGrenade.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/entities/weapons/CSqueakGrenade.cpp).
 </p></details>
 
 <!-- ################# -->
@@ -1202,7 +1202,7 @@ Modificações:
 - A descrição diz tudo.
 
 Arquivos:
-- [game/server/entities/weapons/CTripmineGrenade.cpp](https://github.com/Xalalau/H3LEnhanced/tree/master/game/server/entities/weapons/CTripmineGrenade.cpp).
+- [game/server/entities/weapons/CTripmineGrenade.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/entities/weapons/CTripmineGrenade.cpp).
 </p></details>
 
 <br/>
