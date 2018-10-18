@@ -335,8 +335,12 @@ Arquivos (explicados, devido a complexidade desse sistema):
    - Quantidade de tripas largadas reduzidas nos NPCs para aliviar possíveis lags.
 - [game/server/entities/triggers/CFrictionModifier.cpp](https://github.com/xalalau/H3LEnhanced/blob/master/game/server/entities/triggers/CFrictionModifier.cpp):
    - Entidade desativada no modo cooperativo devido a bugs. Não nos interessa consertar isso.
-- [game/shared/entities/weapons/CKnife.cpp](https://github.com/xalalau/H3LEnhanced/blob/master/game/shared/entities/weapons/CKnife.cpp)
+- [game/shared/entities/weapons/CKnife.cpp](https://github.com/xalalau/H3LEnhanced/blob/master/game/shared/entities/weapons/CKnife.cpp); e
+- [game/shared/entities/weapons/CKnife.h](https://github.com/xalalau/H3LEnhanced/blob/master/game/shared/entities/weapons/CKnife.h)
    - No cooperativo a latinha não salva o sprite selecionado após um changelevel.
+- [game/server/entities/triggers/CBaseTrigger.cpp](https://github.com/xalalau/H3LEnhanced/blob/master/game/server/entities/triggers/CBaseTrigger.cpp); e
+- [game/server/entities/triggers/CBaseTrigger.h](https://github.com/xalalau/H3LEnhanced/blob/master/game/server/entities/triggers/CBaseTrigger.h):
+   - Tratamento especial a teletransportes que precisam carregar todos os jogadores de uma vez. Esses arquivos processam o comando "teleport_all_in_coop".
 </p></details>
 
 <!-- ############################################################ -->
