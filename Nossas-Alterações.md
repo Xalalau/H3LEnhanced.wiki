@@ -301,11 +301,12 @@ Funcionamento do changelevel:
 
 Comandos (usamos nos arquivos .xml dos mapas):
 
-- ```remove_in_coop "entidadeA;EntidadeB;Assimpordiante"``` = Remove entidades de targetname escolhidos no modo cooperativo;
-- ```remove_in_sp "entidadeA;EntidadeB;Assimpordiante"``` = Remove entidades de targetname escolhidos no singleplayer;
-- ```nophysics_in_coop "entidadeA;EntidadeB;Assimpordiante"``` = Deixa as entidades de targetname escolhidos com transparência e sem efeitos físicos (não modifica o funcionamento dela);
-- ```teleport_all_in_coop "entidadeA;EntidadeB;Assimpordiante"``` = Força os trigger_teleport de targetname escolhidos a teletransportar todos os jogadores de uma vez para o target. Isso é importantíssimo em mapas como o c1a0e, que tem cutscenes;
-- ```mp_hu3_trainspawnpoint "nome_de_um_trem"``` = Faz o modo cooperativo procurar pelo func_tracktrain de targetname escolhido e spawnar os jogadores dentro dele.
+- ```coop_remove "entidadeA;EntidadeB;Assimpordiante"``` = Remove entidades de targetname escolhidos no modo cooperativo;
+- ```sp_remove "entidadeA;EntidadeB;Assimpordiante"``` = Remove entidades de targetname escolhidos no singleplayer;
+- ```coop_nophysics "entidadeA;EntidadeB;Assimpordiante"``` = Deixa as entidades de targetname escolhidos com transparência e sem efeitos físicos (não modifica o funcionamento dela);
+- ```coop_teleport_plys "entidadeA;EntidadeB;Assimpordiante"``` = Força os trigger_teleport de targetname escolhidos a teletransportar todos os jogadores de uma vez para o target. Isso é importantíssimo em mapas como o c1a0e, que tem cutscenes;
+- ```coop_trainspawnpoint "nome_de_um_trem"``` = Faz o modo cooperativo procurar pelo func_tracktrain de targetname escolhido e spawnar os jogadores dentro dele;
+- ```coop_force_changelevel "entidadeA;EntidadeB;Assimpordiante"``` = Força os trigger_changelevel de targetname escolhidos a se ativar imediatamente quando tocados por qualquer jogador.
 
 Arquivos (explicados, devido a complexidade desse sistema):
 - [game/server/gamerules/CHalfLifeCoop.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/gamerules/CHalfLifeCoop.cpp):
