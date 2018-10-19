@@ -307,6 +307,7 @@ Comandos (usamos nos arquivos .xml dos mapas):
 - ```coop_teleport_plys "entidadeA;EntidadeB;Assimpordiante"``` = Força os trigger_teleport de targetname escolhidos a teletransportar todos os jogadores de uma vez para o target. Isso é importantíssimo em mapas como o c1a0e, que tem cutscenes;
 - ```coop_train_spawnpoint "nome_de_um_trem"``` = Faz o modo cooperativo procurar pelo func_tracktrain de targetname escolhido e spawnar os jogadores dentro dele;
 - ```coop_train_delay VALOR``` = Faz um coop_train_spawnpoint configurado ter que esperar o tempo VALOR antes de iniciar o seu movimento;
+- ```coop_train_startspeed VALOR``` = Força uma velocidade inicial VALOR em um coop_train_spawnpoint configurado. Usamos isso no c0a0 para iniciar o movimento do trem sem prejudicar o singleplayer;
 - ```coop_force_changelevel "entidadeA;EntidadeB;Assimpordiante"``` = Força os trigger_changelevel de targetname escolhidos a se ativar imediatamente quando tocados por qualquer jogador.
 
 Arquivos (explicados, devido a complexidade desse sistema):
