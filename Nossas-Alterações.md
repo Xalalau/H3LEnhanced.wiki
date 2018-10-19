@@ -79,14 +79,14 @@ Modificações:
 Como usar:
 - Por exemplo, em "game/client/renderer/in_camera.cpp" nós temos:
 
-```gEngfuncs.pfnServerCmd(UTIL_VarArgs("hu3_sync_ply_var cam_hu3_crosshair %f\n", cam_hu3->value));```
+```gEngfuncs.pfnServerCmd(UTIL_VarArgs("hu3_sync_ply_var hu3_cam_crosshair %f\n", hu3_cam->value));```
 
 - onde:
 1. ```gEngfuncs.pfnServerCmd``` manda um comando para o servidor;
 1. ```UTIL_VarArgs``` junta uma string com valores sem precisar de novas variáveis;
 1. ```hu3_sync_ply_var``` é o comando de server que criamos para fazer a sincronia;
-1. ```cam_hu3_crosshair``` é o campo do jogador que queremos alterar;
-1. ```cam_hu3->value``` é o valor que queremos sincronizar.
+1. ```hu3_cam_crosshair``` é o campo do jogador que queremos alterar;
+1. ```hu3_cam->value``` é o valor que queremos sincronizar.
 
 Note que para usar o ```hu3_sync_ply_var``` não basta apenas escrever essa linha de código e achar que os valores serão atualizados, é necessário acessar o arquivo onde ele foi implementado e criar uma nova entrada de modificação de campo de usuário conforme as suas necessidades.
 
@@ -206,7 +206,7 @@ Como usar:
 Arquivos:
 - [game/server/Server.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/Server.cpp);
 - [game/server/Server.h](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/Server.h);
-- [game/server/entities/player/CBasePlayer.server.game.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/entities/player/CBasePlayer.server.game.cpp).
+- [game/server/entities/player/CBasePlayer.frame.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/entities/player/CBasePlayer.frame.cpp).
 </p></details>
 
 <!-- ################# -->
@@ -228,8 +228,8 @@ Pré-configurações necessárias:
 - ```cam_idealpitch 13```
 
 Como usar:
-- ```cam_hu3 VALOR``` = alterne a câmera substituindo VALOR por 0, 1, 2 ou 3. Esses modos já foram explicados acima;
-- ```cam_hu3_alternar``` = incrementa o valor do comando cam_hu3 em 1. Este volta para 0 ao passar de 3.
+- ```hu3_cam VALOR``` = alterne a câmera substituindo VALOR por 0, 1, 2 ou 3. Esses modos já foram explicados acima;
+- ```hu3_cam_alternar``` = incrementa o valor do comando hu3_cam em 1. Este volta para 0 ao passar de 3.
 
 Arquivos:
 - [game/client/ui/hud/CHudAmmo.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/client/ui/hud/CHudAmmo.cpp);
