@@ -284,8 +284,8 @@ Gestão de nomes dos jogadores:
 Ordem de (re)spawn dos jogadores:
 
 1. Tenta dar (re)spawn dentro de um trem configurado com mp_hu3_trainspawnpoint;
-1. Tenta dar (re)spawn em um info_player_coop;
 1. Tenta dar respawn em relação a um landmark (jogadores que já passaram por changelevel);
+1. Tenta dar (re)spawn em um info_player_coop;
 1. Usa o info_player_start.
 
 Funcionamento do changelevel:
