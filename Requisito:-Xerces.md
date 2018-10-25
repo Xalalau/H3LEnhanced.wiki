@@ -18,7 +18,11 @@ Para ser claro, se você fizer o download aqui não será necessário seguir adi
 - [CMake](https://cmake.org/) 3.11.4 ou superior instalado (_Exige que a opção "**Add CMake to the system PATH for all users**" tenha sido marcada durante a instalação em Windows! No Linux é só usar o executável "**cmake**" que vem dentro da pasta **bin**_);
 - [Xerces-c](http://archive.apache.org/dist/xerces/c/3/sources/xerces-c-3.2.0.zip) versão 3.2.0;
 - Os compiladores usados foram o padrão do [Visual Studio Community Edition 2017](https://www.visualstudio.com/downloads/) no Windows e o gcc-7 e g++-7 no Linux;
-- No Linux não tente compilar o Xerces-c em uma partição NTFS! Faça o procedimento em uma EXT4 ou semelhante.
+- No Linux, não tente compilar o Xerces-c em uma partição NTFS! Faça o procedimento em uma EXT4 ou semelhante.
+- No Linux, instale as bibliotecas **libcurl4-openssl-dev**, **libicu-dev** e **libpthread-stubs0-dev** para 32 bits:
+```bash
+sudo apt install libcurl4-openssl-dev:i386 libicu-dev:i386 libpthread-stubs0-dev:i386
+```
 
 # Compilação
 
@@ -42,7 +46,7 @@ cmake -G"Visual Studio 15 2017" -T"v141" -DCMAKE_INSTALL_PREFIX="C:\xercesc\inst
 - No Linux:
 ```bash
 cd "/uma_pasta/xercesc/build"
-cmake -DCMAKE_INSTALL_PREFIX="/uma_pasta/xercesc/install" -DCMAKE_CXX_COMPILER="/usr/bin/g++-7" -DCMAKE_C_COMPILER="/usr/bin/gcc-7" -DCMAKE_CXX_FLAGS="-w -m32" -DCMAKE_C_FLAGS="-w -m32" -DBUILD_SHARED_LIBS=OFF -Dtranscoder=iconv "/uma_pasta/xercesc/src"
+cmake -DCMAKE_INSTALL_PREFIX="/uma_pasta/xercesc/install" -DCMAKE_TOOLCHAIN_FILE="/uma_pasta/H3LEnhanced/cmake/Linux_32bit_toolchain.cmake" -DCMAKE_CXX_COMPILER="/usr/bin/g++-7" -DCMAKE_C_COMPILER="/usr/bin/gcc-7" -DCMAKE_CXX_FLAGS="-w -m32" -DCMAKE_C_FLAGS="-w -m32" -DBUILD_SHARED_LIBS=OFF -Dtranscoder=iconv "/uma_pasta/xercesc/src"
 ```
 
 4. Dê build no projeto com:
@@ -56,20 +60,13 @@ cmake --build . --clean-first --config Debug
 
 5. Mova a biblioteca e seus arquivos para na pasta **install**:
 ```bash
-cmake --build . --target install
+cmake --build . --target install --config Release
+```
+ou
+```bash
+cmake --build . --target install --config Debug
 ```
 
 6. Na pasta **install**, delete as pastas **bin** e **share**, que são desnecessárias;
 
 Pronto! Volte para o guia principal de compilação e depuramento do Hu3-Life.
-
-# Conserto pós compilação no Linux
-
-Infelizmente quando tentamos gerar as configurações do Hu3-Life no Linux o erro "**XercesCConfig.cmake, version: 3.2.0 (32bit)**" é reportado, coisa que não acontece no Windows nem nos builds automáticos de nenhum dos sistemas. Para dar um jeito nesse problema, simplesmente vamos abrir o arquivo **[...]/xercesc/install/lib/cmake/XercesC/XercesCConfigVersion.cmake** e mudar a linha
-```
-  set(PACKAGE_VERSION_UNSUITABLE TRUE)
-```
-para
-```
-  set(PACKAGE_VERSION_UNSUITABLE FALSE)
-```
