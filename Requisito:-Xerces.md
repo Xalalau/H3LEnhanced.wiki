@@ -7,7 +7,7 @@ Xerces-c é uma biblioteca para leitura de arquivos xml, um requisito do Hu3-Lif
 Para poupar tempo, achamos melhor deixar disponíveis para baixar algumas versões já compiladas dessa biblioteca tanto em modo release quanto debug:
 
 - [Para Windows](https://www.dropbox.com/s/n7foyxnwti9vdtf/Xerces-c_3.2.0_windows.7z?dl=0), gerada pelo VS 2017 no Windows 7; e
-- [Para Linux](https://www.dropbox.com/s/edmsvtq376ht81n/Xerces-c_3.2.0_Linux.7z?dl=0), gerada pelo g++-7 no Linux Mint 19.
+- [Para Linux](#) -- removida devido problemas.
 
 Para ser claro, se você fizer o download aqui não será necessário seguir adiante neste guia. É só extrair os arquivos no sistema e usar. Contudo, agora você vai ter que escolher entre as pastas **Debug** ou **Release** ao invés de **install** no guia de compilação do H3LEnhanced, essa é a única diferença.
 
