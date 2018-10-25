@@ -100,7 +100,7 @@ Arquivos:
 
 - [A recarga de armadura estava hardcoded²](https://github.com/Xalalau/H3LEnhanced/commit/119f53f1173a8217b7438e9366edae0068cbba02)
 - [Arquivo renomeado para poder compilar no Linux](https://github.com/Xalalau/H3LEnhanced/commit/bfeaf15f645a291d2bfa6e43ec42cd965423eae3)
-- [Conserto na movimentação do jogador](https://github.com/Xalalau/H3LEnhanced/commit/6216c84d4603a03bfb4ad02114a701414fa8710f)
+- [Conserto da visão do jogador restrita a um quadrante](https://github.com/Xalalau/H3LEnhanced/commit/6216c84d4603a03bfb4ad02114a701414fa8710f)
 - [DelayedUse não estava passando uma variável corretamente](https://github.com/Xalalau/H3LEnhanced/commit/9547db612622b058698ab39cac628ab4c5ed65fd) [[+]](https://github.com/Xalalau/H3LEnhanced/commit/9c90fd4b6fe474d292ec21a1c73c5756a4ababec)
 - [Flag gag não funcionava nos cientistas](https://github.com/Xalalau/H3LEnhanced/commit/9c5a34ede52e56bcc0cf301c867764b369998021) [[+]](https://github.com/Xalalau/H3LEnhanced/commit/bc7dbfba70b10a2385c31073639b82e2ac338d65)
 - [O monstermaker não contava corretamente os NPCs mortos](https://github.com/Xalalau/H3LEnhanced/commit/acd8c7be04461afe7510d564f4273393912c1460)
