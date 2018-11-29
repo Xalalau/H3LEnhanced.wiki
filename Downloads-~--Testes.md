@@ -39,12 +39,10 @@ O objetivo desta seção é tornar o desenvolvimento do Hu3-Life ainda mais leve
 ## Instalação
 
 1) Tenha o Half-Life 1 comprado e instalado no Steam;
-2) Renomeie a pasta "Hu3-Life_GitHub-master" para "H3LEnhanced-Game";
-3) Mova ou copie a pasta "H3LEnhanced-Game" para ".../steamapps/common/Half-Life";
-4) Coloque o client.* dentro de ".../Half-Life/H3LEnhanced-Game/cl_dlls";
-5) Coloque o hl.* dentro de ".../Half-Life/H3LEnhanced-Game/dlls";
-6) Reinicie o Steam;
-7) O mod estará listado na biblioteca e pronto para uso.
+2) Mova ou copie a pasta "Hu3-Life_GitHub-master" para ".../steamapps/common/Half-Life";
+3) Se você tiver baixado as bibliotecas atualizadas, coloque os client.* dentro de ".../Half-Life/H3LEnhanced-Game/cl_dlls" e os hl.* dentro de ".../Half-Life/H3LEnhanced-Game/dlls";
+4) Reinicie o Steam;
+5) O mod estará listado na biblioteca e pronto para uso.
 
 ## Atualização
 
