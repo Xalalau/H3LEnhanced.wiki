@@ -21,7 +21,7 @@ Para ser claro, se você fizer o download aqui não será necessário seguir adi
 - No Linux, não tente compilar o Xerces-c em uma partição NTFS! Faça o procedimento em uma EXT4 ou semelhante.
 - No Linux, instale as bibliotecas **libcurl4-openssl-dev**, **libicu-dev** e **libpthread-stubs0-dev** para 32 bits:
 ```bash
-sudo apt install libcurl4-openssl-dev:i386 libicu-dev:i386 libpthread-stubs0-dev:i386
+sudo apt install libcurl4-openssl-dev:i386 libicu-dev:i386 libpthread-stubs0-dev:i386 gcc-multilib g++-multilib
 ```
 
 # Compilação
