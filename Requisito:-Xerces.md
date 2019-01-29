@@ -40,13 +40,13 @@ sudo apt install libcurl4-openssl-dev:i386 libicu-dev:i386 libpthread-stubs0-dev
 - No Windows:
 ```batch
 cd "C:\xercesc\build"
-cmake -G"Visual Studio 15 2017" -T"v141" -DCMAKE_INSTALL_PREFIX="C:\xercesc\install" -DBUILD_SHARED_LIBS=OFF -DCMAKE_USER_MAKE_RULES_OVERRIDE="C:\H3LEnhanced\cmake\c_flags_overrides.cmake" -DCMAKE_USER_MAKE_RULES_OVERRIDE_CXX="C:\H3LEnhanced\cmake\cxx_flags_overrides.cmake" "C:\xercesc\src"
+cmake -G"Visual Studio 15 2017" -T"v141" -DCMAKE_INSTALL_PREFIX="C:\xercesc\install" -DBUILD_SHARED_LIBS=ON -DCMAKE_USER_MAKE_RULES_OVERRIDE="C:\H3LEnhanced\cmake\c_flags_overrides.cmake" -DCMAKE_USER_MAKE_RULES_OVERRIDE_CXX="C:\H3LEnhanced\cmake\cxx_flags_overrides.cmake" "C:\xercesc\src"
 ```
 
 - No Linux:
 ```bash
 cd "/uma_pasta/xercesc/build"
-cmake -DCMAKE_INSTALL_PREFIX="/uma_pasta/xercesc/install" -DCMAKE_TOOLCHAIN_FILE="/uma_pasta/H3LEnhanced/cmake/Linux_32bit_toolchain.cmake" -DCMAKE_CXX_COMPILER="/usr/bin/g++-7" -DCMAKE_C_COMPILER="/usr/bin/gcc-7" -DCMAKE_CXX_FLAGS="-w -m32" -DCMAKE_C_FLAGS="-w -m32" -DBUILD_SHARED_LIBS=OFF -Dtranscoder=iconv "/uma_pasta/xercesc/src"
+cmake -DCMAKE_INSTALL_PREFIX="/uma_pasta/xercesc/install" -DCMAKE_TOOLCHAIN_FILE="/uma_pasta/H3LEnhanced/cmake/Linux_32bit_toolchain.cmake" -DCMAKE_CXX_COMPILER="/usr/bin/g++-7" -DCMAKE_C_COMPILER="/usr/bin/gcc-7" -DCMAKE_CXX_FLAGS="-w -m32" -DCMAKE_C_FLAGS="-w -m32" -DBUILD_SHARED_LIBS=ON -Dtranscoder=iconv "/uma_pasta/xercesc/src"
 ```
 
 4. Dê build no projeto com:
