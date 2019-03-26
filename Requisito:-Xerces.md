@@ -67,6 +67,6 @@ ou
 cmake --build . --target install --config Debug
 ```
 
-6. Na pasta **install**, delete as pastas **bin** e **share**, que são desnecessárias;
+[//]: # (6. Na pasta **install**, delete as pastas **bin** e **share**, que são desnecessárias;)
 
 Pronto! Volte para o guia principal de compilação e depuramento do Hu3-Life.
