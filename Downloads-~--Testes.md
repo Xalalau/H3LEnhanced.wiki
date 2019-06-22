@@ -2,7 +2,7 @@ O objetivo desta seção é tornar o desenvolvimento do Hu3-Life ainda mais leve
 
 # Bibliotecas atualizadas
 
-- [Clique aqui](http://xalahost2.000webhostapp.com/projetos/hu3-life/fake_steamcommon/download_hu3_libs.php) para obter as bibliotecas compiladas com nossos últimos commits na branch master.
+- [Clique aqui](http://xalahost2.000webhostapp.com/modulos/hu3-life/fake_steamcommon/download_hu3_libs.php) para obter as bibliotecas compiladas com nossos últimos commits na branch master.
 
 # Hu3-Life SDk
 - Um kit de desenvolvimento para o Half-Life, organizado por nós;
