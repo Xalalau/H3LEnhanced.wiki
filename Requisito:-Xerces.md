@@ -18,7 +18,8 @@ Xerces-c é uma biblioteca para leitura de arquivos xml, um requisito do Hu3-Lif
 - [CMake](https://cmake.org/) 3.11.4 ou superior instalado (_Exige que a opção "**Add CMake to the system PATH for all users**" tenha sido marcada durante a instalação em Windows! No Linux é só usar o executável "**cmake**" que vem dentro da pasta **bin**_);
 - [Xerces-c](http://archive.apache.org/dist/xerces/c/3/sources/xerces-c-3.2.0.zip) versão 3.2.0;
 - Os compiladores usados foram o padrão do [Visual Studio Community Edition 2017](https://www.visualstudio.com/downloads/) no Windows e o gcc-7 e g++-7 no Linux;
-- No Linux, não tente compilar o Xerces-c em uma partição NTFS! Faça o procedimento em uma EXT4 ou semelhante.
+- No Windows, estamos usando o VS 2017. Se você estiver com o VS 2015, faça ajustes no comando de build do passo 3;
+- No Linux, não tente compilar o Xerces-c em uma partição NTFS! Faça o procedimento em uma EXT4 ou semelhante;
 - No Linux, instale as bibliotecas **libcurl4-openssl-dev**, **libicu-dev** e **libpthread-stubs0-dev** para 32 bits:
 ```bash
 sudo apt install libcurl4-openssl-dev:i386 libicu-dev:i386 libpthread-stubs0-dev:i386 gcc-multilib g++-multilib
