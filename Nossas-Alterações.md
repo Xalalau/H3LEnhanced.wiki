@@ -37,13 +37,11 @@ Fique à vontade para ler e explorar essa hu3ragem!
 <!-- ############################################################ -->
 ## Gerais
 
-- [Estrutura do cvar_t alterada](https://github.com/Xalalau/H3LEnhanced/commit/783a2e03c08bfd0c9b951010eef32559d676f0f1)
-- [Jogo preparado para processar sangue negativo](https://github.com/Xalalau/H3LEnhanced/commit/4e826eeabea7c3104af6a3a648ebbe5c5a826a63) [[+]](https://github.com/Xalalau/H3LEnhanced/commit/ae5c9a2a0949ad6621155c4f6ebe37ff976af27f)
-- [Pasta base do mod alterada](https://github.com/Xalalau/H3LEnhanced/commit/15049376b54b030f70b9c881fa5a95757559e0ac)
-
+- [Estrutura do cvar_t alterada](https://github.com/Xalalau/H3LEnhanced/blob/master/common/cvardef.h)
+- [Jogo preparado para processar sangue negativo](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/entities/CBaseEntity.server.cpp)
 <!-- ################# -->
 <details>
-<summary>Deploy automático do código fonte</summary><p>
+<summary>Deploy automático, build e pastas personalizados</summary><p>
 <br/><i>Nada melhor do que ver as nossas alterações sendo compiladas automaticamente para os três grandes sistemas operacionais.</i>
 
 Modificações:
@@ -53,7 +51,9 @@ Arquivos:
 - [appveyor.yml](https://github.com/Xalalau/H3LEnhanced/blob/master/appveyor.yml);
 - [appveyor_install_dependencies.ps1](https://github.com/Xalalau/H3LEnhanced/blob/master/appveyor_install_dependencies.ps1);
 - [.travis.yml](https://github.com/Xalalau/H3LEnhanced/blob/master/.travis.yml);
-- [travis_install_dependencies.sh](https://github.com/Xalalau/H3LEnhanced/blob/master/travis_install_dependencies.sh).
+- [travis_install_dependencies.sh](https://github.com/Xalalau/H3LEnhanced/blob/master/travis_install_dependencies.sh);
+- [CMakeLists.txt](https://github.com/Xalalau/H3LEnhanced/blob/master/CMakeLists.txt);
+- [cmake/FindSDL2.cmake](https://github.com/Xalalau/H3LEnhanced/blob/master/cmake/FindSDL2.cmake).
 </p></details>
 
 <!-- ################# -->
@@ -65,7 +65,8 @@ Modificações:
 - Para fazer um monstro imortal nós usávamos nossa entidade monster_generic_god, mas conforme ficamos melhores acabamos criando essa flag para expandir tal funcionalidade.
 
 Arquivos:
-- [game/server/entities/NPCs/CTalkMonster.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/entities/NPCs/CTalkMonster.cpp).
+- [game/server/entities/NPCs/CTalkMonster.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/entities/NPCs/CTalkMonster.cpp);
+- [game/server/entities/NPCs/Monsters.h](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/entities/NPCs/Monsters.h).
 </p></details>
 
 <!-- ################# -->
@@ -98,11 +99,10 @@ Arquivos:
 <!-- ############################################################ -->
 ## Consertos no Half-Life 1
 
-- [A recarga de armadura estava hardcoded²](https://github.com/Xalalau/H3LEnhanced/commit/119f53f1173a8217b7438e9366edae0068cbba02)
-- [Arquivo renomeado para poder compilar no Linux](https://github.com/Xalalau/H3LEnhanced/commit/bfeaf15f645a291d2bfa6e43ec42cd965423eae3)
-- [Conserto da visão do jogador restrita a um quadrante](https://github.com/Xalalau/H3LEnhanced/commit/6216c84d4603a03bfb4ad02114a701414fa8710f)
-- [Flag gag não funcionava nos cientistas](https://github.com/Xalalau/H3LEnhanced/commit/9c5a34ede52e56bcc0cf301c867764b369998021) [[+]](https://github.com/Xalalau/H3LEnhanced/commit/bc7dbfba70b10a2385c31073639b82e2ac338d65)
-- [O monstermaker não contava corretamente os NPCs mortos](https://github.com/Xalalau/H3LEnhanced/commit/acd8c7be04461afe7510d564f4273393912c1460)
+- [Armadura máxima estava hardcoded - Ajustada para 666](https://github.com/Xalalau/H3LEnhanced/commit/418679f44c5cbd90ad975d526d4421b41c351ee3)
+- [Conserto de um bug na movimentação do jogador](https://github.com/Xalalau/H3LEnhanced/commit/045142036de8cdb47cb5e59a3fa2ff1e6c478fe4)
+- [Flag GAG não funcionava nos cientistas](https://github.com/Xalalau/H3LEnhanced/commit/009dec37b62a62e5803ccfe25b13e071be760fe5)
+- [O monstermaker não contava corretamente os NPCs mortos](https://github.com/Xalalau/H3LEnhanced/commit/8f8ebf3a49be23f4559fdd0f0b0879ef632cf299)
 
 <!-- ############################################################ -->
 <!-- ############################################################ -->
@@ -125,7 +125,7 @@ Arquivos:
 - [game/shared/entities/player/CBasePlayer.h](https://github.com/Xalalau/H3LEnhanced/blob/master/game/shared/entities/player/CBasePlayer.h).
 </p></details>
 
-<!-- ################# -->
+<!-- #################
 <details>
 <summary>void ExplodeModel( const Vector &vecOrigin, float speed, int model, int count )</summary><p>
 <br/><i>Essa função estava escondida no jogo.</i>
@@ -137,7 +137,7 @@ Arquivos:
 - [game/server/Weapons.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/Weapons.cpp).
 </p></details>
 
-<!-- ################# -->
+################# -->
 <details>
 <summary>int UTIL_GetRandomPLayerID()</summary><p>
 <br/><i>Uma forma segura e global de pegar jogadores aleatoriamente.</i>
@@ -177,7 +177,7 @@ Arquivos:
 
 <!-- ################# -->
 
-- [Jogo alterado de Half-Life para Hu3-Life no server browser](https://github.com/Xalalau/H3LEnhanced/commit/98ca0c80e2e912c366db219078ae01295fcb310c#diff-9209805afb8af3b71a2ec899a792584a)
+- [Jogo alterado de Half-Life para Hu3-Life no server browser](https://github.com/Xalalau/H3LEnhanced/commit/d8f62bc2ab178dfedf2662011fe50280e0609ef5)
 
 <details>
 <summary>Aliens espirram sangue amarelo</summary><p>
@@ -203,7 +203,6 @@ Como usar:
 
 Arquivos:
 - [game/server/Server.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/Server.cpp);
-- [game/server/Server.h](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/Server.h);
 - [game/server/entities/player/CBasePlayer.frame.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/entities/player/CBasePlayer.frame.cpp).
 </p></details>
 
