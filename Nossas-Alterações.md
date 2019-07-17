@@ -24,7 +24,7 @@ Aqui nós estamos agrupando nossas alterações sob títulos como "NPCs", "Coman
 Fique à vontade para ler e explorar essa hu3ragem!
 </div>
 
-<b>NOTA: Remover citações a XML. Não usaremos isso mais. Também remover Xerces dos requisitos e recomendar VC 2015. Parei no modo cooperativo (lembrar do switch).</b> - Xala
+<b>NOTA: Remover citações a XML pq não usaremos mais isso! Também remover Xerces dos requisitos e recomendar VC 2015. Pulei o modo cooperativo (lembrar do switch) e parei em weapon_gauss.</b> - Xala
 ---
 
 <!-- ############################################################ -->
@@ -503,7 +503,8 @@ Arquivos:
 - [game/shared/entities/weapons/CCrowbar.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/shared/entities/weapons/CCrowbar.cpp);
 - [game/shared/entities/weapons/CCrowbar.h](https://github.com/Xalalau/H3LEnhanced/blob/master/game/shared/entities/weapons/CCrowbar.h)
 - [game/server/entities/weapons/CFlyingCrowbar.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/entities/weapons/CFlyingCrowbar.cpp);
-- [game/server/entities/weapons/CFlyingCrowbar.h](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/entities/weapons/CFlyingCrowbar.h).
+- [game/server/entities/weapons/CFlyingCrowbar.h](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/entities/weapons/CFlyingCrowbar.h);
+- [game/server/entities/weapons/CWeaponBox.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/entities/weapons/CWeaponBox.cpp).
 </p></details>
 
 <!-- ################# -->
