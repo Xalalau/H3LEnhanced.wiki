@@ -348,8 +348,8 @@ Modificações:
 - A quantidade de decalques de sangue posicionados foi aumentado;
 - Quando as tripas são soltas elas aceleram em vez de desacelerar;
 - Quando as tripas atingem a velocidade máxima, elas começam a sumir aos poucos;
-- Os NPCs podem ser arremessados para o lado oposto a frente do jogador com um ângulo aleatório de 0 até 45º iniciando no nível do chão para cima. A força disso é aleatória, ficando entre 0 e 800 unidades;
-- Filetes de sangue que saem do Nihilanth quando o acertamos agora saem de todos os inimigos.
+- Os NPCs são arremessados para trás com um ângulo de 0 até 45º, do chão para cima, e força entre 0 e 800 unidades;
+- Todos os inimigos ao levarem dano soltam filetes de sangue amarelo.
 
 Arquivos:
 - [game/server/Weapons.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/Weapons.cpp);
