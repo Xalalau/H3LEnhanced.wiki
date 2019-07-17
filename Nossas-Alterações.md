@@ -179,17 +179,6 @@ Arquivos:
 
 - [Jogo alterado de Half-Life para Hu3-Life no server browser](https://github.com/Xalalau/H3LEnhanced/commit/d8f62bc2ab178dfedf2662011fe50280e0609ef5)
 
-<details>
-<summary>Aliens espirram sangue amarelo</summary><p>
-<br/><i>"Defeitos especiais".</i>
-
-Modificações:
-- Nós sempre gostamos dos filetes de sangue que saíam do Nihilanth quando o acertávamos, então estendemos isso para todos os inimigos!
-
-Arquivos:
-- [game/server/Weapons.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/Weapons.cpp);
-</p></details>
-
 <!-- ################# -->
 <details>
 <summary>Comando para remover armas e itens dos jogadores</summary><p>
@@ -208,7 +197,7 @@ Arquivos:
 
 <!-- ################# -->
 <details>
-<summary>Mira em terceira pessoa</summary><p>
+<summary>Modo de terceira pessoa</summary><p>
 <br/><i>Não estamos nem aí que o HL não foi projetado para a terceira pessoa!</i>
 
 Modificações:
@@ -232,8 +221,9 @@ Arquivos:
 - [game/client/ui/hud/CHudAmmo.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/client/ui/hud/CHudAmmo.cpp);
 - [game/server/entities/CHu3XSpot.h](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/entities/CHu3XSpot.h);
 - [game/server/entities/CHu3XSpot.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/entities/CHu3XSpot.cpp);
-- [game/client/input/input.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/);
+- [game/client/input/input.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/client/input/input.cpp);
 - [game/client/renderer/in_camera.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/client/renderer/in_camera.cpp);
+- [game/client/renderer/camera.h](https://github.com/Xalalau/H3LEnhanced/blob/master/game/client/renderer/camera.h);
 - [game/client/ui/hud/CHudAmmo.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/client/ui/hud/CHudAmmo.cpp);
 - [game/client/ui/hud/CHudAmmo.h](https://github.com/Xalalau/H3LEnhanced/blob/master/game/client/ui/hud/CHudAmmo.h);
 - [game/server/CServerGameInterface.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/CServerGameInterface.cpp);
@@ -349,17 +339,21 @@ Arquivos (explicados, devido a complexidade desse sistema):
 
 <!-- ################# -->
 <details>
-<summary>Física de tripas cagadas e sangrentas</summary><p>
+<summary>Física de combate e de tripas cagadas</summary><p>
 <br/><i>As tripas voam enlouquecidamente pelo mapa cagando tudo de sangue..</i>
 
 Modificações:
 - A quantidade de tripas liberadas foi aumentada;
 - A quantidade de decalques de sangue posicionados foi aumentado;
-- No modo cooperativo a sanguinolência é diminuída para evitar lag;
 - Quando as tripas são soltas elas aceleram em vez de desacelerar;
-- Quando as tripas atingem a velocidade máxima, elas começam a sumir aos poucos.
+- Quando as tripas atingem a velocidade máxima, elas começam a sumir aos poucos;
+- Os NPCs podem ser arremessados para o lado oposto a frente do jogador com um ângulo aleatório de 0 até 45º iniciando no nível do chão para cima. A força disso é aleatória, ficando entre 0 e 800 unidades;
+- Filetes de sangue que saem do Nihilanth quando o acertamos agora saem de todos os inimigos.
 
 Arquivos:
+- [game/server/Weapons.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/Weapons.cpp);
+- [game/server/entities/NPCs/CBaseMonster.combat.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/entities/NPCs/CBaseMonster.combat.cpp);
+- [game/server/Server.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/Server.cpp);
 - [game/server/entities/CBaseEntity.combat.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/entities/CBaseEntity.combat.cpp);
 - [game/server/entities/NPCs/CBaseMonster.combat.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/entities/NPCs/CBaseMonster.combat.cpp);
 - [game/server/entities/effects/CGib.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/entities/effects/CGib.cpp).
@@ -367,18 +361,6 @@ Arquivos:
 Comandos:
 
 - ```hu3_gore VALOR"``` = Troque VALOR por 0 ou 1 para desativar ou ativar o gore exagerado do Hu3-Life.
-</p></details>
-
-<!-- ################# -->
-<details>
-<summary>NPCs podem ser arremessados ao morrerem</summary><p>
-<br/><i>Essa é mais uma tentativa de dar um ar único para o mod.</i>
-
-Modificações:
-- Os NPCs podem ser arremessados para o lado oposto a frente do jogador com um ângulo aleatório de 0 até 45º iniciando no nível do chão para cima. A força disso é aleatória, ficando entre 0 e 800 unidades.
-
-Arquivos:
-- [game/server/entities/NPCs/CBaseMonster.combat.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/entities/NPCs/CBaseMonster.combat.cpp).
 </p></details>
 
 <!-- ################# -->
@@ -429,6 +411,7 @@ Controle da cor:
 - Não é possível usar a cor amarela nas mensagens de função.
 
 Arquivos:
+- [game/client/ui/vgui/vgui_SpectatorPanel.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/client/ui/vgui/vgui_SpectatorPanel.cpp);
 - [game/server/client.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/client.cpp);
 - [game/client/ui/hud/CHudSayText.h](https://github.com/Xalalau/H3LEnhanced/blob/master/game/client/ui/hud/CHudSayText.h);
 - [game/client/ui/hud/CHudSayText.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/client/ui/hud/CHudSayText.cpp).
@@ -465,7 +448,7 @@ Arquivos:
 
 <!-- ################# -->
 <details>
-<summary>Traduções para Português brasileiro</summary><p>
+<summary><s>Traduções para Português brasileiro</s></summary><p>
 <br/><i>Infelizmente muitas frases importantes estão escritas em Inglês no meio do código fonte...</i>
 
 Modificações:
