@@ -40,6 +40,7 @@ Fique à vontade para ler e explorar essa hu3ragem!
 
 - [Estrutura do cvar_t alterada](https://github.com/Xalalau/H3LEnhanced/blob/master/common/cvardef.h)
 - [Jogo preparado para processar sangue negativo](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/entities/CBaseEntity.server.cpp)
+- [Armadura máxima ajustada para 666](https://github.com/Xalalau/H3LEnhanced/commit/418679f44c5cbd90ad975d526d4421b41c351ee3)
 <!-- ################# -->
 <details>
 <summary>Deploy automático, build e pastas personalizados</summary><p>
@@ -100,22 +101,21 @@ Arquivos:
 <!-- ############################################################ -->
 ## Consertos no Half-Life 1
 
-- [Armadura máxima estava hardcoded - Ajustada para 666](https://github.com/Xalalau/H3LEnhanced/commit/418679f44c5cbd90ad975d526d4421b41c351ee3)
 - [Conserto de um bug na movimentação do jogador](https://github.com/Xalalau/H3LEnhanced/commit/045142036de8cdb47cb5e59a3fa2ff1e6c478fe4)
 - [Flag GAG não funcionava nos cientistas](https://github.com/Xalalau/H3LEnhanced/commit/009dec37b62a62e5803ccfe25b13e071be760fe5)
 - [O monstermaker não contava corretamente os NPCs mortos](https://github.com/Xalalau/H3LEnhanced/commit/8f8ebf3a49be23f4559fdd0f0b0879ef632cf299)
 
 <!-- ############################################################ -->
 <!-- ############################################################ -->
-## Funções
+## Utilidades
 
 <!-- ################# -->
 <details>
-<summary>bool CBasePlayer::HasAnyAmmo()</summary><p>
-<br/><i>Batida da polícia.</i>
+<summary>Verificar se um jogador possui qualquer munição</summary><p>
+<br/><i>Isso é necessário para desarmar totalmente o jogador em algumas partes.</i>
 
 Modificações:
-- Verifica se o jogador possui munição em alguma arma.
+- bool CBasePlayer::HasAnyAmmo();
 
 Retorno:
 - true = possui alguma munição;
@@ -140,11 +140,11 @@ Arquivos:
 
 ################# -->
 <details>
-<summary>int UTIL_GetRandomPLayerID()</summary><p>
+<summary>Selecionar jogadores aleatoriamente</summary><p>
 <br/><i>Uma forma segura e global de pegar jogadores aleatoriamente.</i>
 
 Modificações:
-- A descrição já diz tudo.
+int UTIL_GetRandomPLayerID();
 
 Arquivos:
 - [game/server/util.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/util.cpp).
@@ -152,11 +152,11 @@ Arquivos:
 
 <!-- ################# -->
 <details>
-<summary>void hu3_mensagem( char string[], int opcao )</summary><p>
-<br/><i>Feita para imprimir mensagens usando comandos menos bizarros.</i>
+<summary>Imprimir mensagens com códigos menos bizarros</summary><p>
+<br/><i>Facilita a impressão de mensagens client-side no console, chat ou meio da tela.</i>
 
 Modificações:
-- Facilita a impressão de mensagens client-side no console, chat ou meio da tela.
+- void hu3_mensagem( char string[], int opcao )
 
 Arquivos:
 - [game/client/ui/hud/CHudTextMessage.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/client/ui/hud/CHudTextMessage.cpp);
@@ -340,7 +340,7 @@ Arquivos (explicados, devido a complexidade desse sistema):
 
 <!-- ################# -->
 <details>
-<summary>Física de combate e de tripas cagados</summary><p>
+<summary>Efeitos de danos e gore</summary><p>
 <br/><i>As tripas voam enlouquecidamente pelo mapa cagando tudo de sangue..</i>
 
 Modificações:
