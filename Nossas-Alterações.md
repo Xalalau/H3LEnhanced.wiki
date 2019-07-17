@@ -24,6 +24,7 @@ Aqui nós estamos agrupando nossas alterações sob títulos como "NPCs", "Coman
 Fique à vontade para ler e explorar essa hu3ragem!
 </div>
 
+<b>NOTA: Remover citações a XML. Não usaremos isso mais. Também remover Xerces dos requisitos e recomendar VC 2015. Parei no modo cooperativo (lembrar do switch).</b> - Xala
 ---
 
 <!-- ############################################################ -->
@@ -339,7 +340,7 @@ Arquivos (explicados, devido a complexidade desse sistema):
 
 <!-- ################# -->
 <details>
-<summary>Física de combate e de tripas cagadas</summary><p>
+<summary>Física de combate e de tripas cagados</summary><p>
 <br/><i>As tripas voam enlouquecidamente pelo mapa cagando tudo de sangue..</i>
 
 Modificações:
