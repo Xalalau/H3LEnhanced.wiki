@@ -664,7 +664,9 @@ Arquivos:
 - [game/client/ui/hud/CHudAmmo.h](https://github.com/Xalalau/H3LEnhanced/blob/master/game/client/ui/hud/CHudAmmo.h);
 - [game/server/Decals.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/Decals.cpp);
 - [game/shared/entities/weapons/CKnife.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/shared/entities/weapons/CKnife.cpp);
-- [game/shared/entities/weapons/CKnife.h](https://github.com/Xalalau/H3LEnhanced/blob/master/game/shared/entities/weapons/CKnife.h).
+- [game/shared/entities/weapons/CKnife.h](https://github.com/Xalalau/H3LEnhanced/blob/master/game/shared/entities/weapons/CKnife.h);
+- [game/server/UserMessages.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/UserMessages.cpp);
+- [game/server/UserMessages.h](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/UserMessages.h).
 </p></details>
 
 <!-- ################# -->
