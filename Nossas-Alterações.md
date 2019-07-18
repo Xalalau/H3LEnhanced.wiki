@@ -24,7 +24,7 @@ Aqui nós estamos agrupando nossas alterações sob títulos como "NPCs", "Coman
 Fique à vontade para ler e explorar essa hu3ragem!
 </div>
 
-<b>NOTA: Remover citações a XML pq não usaremos mais isso! Também remover Xerces dos requisitos e recomendar VC 2015. Pulei o modo cooperativo (lembrar do switch) e parei em beam na branch "novo". Todas as armas e HUD foram 100% portados (falta a lanterna)</b> - Xala
+<b>NOTA: Remover citações a XML pq não usaremos mais isso! Também remover Xerces dos requisitos e recomendar VC 2015. Pulei o modo cooperativo (lembrar do switch) e parei em beam na branch "novo". Todas as armas e HUD foram 100% portados</b> - Xala
 ---
 
 <!-- ############################################################ -->
@@ -420,8 +420,8 @@ Arquivos:
 
 <!-- ################# -->
 <details>
-<summary>HUD do hu3-suit</summary><p>
-<br/><i>O visor do hu3-suit jamais poderia ser igual ao do hev-suit!</i>
+<summary>HUD do Hu3 Suit</summary><p>
+<br/><i>O visor do Hu3 Suit jamais poderia ser igual ao do hev-suit!</i>
 
 Modificações:
 - Adicionado cores branca, um tico cinza e cinza;
