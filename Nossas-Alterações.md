@@ -687,7 +687,8 @@ Arquivos:
 <br/><i>Arma ainda indefinida.</i>
 
 modificações:
-- Suporte a mira em terceira pessoa.
+- Suporte a mira em terceira pessoa;
+- Precisão melhorara em 2x no multiplayer e 3x no singleplayer.
 
 Arquivos:
 - [game/shared/entities/weapons/CMP5.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/shared/entities/weapons/CMP5.cpp).
