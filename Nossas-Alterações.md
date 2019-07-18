@@ -780,6 +780,7 @@ Modificações:
 - Utilização de modelo um extra para bom suporte ao modo world.
 
 Arquivos:
+- [game/server/entities/weapons/CTripmineGrenade.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/entities/weapons/CTripmineGrenade.cpp);
 - [game/shared/entities/weapons/CTripmine.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/shared/entities/weapons/CTripmine.cpp).
 </p></details>
 
