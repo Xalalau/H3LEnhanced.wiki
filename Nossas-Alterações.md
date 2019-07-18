@@ -24,7 +24,7 @@ Aqui nós estamos agrupando nossas alterações sob títulos como "NPCs", "Coman
 Fique à vontade para ler e explorar essa hu3ragem!
 </div>
 
-<b>NOTA: Remover citações a XML pq não usaremos mais isso! Também remover Xerces dos requisitos e recomendar VC 2015. Pulei o modo cooperativo (lembrar do switch) e parei em beam na branch "novo". Todas as armas e HUD foram 100% portados</b> - Xala
+<b>NOTA: Remover citações a XML pq não usaremos mais isso! Também remover Xerces dos requisitos e recomendar VC 2015. Pulei o modo cooperativo (lembrar do switch) e parei em trigger_weapon_condition na branch "novo". Todas as armas e HUD foram 100% portados</b> - Xala
 ---
 
 <!-- ############################################################ -->
@@ -41,6 +41,7 @@ Fique à vontade para ler e explorar essa hu3ragem!
 - [Estrutura do cvar_t alterada](https://github.com/Xalalau/H3LEnhanced/blob/master/common/cvardef.h)
 - [Jogo preparado para processar sangue negativo](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/entities/CBaseEntity.server.cpp)
 - [Armadura máxima ajustada para 666](https://github.com/Xalalau/H3LEnhanced/commit/418679f44c5cbd90ad975d526d4421b41c351ee3)
+- [Vida máxima ajustada para 169](https://github.com/Xalalau/H3LEnhanced/commit/d54c949a356400522626cbb096abd22bdd8efda9)
 <!-- ################# -->
 <details>
 <summary>Deploy automático, build e pastas personalizados</summary><p>
@@ -148,6 +149,7 @@ int UTIL_GetRandomPLayerID();
 
 Arquivos:
 - [game/server/util.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/util.cpp).
+- [game/server/util.h](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/util.h).
 </p></details>
 
 <!-- ################# -->
@@ -861,21 +863,6 @@ Mudanças:
 
 Arquivos:
 - [game/server/entities/effects/CItemSoda.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/entities/effects/CItemSoda.cpp).
-</p></details>
-
-<!-- ################# -->
-<details>
-<summary>item_suit</summary><p>
-<br/><i>Vulgo Hu3-Suit: o melhor uniforme de futebol interdimensional que existe!</i>
-
-Modificações:
-- Armadura máxima alterada para 666;
-- Sangue máximo do jogador aumentado para 169.
-
-Arquivos:
-- [game/server/entities/items/CRecharge.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/entities/items/CRecharge.cpp);
-- [game/shared/WeaponsConst.h](https://github.com/Xalalau/H3LEnhanced/blob/master/game/shared/WeaponsConst.h);
-- [game/server/entities/player/CBasePlayer.server.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/entities/player/CBasePlayer.server.cpp).
 </p></details>
 
 <!-- ################# -->
