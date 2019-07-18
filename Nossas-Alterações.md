@@ -229,6 +229,7 @@ Arquivos:
 - [game/client/ui/hud/CHudAmmo.h](https://github.com/Xalalau/H3LEnhanced/blob/master/game/client/ui/hud/CHudAmmo.h);
 - [game/server/CServerGameInterface.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/CServerGameInterface.cpp);
 - [game/shared/entities/player/CBasePlayer.h](https://github.com/Xalalau/H3LEnhanced/blob/master/game/shared/entities/player/CBasePlayer.h);
+- [game/shared/entities/player/CBasePlayer.server.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/shared/entities/player/CBasePlayer.server.cpp);
 - [game/shared/entities/weapons/CBasePlayerWeapon.shared.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/shared/entities/weapons/CBasePlayerWeapon.shared.cpp);
 - [game/shared/entities/weapons/CBarnacleGrapple.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/shared/entities/weapons/CBarnacleGrapple.cpp);
 - [game/shared/entities/weapons/CBarnacleGrapple.h](https://github.com/Xalalau/H3LEnhanced/blob/master/game/shared/entities/weapons/CBarnacleGrapple.h);
@@ -818,7 +819,7 @@ Arquivos:
 <br/><i>Unidade de Parede do SUS - O governo não cuida de você só na vida real, ele cuida de você no Hu3-Life também!</i>
 
 Modificações:
-- Causa 7 pontos de dano no jogador a cada pulso até que o HP chegue a 1 ou não tenha mais carga no aparelho, portanto essa entidade ferra com o jogador mas não mata ele.
+- Causa entre 7 pontos de cura ou dano no jogador a cada pulso até que não tenha mais carga no aparelho, mas sem nunca deixar a vida ficar abaixo de 1.
 
 Arquivos:
 - [game/server/entities/items/CWallHealth.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/entities/items/CWallHealth.cpp).
