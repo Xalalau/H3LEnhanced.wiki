@@ -24,7 +24,7 @@ Aqui nós estamos agrupando nossas alterações sob títulos como "NPCs", "Coman
 Fique à vontade para ler e explorar essa hu3ragem!
 </div>
 
-<b>NOTA: Remover citações a XML pq não usaremos mais isso! Também remover Xerces dos requisitos e recomendar VC 2015. Pulei o modo cooperativo (lembrar do switch) e parei em weapon_gauss.</b> - Xala
+<b>NOTA: Remover citações a XML pq não usaremos mais isso! Também remover Xerces dos requisitos e recomendar VC 2015. Pulei o modo cooperativo (lembrar do switch) e parei em beam.</b> - Xala
 ---
 
 <!-- ############################################################ -->
