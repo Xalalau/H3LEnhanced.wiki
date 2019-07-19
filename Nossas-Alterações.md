@@ -316,7 +316,7 @@ Arquivos (explicados, devido a complexidade desse sistema):
    - A seleção original do modo coop foi modificada para suportar nossos códigos.
 - [game/server/entities/NPCs/CRoach.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/entities/NPCs/CRoach.cpp):
    - Uma chamada de GetLightLevel() estava crashando o modo coop e por isso foi bloqueada.
-- [game/shared/entities/CWorld.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/shared/entities/CWorld.cpp):
+- [game/server/entities/CWorld.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/entities/CWorld.cpp):
    - Precache do sprite do changelevel.
 - [game/server/CGlobalState.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/CGlobalState.cpp):
    - Desativei o keyvalue "globalname".
