@@ -55,7 +55,6 @@ Arquivos:
 - [appveyor_install_dependencies.ps1](https://github.com/Xalalau/H3LEnhanced/blob/master/appveyor_install_dependencies.ps1);
 - [.travis.yml](https://github.com/Xalalau/H3LEnhanced/blob/master/.travis.yml);
 - [travis_install_dependencies.sh](https://github.com/Xalalau/H3LEnhanced/blob/master/travis_install_dependencies.sh);
-- [CMakeLists.txt](https://github.com/Xalalau/H3LEnhanced/blob/master/CMakeLists.txt);
 - [cmake/FindSDL2.cmake](https://github.com/Xalalau/H3LEnhanced/blob/master/cmake/FindSDL2.cmake).
 </p></details>
 
