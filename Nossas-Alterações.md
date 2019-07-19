@@ -314,7 +314,7 @@ Arquivos (explicados, devido a complexidade desse sistema):
 - [game/server/gamerules/GameRules.h](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/gamerules/GameRules.h); e
 - [game/server/gamerules/GameRules.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/gamerules/GameRules.cpp):
    - A seleção original do modo coop foi modificada para suportar nossos códigos.
-- [game/shared/entities/NPCs/CRoach.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/shared/entities/NPCs/CRoach.cpp):
+- [game/server/entities/NPCs/CRoach.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/entities/NPCs/CRoach.cpp):
    - Uma chamada de GetLightLevel() estava crashando o modo coop e por isso foi bloqueada.
 - [game/shared/entities/CWorld.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/shared/entities/CWorld.cpp):
    - Precache do sprite do changelevel.
