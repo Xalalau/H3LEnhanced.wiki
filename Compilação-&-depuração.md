@@ -21,6 +21,8 @@ Contudo, recomendamos fortemente que você siga as nossas explicações, pois el
 
 1. Usar versões diferentes do HL ou da GoldSource (como WON, Xash3D, NGHL, "pre-SteamPipe 2013 update" ou LAN/"Non-Steam") provavelmente resultará em crashs e bugs. Se você deseja compilar nosso código para uma dessas bases, tirando a pirata, terá que esperar ou se virar. Veja mais detalhes [aqui](https://github.com/SamVanheer/HLEnhanced/wiki/Compiling);
 
+1. Recomendamos o Visual Studio Community <b>2015</b> no Windows! Ele funciona bem. Mas também testamos o 2017 com sucesso (até dar pau no meu PC - Xalalau) e aparentemente é possível criar o projeto para o 2019 usando uma versão mais recente do CMake.
+
 ----
 
 # Windows
