@@ -23,8 +23,6 @@ Aqui nós estamos agrupando nossas alterações sob títulos como "NPCs", "Coman
 <br/>
 Fique à vontade para ler e explorar essa hu3ragem!
 </div>
-
-<b>NOTA: Remover citações a XML pq não usaremos mais isso! Também remover Xerces dos requisitos e recomendar VC 2015. Pulei o modo cooperativo (lembrar do switch) e parei em bope_aereo na branch "novo". Todas as armas e HUD foram 100% portados</b> - Xala
 ---
 
 <!-- ############################################################ -->
@@ -289,7 +287,7 @@ Funcionamento do changelevel:
 - A troca de nível pode ser feita manualmente executando o comando "changelevel", mas ele por si só não mantém as armas e itens dos jogadores e portanto só é útil em locais onde estes se encontram sem suit e vazios;
 - O posicionamento do sprite de changelevel normalmente é feito na origem dos info_landmark do mapa, mas se houver algum info_target de mesmo targetname de um info_landmark então o sprite vai na origem desse. Isso é útil para informar corretamente a posição de um trigger_changelevel, que pode não bater com a de um info_landmark.
 
-Comandos (usamos nos arquivos .xml dos mapas):
+Comandos (usamos nos arquivos .txt dos mapas):
 
 - ```coop_remove "entidadeA;EntidadeB;Assimpordiante"``` = Remove entidades de targetname escolhidos no modo cooperativo;
 - ```sp_remove "entidadeA;EntidadeB;Assimpordiante"``` = Remove entidades de targetname escolhidos no singleplayer;
@@ -462,10 +460,10 @@ Arquivos:
 <br/><i>Infelizmente muitas frases importantes estão escritas em Inglês no meio do código fonte...</i>
 
 Modificações:
-- **Esse item é um rascunho**! A ideia é expor os textos em arquivos XML no futuro.
+- **Esse item é um rascunho**! A ideia é expor os textos em arquivos de fácil acesso, tirar do hardcoded!
 
 Arquivos:
-- [game/server/CServerGameInterface.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/CServerGameInterface.cpp).
+- [game/server/CServerGameInterface.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/CServerGameInterface.cpp). (desfeito)
 </p></details>
 
 <!-- ############################################################ -->
