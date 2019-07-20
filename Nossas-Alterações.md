@@ -331,6 +331,13 @@ Arquivos (explicados, devido a complexidade desse sistema):
 - [game/shared/entities/weapons/CKnife.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/shared/entities/weapons/CKnife.cpp); e
 - [game/shared/entities/weapons/CKnife.h](https://github.com/Xalalau/H3LEnhanced/blob/master/game/shared/entities/weapons/CKnife.h)
    - No cooperativo a latinha não salva o sprite selecionado após um changelevel.
+- [game/shared/entities/player/CBasePlayer.h](https://github.com/Xalalau/H3LEnhanced/blob/master/game/shared/entities/player/CBasePlayer.h);
+   - Mudança na declaração de GiveNamedItem;
+- [game/server/entities/player/CBasePlayer.weapons.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/entities/player/CBasePlayer.weapons.cpp);
+   - Mudança na declaração de GiveNamedItem;
+   - Gambiarra no processamento de munição.
+- [game/server/Server.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/Server.cpp);
+   - Declaração dos comandos de console.
 - [game/server/entities/triggers/CBaseTrigger.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/entities/triggers/CBaseTrigger.cpp); e
 - [game/server/entities/triggers/CBaseTrigger.h](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/entities/triggers/CBaseTrigger.h):
    - Tratamento especial a teletransportes que precisam carregar todos os jogadores de uma vez. Esses arquivos processam o comando "teleport_all_in_coop".
