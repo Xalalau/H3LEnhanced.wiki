@@ -544,21 +544,22 @@ Modificações:
    - Sons de defeitos.
 - Tiro secundário:
    - Joga a arma fora pois ela meio que é inútil;
-   - Quando a arma cai no chão ela vira um saco de lixo;
    - Armas descartadas mantêm suas qualidades e a munições em cartucho.
 - Tiro primário:
    - O primeiro tiro define uma qualidade aleatória;
    - 3% a 17% de chance da arma travar e não atirar mais até que o jogador a recarregue;
    - 1% a 9% de chance da arma quebrar (com efeitos). Fica o modelo dela quebrada no chão;
    - 1% a 8% de chance da arma estragar sozinha toda a munição (com efeitos).
-- Chances constantes:
-   - Entre 4 e 7 segundos tem entre 10% e 30% de chance da arma atirar sozinha. Leva 12 segundos para isso começar a rodar inicialmente. 30% de chance de levar dano de 1 a 5 por estilhaços (causa efeitos);
 - Quantidade de balas atiradas (convertendo a qualidade de 1 a 9 para de 0% e 100%):
    - até 25%, inclusive: 1 bala;
    - entre 25% e 50%, inclusive: 1 ou 2 balas;
    - entre 50% e 75%, inclusive: de 1 a 4 balas;
    - entre 75% e 100%, inclusive: de 2 a 7 balas.
-- Qualidades baixas desviam mais o ângulo de tiro do que as altas, portanto erram mais os alvos. É difícil dizer exatamente o quanto a arma é ruim nessa parte porque existem bugs no HL nela, mas tudo funciona bem o suficiente para o Hu3-Life.
+- Precisão:
+   - Qualidades baixas desviam mais o ângulo de tiro do que as altas, portanto erram mais os alvos;
+   - É difícil dizer exatamente o quanto a arma é ruim nessa parte porque existem bugs no HL aqui, mas tudo funciona bem o suficiente para o Hu3-Life.
+- Chances constantes:
+   - Entre 4 e 7 segundos tem entre 3% e 13% de chance da arma atirar sozinha. Leva 12 segundos para isso começar a rodar inicialmente. 30% de chance de levar dano de 1 a 5 por estilhaços (causa efeitos).
 
 Comandos (auxiliares, sem efeitos se usados manualmente):
 - ```hu3_touros_qualidade_inicial``` =  Sincronida da qualidade inicial;
