@@ -559,7 +559,7 @@ Modificações:
    - Qualidades baixas desviam mais o ângulo de tiro do que as altas, portanto erram mais os alvos;
    - É difícil dizer exatamente o quanto a arma é ruim nessa parte porque existem bugs no HL aqui, mas tudo funciona bem o suficiente para o Hu3-Life.
 - Chances constantes:
-   - Entre 4 e 7 segundos tem entre 3% e 13% de chance da arma atirar sozinha. Leva 12 segundos para isso começar a rodar inicialmente. 30% de chance de levar dano de 1 a 5 por estilhaços (causa efeitos).
+   - Entre 4 e 7 segundos tem entre 3% e 13% de chance da arma atirar sozinha. Leva 12 segundos para isso começar a rodar inicialmente. 30% de chance de levar dano de 1 a 5 por estilhaços (causa efeitos). Nota: essa função causa pequenos erros de sincronia nas balas, mas que são resolvidos logos no jogo. Como o efeito é interessante e a arma bem zoada, ele não foi desativado, mas reduzimos bastante sua probabilidade.
 
 Comandos (auxiliares, sem efeitos se usados manualmente):
 - ```hu3_touros_qualidade_inicial``` =  Sincronida da qualidade inicial;
