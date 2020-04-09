@@ -550,7 +550,7 @@ Modificações:
    - 3% a 17% de chance da arma travar e não atirar mais até que o jogador a recarregue;
    - 1% a 9% de chance da arma quebrar (com efeitos). Fica o modelo dela quebrada no chão;
    - 1% a 8% de chance da arma estragar sozinha toda a munição (com efeitos).
-- Quantidade de balas atiradas (convertendo a qualidade de 1 a 9 para de 0% e 100%):
+- Quantidade de balas atiradas (convertendo a qualidade de 1 a 9 para de 0.0 a 1.0):
    - até 25%, inclusive: 1 bala;
    - entre 25% e 50%, inclusive: 1 ou 2 balas;
    - entre 50% e 75%, inclusive: de 1 a 4 balas;
