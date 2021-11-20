@@ -25,7 +25,7 @@ Contudo, recomendamos fortemente que você siga as nossas explicações, pois el
 ## 1. Baixe e instale a IDE
 
 <details>
-<summary>Você vai precisar do [Visual Studio 2022 Community Edition](https://www.visualstudio.com/downloads/) com o suporte a aplicações em desktop rodando em C++ habilitado. Se quiser, pode usar também as versões 2015 ou 2017 (não chegamos a compilar com sucesso no 2019).</summary>
+<summary>Você vai precisar do <a href="https://www.visualstudio.com/downloads/">Visual Studio 2022 Community Edition</a> com o suporte a aplicações em desktop rodando em C++ habilitado. Se quiser, pode usar também as versões 2015 ou 2017 (não chegamos a compilar com sucesso no 2019).</summary>
 <a href="https://user-images.githubusercontent.com/5098527/142715849-3ac236ba-ae4b-4fab-bc85-2286c639b2d9.png"><img src="https://user-images.githubusercontent.com/5098527/142715849-3ac236ba-ae4b-4fab-bc85-2286c639b2d9.png"/></a>
 </details>
 
