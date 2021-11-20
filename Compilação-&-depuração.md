@@ -5,13 +5,13 @@ Todos os símbolos de seta (▶) são clicáveis e mostram ou escondem conteúdo
 Para mais detalhes, veja as instruções no repositório upstream:
 [https://github.com/SamVanheer/HLEnhanced/wiki/Compiling](https://github.com/SamVanheer/HLEnhanced/wiki/Compiling)
 
-Contudo, recomendamos fortemente que você siga as nossas explicações, pois elas são *exageradamente* passo-a-passo (e em Português).
+Contudo, recomendamos fortemente que você siga as nossas explicações, pois elas são adaptadas ao nosso uso.
 
 # Requisitos
 
 - [Half-Life 1](http://store.steampowered.com/app/70/) comprado e instalado no Steam;
 - [Hu3-Life_GitHub](https://github.com/xalalau/H3LEnhanced/wiki/Downloads-~--Testes) extraído e posicionado dentro do HL1;
-- [CMake](https://cmake.org/) 3.11.4 ou superior instalado;
+- [CMake](https://cmake.org/) (A versão 3.22 roda bem);
 - [H3LEnhanced](https://github.com/xalalau/H3LEnhanced) baixado, extraído e renomeado para Hu3-Life.
 
 # Considerações
@@ -20,102 +20,81 @@ Contudo, recomendamos fortemente que você siga as nossas explicações, pois el
 
 1. Usar versões diferentes do HL ou da GoldSource (como WON, Xash3D, NGHL, "pre-SteamPipe 2013 update" ou LAN/"Non-Steam") provavelmente resultará em crashs e bugs. Se você deseja compilar nosso código para uma dessas bases, tirando a pirata, terá que esperar ou se virar. Veja mais detalhes [aqui](https://github.com/SamVanheer/HLEnhanced/wiki/Compiling);
 
-1. Recomendamos o Visual Studio Community <b>2015</b> no Windows! Ele funciona bem. Mas também testamos o 2017 com sucesso (até dar pau no meu PC - Xalalau) e aparentemente é possível criar o projeto para o 2019 usando uma versão mais recente do CMake.
-
 ----
 
-# Windows
+# Windows 10
 
-## 1. Vamos usar o Visual Studio Community Edition
+## 1. Baixe e instale a IDE
 
-<details>
-<summary><i># Clique aqui para ver a interface.<i></summary>
-<a href="http://i.imgur.com/08dx64P.jpg"><img src="http://i.imgur.com/08dx64P.jpg"/></a>
-</details>
-<br/>
-
-Baixe e instale o [Visual Studio Community Edition](https://www.visualstudio.com/downloads/) versão 2015 ou 2017, levando em com conta que:
-
-<details>
-<summary>Se você escolher a 2015, vá no modo avançado e marque a opção "Visual C++";</summary>
-<a href="http://i.imgur.com/0ClYwb0.jpg"><img src="http://i.imgur.com/0ClYwb0.jpg"/></a>
-</details>
-
-<details>
-<summary>Se for com a 2017, ative "Desenvolvimento para desktop com C++" e tenha certeza de que a opção "Ferramentas do Visual C++ para CMake" está selecionada.</summary>
-<a href="http://i.imgur.com/FtLcIlu.jpg"><img src="http://i.imgur.com/FtLcIlu.jpg"/></a>
-</details>
+Você vai precisar do [Visual Studio 2022 Community Edition](https://www.visualstudio.com/downloads/) com o suporte a aplicações em desktop rodando em C++ habilitado. Se quiser, pode usar também as versões 2015 ou 2017 (não chegamos a compilar com sucesso no 2019).
 
 ## 2. Configurando o projeto com CMake
 
-<details>
-<summary><i># Clique aqui para ver o resultado final.<i></summary>
-<a href="https://i.imgur.com/k6XXjLc.png"><img src="https://i.imgur.com/k6XXjLc.png"/></a>
-</details>
-<br/>
+Siga o passo a passo:
+
 <details>
 <summary>1. Digite o diretório do mod, indique a pasta do projeto e aperte "Configure";</summary>
-<a href="http://i.imgur.com/ckCXUKV.jpg"><img src="http://i.imgur.com/ckCXUKV.jpg"/></a>
+<a href="https://user-images.githubusercontent.com/5098527/142713209-c5610758-a2fa-49e4-a7c9-695e9dd7a642.png"><img src="https://user-images.githubusercontent.com/5098527/142713209-c5610758-a2fa-49e4-a7c9-695e9dd7a642.png"/></a>
 </details>
 
 <details>
-<summary>2. Vamos escolher "Visual Studio 15 2017" ou "Visual Studio 14 2015" para gerador do projeto e marcar "Use default native compilers". Vai aparecer uma janela de erro;</summary>
-<a href="https://i.imgur.com/2tXGmdZ.png"><img src="https://i.imgur.com/2tXGmdZ.png"/></a>
-<a href="http://i.imgur.com/y7uOfVh.jpg"><img src="http://i.imgur.com/y7uOfVh.jpg"/></a>
+<summary>2. Vamos escolher "Visual Studio 17 2022" (ou "15 2017", "14 2015") para o gerador do projeto e marcar "Use default native compilers" no primeiro radio button. Aperte "Finish", irá aparecer uma janela de erro;</summary>
+<a href="https://user-images.githubusercontent.com/5098527/142713244-1c35ed16-b409-4de8-906e-a08027b6f5a8.png"><img src="https://user-images.githubusercontent.com/5098527/142713244-1c35ed16-b409-4de8-906e-a08027b6f5a8.png"/></a>
+
+<a href="https://user-images.githubusercontent.com/5098527/142713330-5d7996bc-9aa4-4f2e-95ab-d7461eba8195.png"><img src="https://user-images.githubusercontent.com/5098527/142713330-5d7996bc-9aa4-4f2e-95ab-d7461eba8195.png"/></a>
 </details>
 
 <details>
-<summary>3. Coloque a pasta common do seu Steam no campo "STEAM_COMMON" e aperte "Configure". Vai aparecer outra janela de erro;</summary>
-<a href="http://i.imgur.com/jyhu0nC.jpg"><img src="http://i.imgur.com/jyhu0nC.jpg"/></a>
-<a href="http://i.imgur.com/QqcJOiP.jpg"><img src="http://i.imgur.com/QqcJOiP.jpg"/></a>
+<summary>3. Coloque a pasta common do seu Steam no campo "STEAM_COMMON" e aperte "Configure". Vão aparecer mais opções para configurar;</summary>
+<a href="https://user-images.githubusercontent.com/5098527/142713459-e53df1f8-a890-43f4-8e4e-b34de26e4f41.png"><img src="https://user-images.githubusercontent.com/5098527/142713459-e53df1f8-a890-43f4-8e4e-b34de26e4f41.png"/></a>
+
+<a href="https://user-images.githubusercontent.com/5098527/142713496-e4284277-f19b-4745-b570-0680faeafee0.png"><img src="https://user-images.githubusercontent.com/5098527/142713496-e4284277-f19b-4745-b570-0680faeafee0.png"/></a>
 </details>
 
 <details>
-<summary>4. Faça as seguintes alterações e aperte "Configure" 2 vezes:<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;[x] "USE_OPFOR" -------> Libera as entidades do Opposing Force, como armas;<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;[&nbsp;&nbsp;] "USE_VGUI2" -------> Permite animar o HUD.
+<summary>4. Marque "USE_OPFOR", aperte "Configure" e "Generate". Pronto!<br/>
 </summary>
-<a href="https://i.imgur.com/taRdvJm.png"><img src="https://i.imgur.com/taRdvJm.png"/></a>
+<a href="https://user-images.githubusercontent.com/5098527/142713603-e4bfff95-18a5-419c-832a-385a3af978f0.png"><img src="https://user-images.githubusercontent.com/5098527/142713603-e4bfff95-18a5-419c-832a-385a3af978f0.png"/></a>
 </details>
-<br/>
-Aperte "Generate".
 
 ## 3. Compilando
 
 <details>
 <summary>1. Para abrir o projeto, acesse a pasta dele e clique no arquivo H3LEnhanced.sln;</summary>
-<a href="https://i.imgur.com/7HS1Pv4.png"><img src="https://i.imgur.com/7HS1Pv4.png"/></a>
+<a href="https://user-images.githubusercontent.com/5098527/142713916-73be83c1-f314-44b3-a0f1-584f8a4b5c39.png"><img src="https://user-images.githubusercontent.com/5098527/142713916-73be83c1-f314-44b3-a0f1-584f8a4b5c39.png"/></a>
 </details>
 
 <details>
-<summary>2. Mande compilar em modo "Release" para gerar arquivos de usuário final ou "Debug" para arquivos depuráveis. Você também pode clicar em um item no explorador da solução e mandar compilar só ele.</summary>
-<a href="https://i.imgur.com/b6v9Pl9.png"><img src="https://i.imgur.com/b6v9Pl9.png"/></a>
-<a href="https://i.imgur.com/kqkWP72.png"><img src="https://i.imgur.com/kqkWP72.png"/></a>
+<summary>2. Selecione a configuração de "Debug", a princípio, e sempre tenha como plataforma o "Win32" (adicione essa opção se ela não estiver disponível).</summary>
+<a href="https://user-images.githubusercontent.com/5098527/142713942-b6d7177b-7603-4d4b-9567-292e5226f880.png"><img src="https://user-images.githubusercontent.com/5098527/142713942-b6d7177b-7603-4d4b-9567-292e5226f880.png"/></a>
 </details>
 
 <details>
-<summary><b>Nota:</b> Use a aba "Team Explorer" para gerir o Git, ela fica do lado do explorador da solução;</summary>
-<a href="https://i.imgur.com/4J309vy.png"><img src="https://i.imgur.com/4J309vy.png"/></a>
+<summary>3. Compile.</summary>
+<a href="https://user-images.githubusercontent.com/5098527/142714043-d8a1ee13-65c6-4bc6-a087-0309d19b62ef.png"><img src="https://user-images.githubusercontent.com/5098527/142714043-d8a1ee13-65c6-4bc6-a087-0309d19b62ef.png"/></a>
 </details>
 
 ## 4. Depurando
 
 <details>
-<summary>1. Marque o modo "debug";</summary>
-<a href="http://i.imgur.com/Gndk46a.png"><img src="http://i.imgur.com/Gndk46a.png"/></a>
+<summary>1. Obviamente, certifique-se de que a solução está configurada como "Debug";</summary>
+<a href="https://user-images.githubusercontent.com/5098527/142713942-b6d7177b-7603-4d4b-9567-292e5226f880.png"><img src="https://user-images.githubusercontent.com/5098527/142713942-b6d7177b-7603-4d4b-9567-292e5226f880.png"/></a>
 </details>
 
 <details>
-<summary>2. Clique com o botão direito do mouse em "client" no explorador da solução e selecione "Properties". Na aba "Debugging", acerte:<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;"commands" ------- "E:\SteamLibrary\steamapps\common\Half-Life\hl.exe";<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;"commands arguments" ------- "-game Hu3-Life -dev -console";<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;"working directory" ------- "E:\SteamLibrary\steamapps\common\Half-Life".
-</summary>
-<a href="http://i.imgur.com/naei2VR.png"><img src="http://i.imgur.com/naei2VR.png"/></a>
-
-<a href="http://i.imgur.com/oFaRh6o.png"><img src="http://i.imgur.com/oFaRh6o.png"/></a>
+<summary>2. Clique com o botão direito do mouse em "client" no explorador da solução e selecione "Properties".</summary>
+<a href="https://user-images.githubusercontent.com/5098527/142714176-6039faa1-c7d3-4f23-bb4a-cb7484c72ab8.png"><img src="https://user-images.githubusercontent.com/5098527/142714176-6039faa1-c7d3-4f23-bb4a-cb7484c72ab8.png"/></a>
 </details>
-&nbsp;&nbsp;&nbsp;&nbsp;3. Repita o passo anterior para o "hl", no explorador da solução;
+
+<details>
+<summary>2. Na aba "Debugging", configure os itens como demonstrado abaixo, e repita essa configuração no "hl", também no explorador da solução:<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;"commands" ------- "C:\Program Files (x86)\Steam\steamapps\common\Half-Life\hl.exe";<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;"commands arguments" ------- "-game Hu3-Life -dev -console";<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;"working directory" ------- "C:\Program Files (x86)\Steam\steamapps\common\Half-Life".
+</summary>
+<a href="https://user-images.githubusercontent.com/5098527/142714297-a5c3f14f-c2ab-4a4e-93d8-6f9e2f9f6cfb.png"><img src="https://user-images.githubusercontent.com/5098527/142714297-a5c3f14f-c2ab-4a4e-93d8-6f9e2f9f6cfb.png"/></a>
+</details>
+
 <details>
 <summary>4. Crie pontos de interrupção para pausar a execução e checar a memória. Visualmente eles são pontos vermelhos que marcamos logo ao lado das linhas. Clique aqui e veja a imagem;</summary>
 <a href="https://i.imgur.com/fesId6a.png"><img src="https://i.imgur.com/fesId6a.png"/></a>
