@@ -78,7 +78,7 @@ Siga o passo a passo clicando nas setas ``(▶)`` para ver screenshots:
 ## 4. Depurando
 
 <details>
-<summary>1. Obviamente, certifique-se de que a solução está configurada como "Debug";</summary>
+<summary>1. Certifique-se de que a solução está configurada como "Debug";</summary>
 <a href="https://user-images.githubusercontent.com/5098527/142713942-b6d7177b-7603-4d4b-9567-292e5226f880.png"><img src="https://user-images.githubusercontent.com/5098527/142713942-b6d7177b-7603-4d4b-9567-292e5226f880.png"/></a>
 </details>
 
@@ -88,7 +88,7 @@ Siga o passo a passo clicando nas setas ``(▶)`` para ver screenshots:
 </details>
 
 <details>
-<summary>2. Na aba "Debugging", configure os itens como demonstrado abaixo, e também no explorador da solução repita essa configuração no "hl";<br/>
+<summary>3. Na aba "Debugging", configure os itens como demonstrado abaixo, e também no explorador da solução repita essa configuração no "hl";<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;"commands" ------- "C:\Program Files (x86)\Steam\steamapps\common\Half-Life\hl.exe";<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;"commands arguments" ------- "-game Hu3-Life -dev -console";<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;"working directory" ------- "C:\Program Files (x86)\Steam\steamapps\common\Half-Life".
