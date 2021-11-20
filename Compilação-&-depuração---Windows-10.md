@@ -1,5 +1,3 @@
-Todos os símbolos de seta (▶) são clicáveis e mostram ou escondem conteúdo.
-
 # Instruções originais
 
 Para mais detalhes, veja as instruções no repositório upstream:
@@ -16,7 +14,7 @@ Contudo, recomendamos fortemente que você siga as nossas explicações, pois el
 
 # Considerações
 
-1. Utilizamos subpastas "...\H3LEnhanced\projects_*" para guardar os nossos projetos; o Git está configurado para ignorá-las. Sugerimos que você também utilize essa estrutura;
+1. Utilizamos subpastas "...\H3LEnhanced\projects_*" no repositório para armazenar os projetos; o Git está configurado para ignorá-las.
 
 1. Usar versões diferentes do HL ou da GoldSource (como WON, Xash3D, NGHL, "pre-SteamPipe 2013 update" ou LAN/"Non-Steam") provavelmente resultará em crashs e bugs. Se você deseja compilar nosso código para uma dessas bases, tirando a pirata, terá que esperar ou se virar. Veja mais detalhes [aqui](https://github.com/SamVanheer/HLEnhanced/wiki/Compiling);
 
@@ -30,7 +28,7 @@ Você vai precisar do [Visual Studio 2022 Community Edition](https://www.visuals
 
 ## 2. Configurando o projeto com CMake
 
-Siga o passo a passo clicando nas setas para ver screenshots:
+Siga o passo a passo clicando nas setas ``(▶)`` para ver screenshots:
 
 <details>
 <summary>1. Digite o diretório do repositório, indique a pasta do projeto e aperte "Configure";</summary>
