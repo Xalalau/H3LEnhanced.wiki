@@ -31,7 +31,7 @@ Acerca da usabilidade, as bibliotecas já estão funcionais! Vocês podem nos en
 
 Uma das razões de estarmos disponibilizando todo esse material é para que as pessoas possam testar as nossas modificações e nos ajudar a melhorá-las. Sintam-se à vontade para clonar o repositório, fazer edições, compilar, mandar mudanças, destruir e obliterar!
 
-~~Contudo, caso vocês achem bugs do HL1 ou HLEnhanced, [os reportem aqui](https://github.com/SamVanheer/HLEnhanced/issues), por favor. No repositório original os consertos de vocês serão redistribuídos por todos os forks, inclusive o nosso!~~ (O repositório oficial morreu, e sinceramente nós não vamos ficar corrigindo erros estranhos do HL1. Aqui tem uma coleção de 1600+ issues que a Valve não conserta: https://github.com/ValveSoftware/halflife/issues)
+~~Contudo, caso vocês achem bugs do HL1 ou HLEnhanced, [os reportem aqui](https://github.com/SamVanheer/HLEnhanced/issues), por favor. No repositório original os consertos de vocês serão redistribuídos por todos os forks, inclusive o nosso!~~ (O repositório oficial morreu! Sinceramente, nós não vamos ficar corrigindo erros estranhos do HL1 (Eu nem tenho tempo e capacidade pra isso ainda -Xala). Aqui tem uma coleção de 1600+ issues que a Valve não conserta: https://github.com/ValveSoftware/halflife/issues)
 
 É isso... Conheçam mais sobre o nosso trabalho no [Facebook](https://www.facebook.com/hu3lifeoficial/), [Moddb](http://www.moddb.com/mods/hu3-life), [Steam](https://steamcommunity.com/groups/Hu3-Life) e [Discord](https://discord.gg/aKHc9XQ).
 
