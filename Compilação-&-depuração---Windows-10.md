@@ -22,7 +22,7 @@ Contudo, recomendamos fortemente que você siga as nossas explicações, pois el
 
 ----
 
-# Windows 10
+# Instruções
 
 ## 1. Baixe e instale a IDE
 
@@ -30,16 +30,16 @@ Você vai precisar do [Visual Studio 2022 Community Edition](https://www.visuals
 
 ## 2. Configurando o projeto com CMake
 
-Siga o passo a passo:
+Siga o passo a passo clicando nas setas para ver screenshots:
 
 <details>
-<summary>1. Digite o diretório do mod, indique a pasta do projeto e aperte "Configure";</summary>
-<a href="https://user-images.githubusercontent.com/5098527/142713209-c5610758-a2fa-49e4-a7c9-695e9dd7a642.png"><img src="https://user-images.githubusercontent.com/5098527/142713209-c5610758-a2fa-49e4-a7c9-695e9dd7a642.png"/></a>
+<summary>1. Digite o diretório do repositório, indique a pasta do projeto e aperte "Configure";</summary>
+<a href="https://user-images.githubusercontent.com/5098527/142715500-be085267-fa42-47b8-b3e7-18bfecd6b1a7.png"><img src="https://user-images.githubusercontent.com/5098527/142715500-be085267-fa42-47b8-b3e7-18bfecd6b1a7.png"/></a>
 </details>
 
 <details>
-<summary>2. Vamos escolher "Visual Studio 17 2022" (ou "15 2017", "14 2015") para o gerador do projeto e marcar "Use default native compilers" no primeiro radio button. Aperte "Finish", irá aparecer uma janela de erro;</summary>
-<a href="https://user-images.githubusercontent.com/5098527/142713244-1c35ed16-b409-4de8-906e-a08027b6f5a8.png"><img src="https://user-images.githubusercontent.com/5098527/142713244-1c35ed16-b409-4de8-906e-a08027b6f5a8.png"/></a>
+<summary>2. Vamos escolher "Visual Studio 17 2022" (ou "15 2017", "14 2015") para o gerador do projeto, "win32" como plataforma opcional (só no VS2022) e marcar "Use default native compilers" no primeiro radio button. Aperte "Finish", irá aparecer uma janela de erro;</summary>
+<a href="https://user-images.githubusercontent.com/5098527/142714883-acd0715d-b1d3-4f3f-854d-9d6e556cb32e.png"><img src="https://user-images.githubusercontent.com/5098527/142714883-acd0715d-b1d3-4f3f-854d-9d6e556cb32e.png"/></a>
 
 <a href="https://user-images.githubusercontent.com/5098527/142713330-5d7996bc-9aa4-4f2e-95ab-d7461eba8195.png"><img src="https://user-images.githubusercontent.com/5098527/142713330-5d7996bc-9aa4-4f2e-95ab-d7461eba8195.png"/></a>
 </details>
@@ -52,7 +52,7 @@ Siga o passo a passo:
 </details>
 
 <details>
-<summary>4. Marque "USE_OPFOR", aperte "Configure" e "Generate". Pronto!<br/>
+<summary>4. Marque "USE_OPFOR" e aperte "Generate". Pronto!<br/>
 </summary>
 <a href="https://user-images.githubusercontent.com/5098527/142713603-e4bfff95-18a5-419c-832a-385a3af978f0.png"><img src="https://user-images.githubusercontent.com/5098527/142713603-e4bfff95-18a5-419c-832a-385a3af978f0.png"/></a>
 </details>
@@ -65,7 +65,7 @@ Siga o passo a passo:
 </details>
 
 <details>
-<summary>2. Selecione a configuração de "Debug", a princípio, e sempre tenha como plataforma o "Win32" (adicione essa opção se ela não estiver disponível).</summary>
+<summary>2. Selecione a configuração de "Debug", a princípio, e a plataforma o "Win32";</summary>
 <a href="https://user-images.githubusercontent.com/5098527/142713942-b6d7177b-7603-4d4b-9567-292e5226f880.png"><img src="https://user-images.githubusercontent.com/5098527/142713942-b6d7177b-7603-4d4b-9567-292e5226f880.png"/></a>
 </details>
 
@@ -87,7 +87,7 @@ Siga o passo a passo:
 </details>
 
 <details>
-<summary>2. Na aba "Debugging", configure os itens como demonstrado abaixo, e repita essa configuração no "hl", também no explorador da solução:<br/>
+<summary>2. Na aba "Debugging", configure os itens como demonstrado abaixo, e também no explorador da solução repita essa configuração no "hl";<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;"commands" ------- "C:\Program Files (x86)\Steam\steamapps\common\Half-Life\hl.exe";<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;"commands arguments" ------- "-game Hu3-Life -dev -console";<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;"working directory" ------- "C:\Program Files (x86)\Steam\steamapps\common\Half-Life".
@@ -96,7 +96,7 @@ Siga o passo a passo:
 </details>
 
 <details>
-<summary>4. Crie pontos de interrupção para pausar a execução e checar a memória. Visualmente eles são pontos vermelhos que marcamos logo ao lado das linhas. Clique aqui e veja a imagem;</summary>
+<summary>4. Crie pontos de interrupção para pausar a execução e checar a memória. Visualmente eles são pontos vermelhos que marcamos logo ao lado das linhas;</summary>
 <a href="https://i.imgur.com/fesId6a.png"><img src="https://i.imgur.com/fesId6a.png"/></a>
 </details>
 
