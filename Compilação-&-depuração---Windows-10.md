@@ -10,7 +10,7 @@ Contudo, recomendamos fortemente que você siga as nossas explicações, pois el
 - [Half-Life 1](http://store.steampowered.com/app/70/) comprado e instalado no Steam, preferencialmente na unidade C;
 - [Hu3-Life_GitHub](https://github.com/xalalau/H3LEnhanced/wiki/Downloads-~--Testes) extraído e posicionado dentro do HL1;
 - [CMake](https://cmake.org/) 3.1.6 ou superior (A versão 3.22 rodou extremamente bem);
-- [H3LEnhanced](https://github.com/xalalau/H3LEnhanced) baixado, extraído e com a pasta renomeada para Hu3-Life.
+- [H3LEnhanced](https://github.com/xalalau/H3LEnhanced) baixado e extraído.
 
 # Considerações
 
