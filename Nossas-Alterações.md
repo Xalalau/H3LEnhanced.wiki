@@ -622,7 +622,8 @@ Arquivos:
 <br/><i>Arma ainda indefinida.</i>
 
 modificações:
-- Suporte a mira em terceira pessoa.
+- Suporte a mira em terceira pessoa;
+- Consertos portados de [halflife-op4-updated](https://github.com/SamVanheer/halflife-op4-updated).
 
 Arquivos:
 - [game/shared/entities/weapons/CBarnacleGrapple.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/shared/entities/weapons/CBarnacleGrapple.cpp).
