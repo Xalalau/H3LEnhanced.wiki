@@ -873,6 +873,19 @@ Arquivos:
 
 <!-- ################# -->
 <details>
+<summary>player</summary><p>
+<br/><i>Hu3-Suit.</i>
+
+Modificações:
+- Fazer o gordon usar o suit só quando ele pega um.
+
+Arquivos:
+- [game/server/entities/items/CItemSuit.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/entities/items/CItemSuit.cpp);
+- [game/server/entities/player/CBasePlayer.server.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/entities/player/CBasePlayer.server.cpp).
+</p></details>
+
+<!-- ################# -->
+<details>
 <summary>point_cmd</summary><p>
 <br/><i>Uma classe criada pelo nosso time.</i>
 
