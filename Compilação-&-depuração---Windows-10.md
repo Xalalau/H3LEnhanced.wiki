@@ -71,7 +71,7 @@ Siga o passo a passo clicando nas setas ``(▶)`` para ver screenshots:
 </details>
 
 <details>
-<summary>3. Desligue erros vindo de warnings em todos os projetos, nós não precisamos disso no Hu3-Life!</summary>
+<summary>3. Desligue erros vindo de warnings nos projetos client e hl, nós não precisamos disso no Hu3-Life!</summary>
 <a href="https://github.com/user-attachments/assets/94bd190a-a4ea-4c34-aa11-a844f237f4dd"><img width="798" height="542" alt="image" src="https://github.com/user-attachments/assets/94bd190a-a4ea-4c34-aa11-a844f237f4dd" /></a>
 </details>
 
