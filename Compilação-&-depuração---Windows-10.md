@@ -71,7 +71,12 @@ Siga o passo a passo clicando nas setas ``(▶)`` para ver screenshots:
 </details>
 
 <details>
-<summary>3. Compile.</summary>
+<summary>3. Desligue erros vindo de warnings em todos os projetos, nós não precisamos disso no Hu3-Life!</summary>
+<a href="https://github.com/user-attachments/assets/94bd190a-a4ea-4c34-aa11-a844f237f4dd"><img width="798" height="542" alt="image" src="https://github.com/user-attachments/assets/94bd190a-a4ea-4c34-aa11-a844f237f4dd" /></a>
+</details>
+
+<details>
+<summary>4. Compile.</summary>
 <a href="https://user-images.githubusercontent.com/5098527/142714043-d8a1ee13-65c6-4bc6-a087-0309d19b62ef.png"><img src="https://user-images.githubusercontent.com/5098527/142714043-d8a1ee13-65c6-4bc6-a087-0309d19b62ef.png"/></a>
 </details>
 
